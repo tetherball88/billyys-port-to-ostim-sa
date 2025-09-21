@@ -36,7 +36,8 @@
             "feetOnGround": false,
             "tags": [
                 "sitting",
-                "ontop"
+                "ontop",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -46,7 +47,8 @@
             "feetOnGround": true,
             "tags": [
                 "lyingback",
-                "onbottom"
+                "onbottom",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -54,12 +56,12 @@
     "actions": [
         {
             "type": "femalemasturbation",
-            "actor": 0
+            "actor": 1
         },
         {
             "type": "lickingvagina",
-            "actor": 0,
-            "target": 1
+            "actor": 1,
+            "target": 0
         }
     ],
     "tags": [

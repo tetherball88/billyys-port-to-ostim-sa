@@ -39,7 +39,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "allfours"
+                "allfours",
+                "animationIndex3"
             ],
             "animationIndex": 3
         },
@@ -48,7 +49,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingside"
+                "lyingside",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -57,7 +59,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingside"
+                "lyingside",
+                "animationIndex2"
             ],
             "animationIndex": 2
         }
@@ -65,17 +68,17 @@
     "actions": [
         {
             "type": "lickingpenis",
-            "actor": 1,
-            "target": 0
-        },
-        {
-            "type": "lickingpenis",
             "actor": 2,
             "target": 0
         },
         {
-            "type": "kissing",
+            "type": "lickingpenis",
             "actor": 3,
+            "target": 0
+        },
+        {
+            "type": "kissing",
+            "actor": 1,
             "target": 0
         }
     ],

@@ -25,7 +25,8 @@
             "feetOnGround": false,
             "tags": [
                 "sitting",
-                "ontop"
+                "ontop",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -37,7 +38,8 @@
                 "lyingback",
                 "spreadlegs",
                 "onbottom",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -46,18 +48,18 @@
         {
             "type": "vaginalsex",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "cunnilingus",
-            "actor": 1,
-            "target": 2,
-            "performer": 1
+            "actor": 2,
+            "target": 1,
+            "performer": 2
         },
         {
             "type": "holdinghand",
-            "actor": 2,
-            "target": 1
+            "actor": 1,
+            "target": 2
         }
     ],
     "tags": [

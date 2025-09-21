@@ -16,7 +16,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "climaxing"
+                "climaxing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -27,7 +28,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback",
-                "climaxing"
+                "climaxing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -38,7 +40,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -55,15 +58,6 @@
     "actions": [
         {
             "type": "vaginalsex",
-            "actor": 0,
-            "target": 3
-        },
-        {
-            "type": "malemasturbation",
-            "actor": 1
-        },
-        {
-            "type": "facial",
             "actor": 1,
             "target": 3
         },
@@ -72,8 +66,17 @@
             "actor": 2
         },
         {
-            "type": "cumonchest",
+            "type": "facial",
             "actor": 2,
+            "target": 3
+        },
+        {
+            "type": "malemasturbation",
+            "actor": 0
+        },
+        {
+            "type": "cumonchest",
+            "actor": 0,
             "target": 3
         }
     ],

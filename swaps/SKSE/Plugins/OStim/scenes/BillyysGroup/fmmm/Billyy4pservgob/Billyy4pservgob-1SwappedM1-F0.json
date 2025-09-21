@@ -31,7 +31,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -41,7 +42,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -51,7 +53,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -67,15 +70,15 @@
     "actions": [
         {
             "type": "malemasturbation",
-            "actor": 1
-        },
-        {
-            "type": "malemasturbation",
             "actor": 2
         },
         {
             "type": "malemasturbation",
             "actor": 0
+        },
+        {
+            "type": "malemasturbation",
+            "actor": 1
         }
     ],
     "tags": [

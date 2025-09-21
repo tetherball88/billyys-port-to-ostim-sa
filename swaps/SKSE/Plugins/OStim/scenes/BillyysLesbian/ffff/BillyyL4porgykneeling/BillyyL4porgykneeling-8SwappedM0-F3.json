@@ -16,7 +16,8 @@
             "tags": [
                 "allfours",
                 "ontop",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -28,7 +29,8 @@
                 "lyingback",
                 "spreadlegs",
                 "onbottom",
-                "climaxing"
+                "climaxing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -38,7 +40,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingside",
-                "climaxing"
+                "climaxing",
+                "animationIndex3"
             ],
             "animationIndex": 3
         },
@@ -48,7 +51,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingside",
-                "climaxing"
+                "climaxing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -56,38 +60,38 @@
     "actions": [
         {
             "type": "lickingvagina",
-            "actor": 0,
-            "target": 3
-        },
-        {
-            "type": "lickingvagina",
             "actor": 3,
-            "target": 0
-        },
-        {
-            "type": "hug",
-            "actor": 0,
-            "target": 3
-        },
-        {
-            "type": "hug",
-            "actor": 3,
-            "target": 0
+            "target": 2
         },
         {
             "type": "lickingvagina",
             "actor": 2,
-            "target": 1
+            "target": 3
         },
         {
-            "type": "lickingvagina",
-            "actor": 1,
+            "type": "hug",
+            "actor": 3,
             "target": 2
         },
         {
             "type": "hug",
             "actor": 2,
+            "target": 3
+        },
+        {
+            "type": "lickingvagina",
+            "actor": 1,
+            "target": 0
+        },
+        {
+            "type": "lickingvagina",
+            "actor": 0,
             "target": 1
+        },
+        {
+            "type": "hug",
+            "actor": 1,
+            "target": 0
         }
     ],
     "tags": [

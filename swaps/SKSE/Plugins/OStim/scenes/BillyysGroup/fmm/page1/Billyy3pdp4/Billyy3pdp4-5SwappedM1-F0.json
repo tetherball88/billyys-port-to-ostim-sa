@@ -36,7 +36,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "Billyy3pdp4-6"
@@ -49,7 +50,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "Billyy3pdp4-6"
@@ -71,13 +73,13 @@
     "actions": [
         {
             "type": "vaginalsex",
-            "actor": 0,
+            "actor": 1,
             "target": 2,
             "performer": 2
         },
         {
             "type": "vaginalsex",
-            "actor": 1,
+            "actor": 0,
             "target": 2,
             "performer": 2
         }

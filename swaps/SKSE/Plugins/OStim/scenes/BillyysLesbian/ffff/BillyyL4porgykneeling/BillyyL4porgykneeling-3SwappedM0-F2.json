@@ -36,7 +36,8 @@
             "feetOnGround": false,
             "tags": [
                 "sitting",
-                "spreadlegs"
+                "spreadlegs",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -45,7 +46,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "sitting"
+                "sitting",
+                "animationIndex3"
             ],
             "animationIndex": 3
         },
@@ -55,7 +57,8 @@
             "feetOnGround": false,
             "tags": [
                 "sitting",
-                "spreadlegs"
+                "spreadlegs",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -64,7 +67,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -72,28 +76,28 @@
     "actions": [
         {
             "type": "kissing",
-            "actor": 3,
-            "target": 0
+            "actor": 1,
+            "target": 2
         },
         {
             "type": "rubbingclitoris",
-            "actor": 3,
-            "target": 0
+            "actor": 1,
+            "target": 2
         },
         {
             "type": "kissing",
-            "actor": 1,
-            "target": 2
+            "actor": 3,
+            "target": 0
         },
         {
             "type": "rubbingclitoris",
-            "actor": 1,
-            "target": 2
+            "actor": 3,
+            "target": 0
         },
         {
             "type": "hug",
-            "actor": 1,
-            "target": 2
+            "actor": 3,
+            "target": 0
         }
     ],
     "tags": [

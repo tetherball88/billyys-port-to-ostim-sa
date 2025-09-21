@@ -16,7 +16,8 @@
             "tags": [
                 "allfours",
                 "ontop",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -27,7 +28,8 @@
             "tags": [
                 "lyingback",
                 "onbottom",
-                "climaxing"
+                "climaxing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -35,16 +37,16 @@
     "actions": [
         {
             "type": "hug",
-            "actor": 0,
-            "target": 1
-        },
-        {
-            "type": "vaginaltoying",
-            "actor": 0
+            "actor": 1,
+            "target": 0
         },
         {
             "type": "vaginaltoying",
             "actor": 1
+        },
+        {
+            "type": "vaginaltoying",
+            "actor": 0
         }
     ],
     "tags": [

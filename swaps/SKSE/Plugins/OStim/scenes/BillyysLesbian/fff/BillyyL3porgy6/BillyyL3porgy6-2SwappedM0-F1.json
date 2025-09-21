@@ -36,7 +36,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingfront",
-                "ontop"
+                "ontop",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -46,7 +47,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "bendover"
+                "bendover",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -56,7 +58,8 @@
             "feetOnGround": true,
             "tags": [
                 "lyingback",
-                "onbottom"
+                "onbottom",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -64,23 +67,23 @@
     "actions": [
         {
             "type": "rimjob",
-            "actor": 0,
-            "target": 2
-        },
-        {
-            "type": "lickingvagina",
             "actor": 1,
-            "target": 2
-        },
-        {
-            "type": "hug",
-            "actor": 1,
-            "target": 2
+            "target": 0
         },
         {
             "type": "lickingvagina",
             "actor": 2,
-            "target": 1
+            "target": 0
+        },
+        {
+            "type": "hug",
+            "actor": 2,
+            "target": 0
+        },
+        {
+            "type": "lickingvagina",
+            "actor": 0,
+            "target": 2
         }
     ],
     "tags": [

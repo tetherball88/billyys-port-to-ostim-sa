@@ -44,7 +44,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -54,7 +55,8 @@
             "feetOnGround": false,
             "tags": [
                 "kneeling",
-                "bendover"
+                "bendover",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -63,23 +65,23 @@
         {
             "type": "vaginalsex",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "holdingarm",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "lickingvagina",
-            "actor": 1,
-            "target": 2,
-            "performer": 2
+            "actor": 2,
+            "target": 1,
+            "performer": 1
         },
         {
             "type": "pullinghair",
-            "actor": 2,
-            "target": 1
+            "actor": 1,
+            "target": 2
         }
     ],
     "tags": [

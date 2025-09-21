@@ -47,7 +47,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "squatting"
+                "squatting",
+                "animationIndex2"
             ],
             "autoTransitions": {
                 "climax": "Billyy3pffmmisf-5"
@@ -59,7 +60,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "Billyy3pffmmisf-5"
@@ -71,23 +73,23 @@
         {
             "type": "vaginalsex",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "holdingthigh",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "holdinghead",
-            "actor": 2,
-            "target": 1
+            "actor": 1,
+            "target": 2
         },
         {
             "type": "lickingvagina",
-            "actor": 1,
-            "target": 2,
-            "performer": 2
+            "actor": 2,
+            "target": 1,
+            "performer": 1
         }
     ],
     "tags": [

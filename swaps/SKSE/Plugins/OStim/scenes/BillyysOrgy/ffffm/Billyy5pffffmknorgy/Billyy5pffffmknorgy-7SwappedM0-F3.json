@@ -48,7 +48,8 @@
             "feetOnGround": false,
             "tags": [
                 "sitting",
-                "ontop"
+                "ontop",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -57,7 +58,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex3"
             ],
             "animationIndex": 3
         },
@@ -67,7 +69,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback",
-                "onbottom"
+                "onbottom",
+                "animationIndex4"
             ],
             "animationIndex": 4
         },
@@ -76,7 +79,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -85,7 +89,12 @@
         {
             "type": "vaginalsex",
             "actor": 0,
-            "target": 4
+            "target": 3
+        },
+        {
+            "type": "cunnilingus",
+            "actor": 3,
+            "target": 1
         },
         {
             "type": "cunnilingus",
@@ -93,13 +102,8 @@
             "target": 2
         },
         {
-            "type": "cunnilingus",
-            "actor": 1,
-            "target": 3
-        },
-        {
             "type": "femalemasturbation",
-            "actor": 1
+            "actor": 4
         }
     ],
     "tags": [

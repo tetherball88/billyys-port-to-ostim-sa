@@ -36,7 +36,8 @@
             "feetOnGround": false,
             "tags": [
                 "allfours",
-                "ontop"
+                "ontop",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "BillyyLesmdil2-5"
@@ -49,7 +50,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingfront",
-                "onbottom"
+                "onbottom",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "BillyyLesmdil2-5"
@@ -60,11 +62,11 @@
     "actions": [
         {
             "type": "vaginaltoying",
-            "actor": 0
+            "actor": 1
         },
         {
             "type": "vaginaltoying",
-            "actor": 1
+            "actor": 0
         }
     ],
     "tags": [

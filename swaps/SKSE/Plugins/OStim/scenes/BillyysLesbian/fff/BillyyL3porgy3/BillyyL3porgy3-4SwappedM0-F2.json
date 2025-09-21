@@ -35,7 +35,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "animationIndex": 1,
             "autoTransitions": {
@@ -47,7 +48,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "sitting"
+                "sitting",
+                "animationIndex2"
             ],
             "autoTransitions": {
                 "climax": "BillyyL3porgy3-5"
@@ -59,7 +61,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -67,23 +70,23 @@
     "actions": [
         {
             "type": "rimjob",
-            "actor": 0,
-            "target": 1
-        },
-        {
-            "type": "pullinghair",
-            "actor": 1,
+            "actor": 2,
             "target": 0
         },
         {
             "type": "pullinghair",
-            "actor": 1,
+            "actor": 0,
             "target": 2
         },
         {
-            "type": "lickingvagina",
-            "actor": 2,
+            "type": "pullinghair",
+            "actor": 0,
             "target": 1
+        },
+        {
+            "type": "lickingvagina",
+            "actor": 1,
+            "target": 0
         }
     ],
     "tags": [

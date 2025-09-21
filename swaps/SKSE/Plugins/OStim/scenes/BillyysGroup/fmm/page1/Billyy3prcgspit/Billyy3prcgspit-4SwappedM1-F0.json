@@ -37,7 +37,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback",
-                "onbottom"
+                "onbottom",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "Billyy3prcgspit-5"
@@ -50,7 +51,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "Billyy3prcgspit-5"
@@ -73,14 +75,14 @@
     "actions": [
         {
             "type": "vaginalsex",
-            "actor": 1,
+            "actor": 0,
             "target": 2,
             "performer": 2
         },
         {
             "type": "blowjob",
             "actor": 2,
-            "target": 0
+            "target": 1
         }
     ],
     "tags": [

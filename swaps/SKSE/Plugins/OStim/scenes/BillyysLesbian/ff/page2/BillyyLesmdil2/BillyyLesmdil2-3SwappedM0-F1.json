@@ -36,7 +36,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "bendover"
+                "bendover",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -46,7 +47,8 @@
             "feetOnGround": false,
             "tags": [
                 "allfours",
-                "facingaway"
+                "facingaway",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -54,11 +56,11 @@
     "actions": [
         {
             "type": "vaginaltoying",
-            "actor": 0
+            "actor": 1
         },
         {
             "type": "vaginaltoying",
-            "actor": 1
+            "actor": 0
         }
     ],
     "tags": [

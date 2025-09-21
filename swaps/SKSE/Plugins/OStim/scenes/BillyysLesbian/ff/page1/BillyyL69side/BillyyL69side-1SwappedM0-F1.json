@@ -30,7 +30,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "lyingside"
+                "lyingside",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -39,7 +40,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "lyingside"
+                "lyingside",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -47,16 +49,16 @@
     "actions": [
         {
             "type": "femalemasturbation",
-            "actor": 0
+            "actor": 1
         },
         {
             "type": "holdinghand",
-            "actor": 0,
-            "target": 1
+            "actor": 1,
+            "target": 0
         },
         {
             "type": "femalemasturbation",
-            "actor": 1
+            "actor": 0
         }
     ],
     "tags": [

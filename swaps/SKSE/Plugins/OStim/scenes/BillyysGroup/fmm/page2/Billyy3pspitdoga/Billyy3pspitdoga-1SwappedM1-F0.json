@@ -31,7 +31,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "sitting"
+                "sitting",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -41,7 +42,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -57,12 +59,12 @@
     "actions": [
         {
             "type": "malemasturbation",
-            "actor": 0
+            "actor": 1
         },
         {
             "type": "handjob",
             "actor": 2,
-            "target": 1
+            "target": 0
         }
     ],
     "tags": [

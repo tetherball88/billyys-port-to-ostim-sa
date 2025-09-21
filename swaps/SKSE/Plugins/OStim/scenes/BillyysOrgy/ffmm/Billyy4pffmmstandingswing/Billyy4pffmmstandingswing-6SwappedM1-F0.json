@@ -41,7 +41,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -51,7 +52,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -60,7 +62,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -70,7 +73,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "bendover"
+                "bendover",
+                "animationIndex3"
             ],
             "animationIndex": 3
         }
@@ -78,22 +82,22 @@
     "actions": [
         {
             "type": "vaginalsex",
-            "actor": 0,
+            "actor": 1,
             "target": 3
         },
         {
             "type": "holdingarm",
-            "actor": 0,
+            "actor": 1,
             "target": 3
         },
         {
             "type": "vaginalsex",
-            "actor": 1,
+            "actor": 0,
             "target": 2
         },
         {
             "type": "holdingarm",
-            "actor": 1,
+            "actor": 0,
             "target": 2
         }
     ],

@@ -16,7 +16,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "climaxing"
+                "climaxing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -27,7 +28,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "climaxing"
+                "climaxing",
+                "animationIndex3"
             ],
             "animationIndex": 3
         },
@@ -38,7 +40,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "climaxing"
+                "climaxing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -49,7 +52,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -67,39 +71,39 @@
     "actions": [
         {
             "type": "facial",
-            "actor": 0,
-            "target": 4
-        },
-        {
-            "type": "facial",
-            "actor": 1,
-            "target": 4
-        },
-        {
-            "type": "vaginalsex",
-            "actor": 3,
-            "target": 4
-        },
-        {
-            "type": "holdinghead",
             "actor": 2,
             "target": 4
         },
         {
-            "type": "handjob",
-            "actor": 4,
-            "target": 0
+            "type": "facial",
+            "actor": 3,
+            "target": 4
+        },
+        {
+            "type": "vaginalsex",
+            "actor": 1,
+            "target": 4
+        },
+        {
+            "type": "holdinghead",
+            "actor": 0,
+            "target": 4
         },
         {
             "type": "handjob",
             "actor": 4,
-            "target": 1
+            "target": 2
+        },
+        {
+            "type": "handjob",
+            "actor": 4,
+            "target": 3
         },
         {
             "type": "blowjob",
             "actor": 4,
-            "target": 2,
-            "performer": 2
+            "target": 0,
+            "performer": 0
         }
     ],
     "tags": [

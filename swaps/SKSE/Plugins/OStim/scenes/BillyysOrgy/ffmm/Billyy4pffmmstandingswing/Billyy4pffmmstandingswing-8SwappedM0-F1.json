@@ -16,7 +16,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "climaxing"
+                "climaxing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -27,7 +28,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -37,7 +39,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "climaxing"
+                "climaxing",
+                "animationIndex3"
             ],
             "animationIndex": 3
         },
@@ -47,7 +50,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "climaxing"
+                "climaxing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         }
@@ -56,22 +60,22 @@
         {
             "type": "vaginalsex",
             "actor": 0,
-            "target": 3
+            "target": 2
         },
         {
             "type": "vaginalsex",
             "actor": 1,
-            "target": 2
-        },
-        {
-            "type": "hug",
-            "actor": 2,
             "target": 3
         },
         {
             "type": "hug",
             "actor": 3,
             "target": 2
+        },
+        {
+            "type": "hug",
+            "actor": 2,
+            "target": 3
         }
     ],
     "tags": [

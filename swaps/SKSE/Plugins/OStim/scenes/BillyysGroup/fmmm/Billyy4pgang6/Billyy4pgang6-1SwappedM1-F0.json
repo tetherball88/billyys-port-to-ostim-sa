@@ -31,7 +31,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -41,7 +42,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -51,7 +53,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -67,17 +70,17 @@
     "actions": [
         {
             "type": "vaginalsex",
-            "actor": 0,
-            "target": 3
-        },
-        {
-            "type": "analsex",
             "actor": 1,
             "target": 3
         },
         {
+            "type": "analsex",
+            "actor": 2,
+            "target": 3
+        },
+        {
             "type": "malemasturbation",
-            "actor": 2
+            "actor": 0
         }
     ],
     "tags": [

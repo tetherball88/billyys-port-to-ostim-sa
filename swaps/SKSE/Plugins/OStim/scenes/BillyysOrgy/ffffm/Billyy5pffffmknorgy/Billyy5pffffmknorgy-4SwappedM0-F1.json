@@ -45,7 +45,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex4"
             ],
             "animationIndex": 4
         },
@@ -55,7 +56,8 @@
             "feetOnGround": true,
             "tags": [
                 "sitting",
-                "ontop"
+                "ontop",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -64,7 +66,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "sitting"
+                "sitting",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -73,7 +76,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex3"
             ],
             "animationIndex": 3
         }
@@ -82,33 +86,33 @@
         {
             "type": "vaginalsex",
             "actor": 0,
-            "target": 1,
-            "performer": 1
+            "target": 2,
+            "performer": 2
         },
         {
             "type": "hug",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "hug",
-            "actor": 1,
+            "actor": 2,
             "target": 0
         },
         {
             "type": "kissing",
-            "actor": 3,
-            "target": 2
-        },
-        {
-            "type": "rubbingclitoris",
-            "actor": 3,
+            "actor": 4,
             "target": 3
         },
         {
-            "type": "vaginalfingering",
+            "type": "rubbingclitoris",
             "actor": 4,
-            "target": 2
+            "target": 4
+        },
+        {
+            "type": "vaginalfingering",
+            "actor": 1,
+            "target": 3
         }
     ],
     "tags": [

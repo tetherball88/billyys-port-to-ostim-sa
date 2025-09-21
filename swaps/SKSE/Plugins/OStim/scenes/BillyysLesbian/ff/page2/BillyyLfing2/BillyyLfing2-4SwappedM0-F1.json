@@ -35,7 +35,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "BillyyLfing2-5"
@@ -47,7 +48,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "BillyyLfing2-5"
@@ -58,13 +60,13 @@
     "actions": [
         {
             "type": "rubbingclitoris",
-            "actor": 0,
-            "target": 1
+            "actor": 1,
+            "target": 0
         },
         {
             "type": "rubbingclitoris",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

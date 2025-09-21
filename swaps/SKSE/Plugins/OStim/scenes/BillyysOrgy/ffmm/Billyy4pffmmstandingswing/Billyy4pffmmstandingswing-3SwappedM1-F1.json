@@ -41,7 +41,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -51,7 +52,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -61,7 +63,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "spreadlegs"
+                "spreadlegs",
+                "animationIndex3"
             ],
             "animationIndex": 3
         },
@@ -71,7 +74,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "spreadlegs"
+                "spreadlegs",
+                "animationIndex2"
             ],
             "animationIndex": 2
         }
@@ -79,33 +83,23 @@
     "actions": [
         {
             "type": "vaginalsex",
-            "actor": 0,
-            "target": 2
+            "actor": 1,
+            "target": 3
         },
         {
             "type": "holdingleg",
-            "actor": 0,
-            "target": 2
+            "actor": 1,
+            "target": 3
         },
         {
             "type": "vaginalsex",
-            "actor": 1,
-            "target": 3
+            "actor": 0,
+            "target": 2
         },
         {
             "type": "holdingleg",
-            "actor": 1,
-            "target": 3
-        },
-        {
-            "type": "hug",
-            "actor": 2,
-            "target": 0
-        },
-        {
-            "type": "hug",
-            "actor": 2,
-            "target": 3
+            "actor": 0,
+            "target": 2
         },
         {
             "type": "hug",
@@ -116,6 +110,16 @@
             "type": "hug",
             "actor": 3,
             "target": 2
+        },
+        {
+            "type": "hug",
+            "actor": 2,
+            "target": 0
+        },
+        {
+            "type": "hug",
+            "actor": 2,
+            "target": 3
         }
     ],
     "tags": [

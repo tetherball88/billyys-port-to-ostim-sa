@@ -15,7 +15,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -25,7 +26,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -41,13 +43,13 @@
     "actions": [
         {
             "type": "vaginalsex",
-            "actor": 0,
+            "actor": 1,
             "target": 2,
             "performer": 2
         },
         {
             "type": "vaginalsex",
-            "actor": 1,
+            "actor": 0,
             "target": 2,
             "performer": 2
         }

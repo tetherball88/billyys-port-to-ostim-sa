@@ -35,7 +35,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "animationIndex": 1,
             "autoTransitions": {
@@ -47,7 +48,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "BillyyLcunn4-5"
@@ -58,19 +60,19 @@
     "actions": [
         {
             "type": "lickingvagina",
-            "actor": 0,
-            "target": 1,
-            "performer": 1
+            "actor": 1,
+            "target": 0,
+            "performer": 0
         },
         {
             "type": "holdingarm",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         },
         {
             "type": "pattinghead",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

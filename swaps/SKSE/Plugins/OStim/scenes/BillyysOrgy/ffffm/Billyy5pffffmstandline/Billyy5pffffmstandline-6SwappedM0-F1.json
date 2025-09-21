@@ -48,7 +48,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "bendover"
+                "bendover",
+                "animationIndex4"
             ],
             "autoTransitions": {
                 "climax": "Billyy5pffffmstandline-7"
@@ -61,7 +62,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "bendover"
+                "bendover",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "Billyy5pffffmstandline-7"
@@ -74,7 +76,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "bendover"
+                "bendover",
+                "animationIndex2"
             ],
             "animationIndex": 2,
             "autoTransitions": {
@@ -86,7 +89,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "squatting"
+                "squatting",
+                "animationIndex3"
             ],
             "autoTransitions": {
                 "climax": "Billyy5pffffmstandline-7"
@@ -98,26 +102,26 @@
         {
             "type": "vaginalsex",
             "actor": 0,
-            "target": 2
+            "target": 3
         },
         {
             "type": "vaginalfingering",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "kissing",
-            "actor": 1,
-            "target": 4
+            "actor": 2,
+            "target": 1
         },
         {
             "type": "rimjob",
-            "actor": 3,
-            "target": 4
+            "actor": 4,
+            "target": 1
         },
         {
             "type": "femalemasturbation",
-            "actor": 4
+            "actor": 1
         }
     ],
     "tags": [

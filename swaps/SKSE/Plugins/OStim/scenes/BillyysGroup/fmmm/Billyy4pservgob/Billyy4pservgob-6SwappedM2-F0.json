@@ -31,7 +31,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -41,7 +42,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -51,7 +53,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -67,6 +70,11 @@
     "actions": [
         {
             "type": "facial",
+            "actor": 2,
+            "target": 3
+        },
+        {
+            "type": "facial",
             "actor": 0,
             "target": 3
         },
@@ -76,21 +84,16 @@
             "target": 3
         },
         {
-            "type": "facial",
-            "actor": 2,
-            "target": 3
-        },
-        {
-            "type": "malemasturbation",
-            "actor": 1
-        },
-        {
             "type": "malemasturbation",
             "actor": 0
         },
         {
             "type": "malemasturbation",
             "actor": 2
+        },
+        {
+            "type": "malemasturbation",
+            "actor": 1
         }
     ],
     "tags": [

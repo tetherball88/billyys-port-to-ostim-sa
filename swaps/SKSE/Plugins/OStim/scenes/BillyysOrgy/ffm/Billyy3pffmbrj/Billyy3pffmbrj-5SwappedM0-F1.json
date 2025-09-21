@@ -24,7 +24,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -33,7 +34,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -41,24 +43,24 @@
     "actions": [
         {
             "type": "deepthroat",
-            "actor": 1,
+            "actor": 2,
             "target": 0,
             "performer": 0
         },
         {
             "type": "holdinghead",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "rimjob",
-            "actor": 2,
+            "actor": 1,
             "target": 0
         },
         {
             "type": "holdinghand",
-            "actor": 2,
-            "target": 1
+            "actor": 1,
+            "target": 2
         }
     ],
     "tags": [

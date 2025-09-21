@@ -24,7 +24,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex3"
             ],
             "animationIndex": 3
         },
@@ -35,7 +36,8 @@
             "tags": [
                 "standing",
                 "bendover",
-                "climaxing"
+                "climaxing",
+                "animationIndex4"
             ],
             "animationIndex": 4
         },
@@ -46,7 +48,8 @@
             "tags": [
                 "standing",
                 "bendover",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -57,7 +60,8 @@
             "tags": [
                 "standing",
                 "bendover",
-                "climaxing"
+                "climaxing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         }
@@ -66,12 +70,7 @@
         {
             "type": "cumonbutt",
             "actor": 0,
-            "target": 1
-        },
-        {
-            "type": "cumonbutt",
-            "actor": 0,
-            "target": 2
+            "target": 3
         },
         {
             "type": "cumonbutt",
@@ -79,18 +78,23 @@
             "target": 4
         },
         {
+            "type": "cumonbutt",
+            "actor": 0,
+            "target": 2
+        },
+        {
             "type": "hug",
             "actor": 0,
-            "target": 3
+            "target": 1
         },
         {
             "type": "handjob",
-            "actor": 3,
+            "actor": 1,
             "target": 0
         },
         {
             "type": "hug",
-            "actor": 3,
+            "actor": 1,
             "target": 0
         }
     ],

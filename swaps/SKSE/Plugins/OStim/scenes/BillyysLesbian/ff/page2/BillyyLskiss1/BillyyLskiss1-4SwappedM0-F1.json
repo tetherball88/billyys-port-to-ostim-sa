@@ -35,7 +35,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -44,7 +45,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -52,18 +54,8 @@
     "actions": [
         {
             "type": "kissing",
-            "actor": 0,
-            "target": 1
-        },
-        {
-            "type": "hug",
-            "actor": 0,
-            "target": 1
-        },
-        {
-            "type": "gropingbutt",
-            "actor": 0,
-            "target": 1
+            "actor": 1,
+            "target": 0
         },
         {
             "type": "hug",
@@ -74,6 +66,16 @@
             "type": "gropingbutt",
             "actor": 1,
             "target": 0
+        },
+        {
+            "type": "hug",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "gropingbutt",
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

@@ -36,7 +36,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "Billyy4pserv1-5"
@@ -49,7 +50,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex2"
             ],
             "autoTransitions": {
                 "climax": "Billyy4pserv1-5"
@@ -62,7 +64,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "Billyy4pserv1-5"
@@ -82,17 +85,17 @@
         {
             "type": "blowjob",
             "actor": 3,
+            "target": 0
+        },
+        {
+            "type": "handjob",
+            "actor": 3,
             "target": 1
         },
         {
             "type": "handjob",
             "actor": 3,
             "target": 2
-        },
-        {
-            "type": "handjob",
-            "actor": 3,
-            "target": 0
         }
     ],
     "tags": [

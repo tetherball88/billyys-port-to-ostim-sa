@@ -45,7 +45,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "bendover"
+                "bendover",
+                "animationIndex4"
             ],
             "animationIndex": 4
         },
@@ -55,7 +56,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "bendover"
+                "bendover",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -65,7 +67,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "bendover"
+                "bendover",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -74,7 +77,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex3"
             ],
             "animationIndex": 3
         }
@@ -83,26 +87,26 @@
         {
             "type": "vaginalsex",
             "actor": 0,
+            "target": 2
+        },
+        {
+            "type": "vaginalfingering",
+            "actor": 0,
             "target": 1
         },
         {
             "type": "vaginalfingering",
             "actor": 0,
-            "target": 4
-        },
-        {
-            "type": "vaginalfingering",
-            "actor": 0,
-            "target": 2
+            "target": 3
         },
         {
             "type": "hug",
-            "actor": 3,
+            "actor": 4,
             "target": 0
         },
         {
             "type": "handjob",
-            "actor": 3,
+            "actor": 4,
             "target": 0
         }
     ],

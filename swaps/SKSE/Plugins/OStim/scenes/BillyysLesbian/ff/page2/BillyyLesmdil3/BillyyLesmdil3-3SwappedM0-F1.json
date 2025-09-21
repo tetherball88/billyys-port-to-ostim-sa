@@ -36,7 +36,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "bendover"
+                "bendover",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -45,7 +46,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -53,16 +55,16 @@
     "actions": [
         {
             "type": "holdinghand",
-            "actor": 0,
-            "target": 1
-        },
-        {
-            "type": "vaginaltoying",
-            "actor": 0
+            "actor": 1,
+            "target": 0
         },
         {
             "type": "vaginaltoying",
             "actor": 1
+        },
+        {
+            "type": "vaginaltoying",
+            "actor": 0
         }
     ],
     "tags": [

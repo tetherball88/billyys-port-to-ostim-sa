@@ -35,7 +35,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingside"
+                "lyingside",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -45,7 +46,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingside",
-                "spreadlegs"
+                "spreadlegs",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -53,13 +55,13 @@
     "actions": [
         {
             "type": "rubbingclitoris",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         },
         {
             "type": "kissing",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

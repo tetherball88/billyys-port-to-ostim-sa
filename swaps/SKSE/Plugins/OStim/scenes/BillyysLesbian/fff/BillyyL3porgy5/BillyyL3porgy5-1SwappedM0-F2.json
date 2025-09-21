@@ -30,7 +30,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -39,7 +40,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -48,7 +50,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "allfours"
+                "allfours",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -56,12 +59,12 @@
     "actions": [
         {
             "type": "lickingvagina",
-            "actor": 0,
-            "target": 2
+            "actor": 2,
+            "target": 1
         },
         {
             "type": "femalemasturbation",
-            "actor": 1
+            "actor": 0
         }
     ],
     "tags": [

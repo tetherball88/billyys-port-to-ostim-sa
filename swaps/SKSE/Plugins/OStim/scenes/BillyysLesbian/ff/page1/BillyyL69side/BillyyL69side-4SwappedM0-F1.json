@@ -35,7 +35,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingside"
+                "lyingside",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "BillyyL69side-5"
@@ -47,7 +48,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingside"
+                "lyingside",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "BillyyL69side-5"
@@ -58,23 +60,23 @@
     "actions": [
         {
             "type": "lickingvagina",
-            "actor": 0,
-            "target": 1
+            "actor": 1,
+            "target": 0
         },
         {
             "type": "gropingbutt",
-            "actor": 0,
-            "target": 1
+            "actor": 1,
+            "target": 0
         },
         {
             "type": "lickingvagina",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         },
         {
             "type": "gropingbutt",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

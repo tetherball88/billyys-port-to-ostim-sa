@@ -31,7 +31,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -41,7 +42,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -52,7 +54,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback",
-                "onbottom"
+                "onbottom",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -69,17 +72,17 @@
     "actions": [
         {
             "type": "holdinghip",
-            "actor": 0,
+            "actor": 2,
             "target": 3
         },
         {
             "type": "footjob",
             "actor": 3,
-            "target": 1
+            "target": 0
         },
         {
             "type": "malemasturbation",
-            "actor": 2
+            "actor": 1
         }
     ],
     "tags": [

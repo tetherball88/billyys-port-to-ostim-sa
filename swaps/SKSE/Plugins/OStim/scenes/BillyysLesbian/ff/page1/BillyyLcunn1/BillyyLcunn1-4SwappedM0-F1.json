@@ -36,7 +36,8 @@
             "feetOnGround": false,
             "tags": [
                 "sitting",
-                "ontop"
+                "ontop",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "BillyyLcunn1-5"
@@ -49,7 +50,8 @@
             "feetOnGround": true,
             "tags": [
                 "lyingback",
-                "onbottom"
+                "onbottom",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "BillyyLcunn1-5"
@@ -60,18 +62,18 @@
     "actions": [
         {
             "type": "femalemasturbation",
-            "actor": 0
+            "actor": 1
         },
         {
             "type": "lickingvagina",
-            "actor": 0,
-            "target": 1,
-            "performer": 1
+            "actor": 1,
+            "target": 0,
+            "performer": 0
         },
         {
             "type": "holdinghead",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

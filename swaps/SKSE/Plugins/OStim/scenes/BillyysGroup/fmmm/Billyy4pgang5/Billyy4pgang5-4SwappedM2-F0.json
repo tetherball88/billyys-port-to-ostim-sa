@@ -36,7 +36,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "squatting"
+                "squatting",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "Billyy4pgang5-5"
@@ -49,7 +50,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex2"
             ],
             "autoTransitions": {
                 "climax": "Billyy4pgang5-5"
@@ -62,7 +64,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "Billyy4pgang5-5"
@@ -84,24 +87,24 @@
     "actions": [
         {
             "type": "holdinghead",
-            "actor": 0,
-            "target": 3
-        },
-        {
-            "type": "vaginalsex",
             "actor": 2,
             "target": 3
         },
         {
-            "type": "analsex",
+            "type": "vaginalsex",
             "actor": 1,
+            "target": 3
+        },
+        {
+            "type": "analsex",
+            "actor": 0,
             "target": 3
         },
         {
             "type": "blowjob",
             "actor": 3,
-            "target": 0,
-            "performer": 0
+            "target": 2,
+            "performer": 2
         }
     ],
     "tags": [

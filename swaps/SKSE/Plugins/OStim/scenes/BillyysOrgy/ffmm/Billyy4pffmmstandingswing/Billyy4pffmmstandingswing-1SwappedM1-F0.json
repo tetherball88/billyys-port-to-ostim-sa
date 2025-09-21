@@ -36,7 +36,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -46,7 +47,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -55,7 +57,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -64,7 +67,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex3"
             ],
             "animationIndex": 3
         }
@@ -72,33 +76,33 @@
     "actions": [
         {
             "type": "kissing",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {
             "type": "rubbingclitoris",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {
             "type": "kissing",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {
             "type": "pattinghead",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {
             "type": "gropingbreast",
-            "actor": 1,
+            "actor": 0,
             "target": 3
         },
         {
             "type": "handjob",
             "actor": 2,
-            "target": 0
+            "target": 1
         },
         {
             "type": "gropingbreast",
@@ -108,7 +112,7 @@
         {
             "type": "kissing",
             "actor": 3,
-            "target": 1
+            "target": 0
         },
         {
             "type": "femalemasturbation",

@@ -35,7 +35,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "allfours"
+                "allfours",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "BillyyLtrib2-5"
@@ -47,7 +48,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "BillyyLtrib2-5"
@@ -58,8 +60,8 @@
     "actions": [
         {
             "type": "tribbing",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

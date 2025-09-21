@@ -37,7 +37,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback",
-                "onbottom"
+                "onbottom",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -47,7 +48,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -64,18 +66,18 @@
     "actions": [
         {
             "type": "analfingering",
-            "actor": 1,
+            "actor": 0,
             "target": 2
         },
         {
             "type": "blowjob",
             "actor": 2,
-            "target": 0
+            "target": 1
         },
         {
             "type": "handjob",
             "actor": 2,
-            "target": 1
+            "target": 0
         }
     ],
     "tags": [

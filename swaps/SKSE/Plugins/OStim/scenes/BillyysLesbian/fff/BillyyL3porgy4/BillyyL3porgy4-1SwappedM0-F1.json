@@ -30,7 +30,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -39,7 +40,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -48,7 +50,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -56,15 +59,15 @@
     "actions": [
         {
             "type": "femalemasturbation",
-            "actor": 0
-        },
-        {
-            "type": "femalemasturbation",
             "actor": 1
         },
         {
             "type": "femalemasturbation",
             "actor": 2
+        },
+        {
+            "type": "femalemasturbation",
+            "actor": 0
         }
     ],
     "tags": [

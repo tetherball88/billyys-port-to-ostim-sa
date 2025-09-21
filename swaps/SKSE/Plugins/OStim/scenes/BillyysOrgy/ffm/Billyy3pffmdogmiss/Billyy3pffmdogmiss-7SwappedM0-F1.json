@@ -48,7 +48,8 @@
             "feetOnGround": false,
             "tags": [
                 "allfours",
-                "ontop"
+                "ontop",
+                "animationIndex2"
             ],
             "autoTransitions": {
                 "climax": "Billyy3pffmdogmiss-8"
@@ -62,7 +63,8 @@
             "tags": [
                 "lyingback",
                 "spreadlegs",
-                "onbottom"
+                "onbottom",
+                "animationIndex1"
             ],
             "animationIndex": 1,
             "autoTransitions": {
@@ -74,22 +76,22 @@
         {
             "type": "vaginalsex",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "holdingbody",
             "actor": 0,
-            "target": 2
+            "target": 1
         },
         {
             "type": "breastsmothering",
-            "actor": 2,
-            "target": 1
+            "actor": 1,
+            "target": 2
         },
         {
             "type": "holdinghand",
-            "actor": 2,
-            "target": 1
+            "actor": 1,
+            "target": 2
         }
     ],
     "tags": [

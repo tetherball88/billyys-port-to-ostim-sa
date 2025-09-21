@@ -24,7 +24,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "allfours"
+                "allfours",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -34,7 +35,8 @@
             "feetOnGround": false,
             "tags": [
                 "allfours",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -43,22 +45,22 @@
         {
             "type": "vaginalsex",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "hug",
             "actor": 0,
-            "target": 1
-        },
-        {
-            "type": "kissing",
-            "actor": 1,
             "target": 2
         },
         {
-            "type": "holdinghand",
+            "type": "kissing",
             "actor": 2,
             "target": 1
+        },
+        {
+            "type": "holdinghand",
+            "actor": 1,
+            "target": 2
         }
     ],
     "tags": [

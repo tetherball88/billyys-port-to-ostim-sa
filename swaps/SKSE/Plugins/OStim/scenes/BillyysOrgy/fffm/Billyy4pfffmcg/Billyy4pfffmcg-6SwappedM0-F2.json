@@ -25,7 +25,8 @@
             "feetOnGround": false,
             "tags": [
                 "kneeling",
-                "climaxing"
+                "climaxing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -35,7 +36,8 @@
             "feetOnGround": false,
             "tags": [
                 "kneeling",
-                "climaxing"
+                "climaxing",
+                "animationIndex3"
             ],
             "animationIndex": 3
         },
@@ -45,7 +47,8 @@
             "feetOnGround": false,
             "tags": [
                 "kneeling",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -54,27 +57,27 @@
         {
             "type": "lickingvagina",
             "actor": 0,
-            "target": 3
-        },
-        {
-            "type": "buttjob",
-            "actor": 1,
-            "target": 0
-        },
-        {
-            "type": "buttjob",
-            "actor": 2,
-            "target": 0
-        },
-        {
-            "type": "holdinghand",
-            "actor": 1,
             "target": 2
+        },
+        {
+            "type": "buttjob",
+            "actor": 3,
+            "target": 0
+        },
+        {
+            "type": "buttjob",
+            "actor": 1,
+            "target": 0
         },
         {
             "type": "holdinghand",
             "actor": 3,
-            "target": 2
+            "target": 1
+        },
+        {
+            "type": "holdinghand",
+            "actor": 2,
+            "target": 1
         }
     ],
     "tags": [

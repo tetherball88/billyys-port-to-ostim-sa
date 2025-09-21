@@ -31,7 +31,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -41,7 +42,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -51,7 +53,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -67,27 +70,27 @@
     "actions": [
         {
             "type": "kissing",
-            "actor": 1,
+            "actor": 2,
             "target": 3
         },
         {
             "type": "hug",
-            "actor": 1,
+            "actor": 2,
             "target": 3
         },
         {
             "type": "malemasturbation",
-            "actor": 2
-        },
-        {
-            "type": "handjob",
-            "actor": 3,
-            "target": 0
+            "actor": 0
         },
         {
             "type": "handjob",
             "actor": 3,
             "target": 1
+        },
+        {
+            "type": "handjob",
+            "actor": 3,
+            "target": 2
         }
     ],
     "tags": [

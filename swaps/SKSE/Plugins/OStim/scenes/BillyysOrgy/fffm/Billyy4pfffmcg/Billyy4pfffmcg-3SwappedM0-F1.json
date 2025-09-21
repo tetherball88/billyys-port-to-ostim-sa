@@ -44,7 +44,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "squatting"
+                "squatting",
+                "animationIndex3"
             ],
             "animationIndex": 3
         },
@@ -53,7 +54,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -62,7 +64,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "squatting"
+                "squatting",
+                "animationIndex2"
             ],
             "animationIndex": 2
         }
@@ -71,17 +74,17 @@
         {
             "type": "vaginalsex",
             "actor": 0,
-            "target": 2,
-            "performer": 2
+            "target": 3,
+            "performer": 3
         },
         {
             "type": "lickingvagina",
             "actor": 0,
-            "target": 3
+            "target": 1
         },
         {
             "type": "handjob",
-            "actor": 1,
+            "actor": 2,
             "target": 0
         }
     ],

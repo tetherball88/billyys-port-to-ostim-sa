@@ -27,7 +27,8 @@
                 "kneeling",
                 "bendover",
                 "ontop",
-                "climaxing"
+                "climaxing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -37,7 +38,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback",
-                "onbottom"
+                "onbottom",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -46,17 +48,17 @@
         {
             "type": "vaginalsex",
             "actor": 0,
-            "target": 2
+            "target": 1
         },
         {
             "type": "pullinghair",
             "actor": 0,
-            "target": 2
+            "target": 1
         },
         {
             "type": "rubbingclitoris",
-            "actor": 1,
-            "target": 1
+            "actor": 2,
+            "target": 2
         }
     ],
     "tags": [

@@ -46,7 +46,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback",
-                "onbottom"
+                "onbottom",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -56,7 +57,8 @@
             "feetOnGround": false,
             "tags": [
                 "sitting",
-                "ontop"
+                "ontop",
+                "animationIndex3"
             ],
             "animationIndex": 3
         },
@@ -65,7 +67,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex4"
             ],
             "animationIndex": 4
         },
@@ -74,7 +77,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -83,33 +87,33 @@
         {
             "type": "blowjob",
             "actor": 0,
-            "target": 2,
+            "target": 1,
             "performer": 0
         },
         {
             "type": "holdingbody",
             "actor": 0,
-            "target": 3
-        },
-        {
-            "type": "cunnilingus",
-            "actor": 3,
-            "target": 1
-        },
-        {
-            "type": "rimjob",
-            "actor": 4,
-            "target": 1
-        },
-        {
-            "type": "vaginalfingering",
-            "actor": 3,
             "target": 2
         },
         {
+            "type": "cunnilingus",
+            "actor": 2,
+            "target": 4
+        },
+        {
+            "type": "rimjob",
+            "actor": 3,
+            "target": 4
+        },
+        {
+            "type": "vaginalfingering",
+            "actor": 2,
+            "target": 1
+        },
+        {
             "type": "pattinghead",
-            "actor": 1,
-            "target": 3
+            "actor": 4,
+            "target": 2
         }
     ],
     "tags": [

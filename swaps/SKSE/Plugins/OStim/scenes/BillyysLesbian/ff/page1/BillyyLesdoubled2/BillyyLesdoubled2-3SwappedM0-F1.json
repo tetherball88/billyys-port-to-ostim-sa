@@ -36,7 +36,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback",
-                "spreadlegs"
+                "spreadlegs",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -46,26 +47,13 @@
             "feetOnGround": true,
             "tags": [
                 "lyingback",
-                "spreadlegs"
+                "spreadlegs",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
     ],
     "actions": [
-        {
-            "type": "vaginaltoying",
-            "actor": 0,
-            "target": 0
-        },
-        {
-            "type": "femalemasturbation",
-            "actor": 0
-        },
-        {
-            "type": "holdingfoot",
-            "actor": 1,
-            "target": 0
-        },
         {
             "type": "vaginaltoying",
             "actor": 1,
@@ -74,6 +62,20 @@
         {
             "type": "femalemasturbation",
             "actor": 1
+        },
+        {
+            "type": "holdingfoot",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "vaginaltoying",
+            "actor": 0,
+            "target": 0
+        },
+        {
+            "type": "femalemasturbation",
+            "actor": 0
         }
     ],
     "tags": [

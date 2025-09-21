@@ -25,7 +25,8 @@
             "feetOnGround": false,
             "tags": [
                 "allfours",
-                "climaxing"
+                "climaxing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -34,7 +35,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingfront"
+                "lyingfront",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -43,21 +45,21 @@
         {
             "type": "lickingvagina",
             "actor": 0,
-            "target": 2
+            "target": 1
         },
         {
             "type": "hug",
             "actor": 0,
-            "target": 2
+            "target": 1
         },
         {
             "type": "lickingpenis",
-            "actor": 1,
+            "actor": 2,
             "target": 0
         },
         {
             "type": "blowjob",
-            "actor": 2,
+            "actor": 1,
             "target": 0
         }
     ],

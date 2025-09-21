@@ -44,7 +44,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "allfours"
+                "allfours",
+                "animationIndex3"
             ],
             "animationIndex": 3
         },
@@ -53,7 +54,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex4"
             ],
             "animationIndex": 4
         },
@@ -62,7 +64,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -71,7 +74,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "sitting"
+                "sitting",
+                "animationIndex2"
             ],
             "animationIndex": 2
         }
@@ -79,28 +83,28 @@
     "actions": [
         {
             "type": "blowjob",
-            "actor": 3,
+            "actor": 1,
             "target": 0
         },
         {
             "type": "lickingpenis",
-            "actor": 1,
+            "actor": 3,
             "target": 0
         },
         {
             "type": "pattinghead",
             "actor": 0,
-            "target": 3
+            "target": 1
         },
         {
             "type": "vaginalfingering",
-            "actor": 2,
-            "target": 3
+            "actor": 4,
+            "target": 1
         },
         {
             "type": "rubbingclitoris",
-            "actor": 4,
-            "target": 4
+            "actor": 2,
+            "target": 2
         }
     ],
     "tags": [

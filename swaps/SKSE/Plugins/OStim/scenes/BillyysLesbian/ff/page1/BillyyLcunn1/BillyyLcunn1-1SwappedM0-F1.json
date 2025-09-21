@@ -31,7 +31,8 @@
             "feetOnGround": false,
             "tags": [
                 "kneeling",
-                "ontop"
+                "ontop",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -41,7 +42,8 @@
             "feetOnGround": true,
             "tags": [
                 "lyingback",
-                "onbottom"
+                "onbottom",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -49,11 +51,11 @@
     "actions": [
         {
             "type": "femalemasturbation",
-            "actor": 0
+            "actor": 1
         },
         {
             "type": "femalemasturbation",
-            "actor": 1
+            "actor": 0
         }
     ],
     "tags": [

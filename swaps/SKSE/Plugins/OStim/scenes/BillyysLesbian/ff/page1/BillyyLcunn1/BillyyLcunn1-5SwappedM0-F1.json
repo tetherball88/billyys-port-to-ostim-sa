@@ -16,7 +16,8 @@
             "tags": [
                 "sitting",
                 "ontop",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -27,7 +28,8 @@
             "tags": [
                 "lyingback",
                 "onbottom",
-                "climaxing"
+                "climaxing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -35,12 +37,12 @@
     "actions": [
         {
             "type": "femalemasturbation",
-            "actor": 0
+            "actor": 1
         },
         {
             "type": "lickingvagina",
-            "actor": 0,
-            "target": 1
+            "actor": 1,
+            "target": 0
         }
     ],
     "tags": [

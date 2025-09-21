@@ -30,7 +30,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "allfours"
+                "allfours",
+                "animationIndex3"
             ],
             "animationIndex": 3
         },
@@ -39,7 +40,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -48,7 +50,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "allfours"
+                "allfours",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -57,7 +60,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex2"
             ],
             "animationIndex": 2
         }
@@ -65,18 +69,18 @@
     "actions": [
         {
             "type": "kissing",
-            "actor": 0,
-            "target": 2
+            "actor": 1,
+            "target": 3
         },
         {
             "type": "hug",
-            "actor": 0,
-            "target": 2
+            "actor": 1,
+            "target": 3
         },
         {
             "type": "kissing",
-            "actor": 1,
-            "target": 3
+            "actor": 2,
+            "target": 0
         }
     ],
     "tags": [

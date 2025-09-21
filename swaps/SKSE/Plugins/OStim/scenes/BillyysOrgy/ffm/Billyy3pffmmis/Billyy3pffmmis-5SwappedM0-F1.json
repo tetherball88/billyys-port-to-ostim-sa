@@ -26,7 +26,8 @@
             "tags": [
                 "kneeling",
                 "ontop",
-                "climaxing"
+                "climaxing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -37,7 +38,8 @@
             "tags": [
                 "lyingback",
                 "onbottom",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -45,20 +47,20 @@
     "actions": [
         {
             "type": "grindingpenis",
-            "actor": 1,
+            "actor": 2,
             "target": 0,
             "performer": 0
         },
         {
             "type": "grindingpenis",
-            "actor": 2,
+            "actor": 1,
             "target": 0,
             "performer": 0
         },
         {
             "type": "hug",
             "actor": 0,
-            "target": 2
+            "target": 1
         }
     ],
     "tags": [

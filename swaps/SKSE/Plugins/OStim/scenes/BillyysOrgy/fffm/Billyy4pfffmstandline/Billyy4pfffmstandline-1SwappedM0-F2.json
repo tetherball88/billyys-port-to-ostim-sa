@@ -39,7 +39,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -48,7 +49,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex3"
             ],
             "animationIndex": 3
         },
@@ -57,7 +59,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -69,13 +72,13 @@
         },
         {
             "type": "hug",
-            "actor": 2,
-            "target": 1
+            "actor": 1,
+            "target": 3
         },
         {
             "type": "hug",
-            "actor": 3,
-            "target": 1
+            "actor": 2,
+            "target": 3
         }
     ],
     "tags": [

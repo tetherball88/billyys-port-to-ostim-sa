@@ -35,7 +35,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "sitting"
+                "sitting",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "BillyyL3porgy1-5"
@@ -47,7 +48,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex2"
             ],
             "autoTransitions": {
                 "climax": "BillyyL3porgy1-5"
@@ -59,7 +61,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "BillyyL3porgy1-5"
@@ -70,18 +73,18 @@
     "actions": [
         {
             "type": "lickingvagina",
+            "actor": 2,
+            "target": 0
+        },
+        {
+            "type": "lickingvagina",
             "actor": 0,
             "target": 1
         },
         {
-            "type": "lickingvagina",
-            "actor": 1,
-            "target": 2
-        },
-        {
             "type": "pattinghead",
-            "actor": 2,
-            "target": 1
+            "actor": 1,
+            "target": 0
         }
     ],
     "tags": [

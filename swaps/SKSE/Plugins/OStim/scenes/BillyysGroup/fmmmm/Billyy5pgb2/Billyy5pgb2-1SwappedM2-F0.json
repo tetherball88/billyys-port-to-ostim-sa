@@ -31,7 +31,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -41,7 +42,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex3"
             ],
             "animationIndex": 3
         },
@@ -51,7 +53,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -61,7 +64,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -77,20 +81,20 @@
     "actions": [
         {
             "type": "vaginalsex",
-            "actor": 0,
+            "actor": 2,
             "target": 4
         },
         {
             "type": "malemasturbation",
-            "actor": 1
-        },
-        {
-            "type": "malemasturbation",
-            "actor": 2
-        },
-        {
-            "type": "malemasturbation",
             "actor": 3
+        },
+        {
+            "type": "malemasturbation",
+            "actor": 0
+        },
+        {
+            "type": "malemasturbation",
+            "actor": 1
         }
     ],
     "tags": [

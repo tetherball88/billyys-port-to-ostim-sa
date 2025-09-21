@@ -35,7 +35,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "sitting"
+                "sitting",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "BillyyLesdoubled2-5"
@@ -47,7 +48,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "sitting"
+                "sitting",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "BillyyLesdoubled2-5"
@@ -58,13 +60,13 @@
     "actions": [
         {
             "type": "vaginaltoying",
-            "actor": 0,
-            "target": 0
+            "actor": 1,
+            "target": 1
         },
         {
             "type": "vaginaltoying",
-            "actor": 1,
-            "target": 1
+            "actor": 0,
+            "target": 0
         }
     ],
     "tags": [

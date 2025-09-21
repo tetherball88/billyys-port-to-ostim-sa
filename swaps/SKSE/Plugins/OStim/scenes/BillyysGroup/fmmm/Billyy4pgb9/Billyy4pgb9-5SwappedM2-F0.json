@@ -36,7 +36,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "Billyy4pgb9-6"
@@ -49,7 +50,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex2"
             ],
             "autoTransitions": {
                 "climax": "Billyy4pgb9-6"
@@ -62,7 +64,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "Billyy4pgb9-6"
@@ -84,24 +87,24 @@
     "actions": [
         {
             "type": "vaginalsex",
-            "actor": 0,
+            "actor": 2,
             "target": 3
         },
         {
             "type": "holdinghead",
-            "actor": 2,
+            "actor": 1,
             "target": 3
         },
         {
             "type": "blowjob",
             "actor": 3,
-            "target": 2,
-            "performer": 2
+            "target": 1,
+            "performer": 1
         },
         {
             "type": "handjob",
             "actor": 3,
-            "target": 1
+            "target": 0
         }
     ],
     "tags": [

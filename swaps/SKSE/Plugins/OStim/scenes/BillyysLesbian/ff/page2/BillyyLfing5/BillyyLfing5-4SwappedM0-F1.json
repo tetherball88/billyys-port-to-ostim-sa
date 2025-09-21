@@ -35,7 +35,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "BillyyLfing5-5"
@@ -47,7 +48,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex0"
             ],
             "animationIndex": 0,
             "autoTransitions": {
@@ -58,13 +60,13 @@
     "actions": [
         {
             "type": "vaginalfisting",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         },
         {
             "type": "holdingbody",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

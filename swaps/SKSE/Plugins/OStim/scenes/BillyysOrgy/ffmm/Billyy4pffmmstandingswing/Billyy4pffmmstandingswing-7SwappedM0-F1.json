@@ -41,7 +41,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "Billyy4pffmmstandingswing-8"
@@ -54,7 +55,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "Billyy4pffmmstandingswing-8"
@@ -67,7 +69,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "bendover"
+                "bendover",
+                "animationIndex3"
             ],
             "autoTransitions": {
                 "climax": "Billyy4pffmmstandingswing-8"
@@ -80,7 +83,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "bendover"
+                "bendover",
+                "animationIndex2"
             ],
             "autoTransitions": {
                 "climax": "Billyy4pffmmstandingswing-8"
@@ -92,22 +96,22 @@
         {
             "type": "vaginalsex",
             "actor": 0,
-            "target": 3
+            "target": 2
         },
         {
             "type": "vaginalsex",
             "actor": 1,
-            "target": 2
+            "target": 3
         },
         {
             "type": "holdinghand",
-            "actor": 2,
-            "target": 3
+            "actor": 3,
+            "target": 2
         },
         {
             "type": "kissing",
-            "actor": 2,
-            "target": 3
+            "actor": 3,
+            "target": 2
         }
     ],
     "tags": [

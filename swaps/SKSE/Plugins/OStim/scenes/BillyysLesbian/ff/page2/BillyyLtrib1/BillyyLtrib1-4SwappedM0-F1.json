@@ -35,7 +35,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "BillyyLtrib1-5"
@@ -48,7 +49,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingside",
-                "spreadlegs"
+                "spreadlegs",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "BillyyLtrib1-5"
@@ -59,8 +61,8 @@
     "actions": [
         {
             "type": "tribbing",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

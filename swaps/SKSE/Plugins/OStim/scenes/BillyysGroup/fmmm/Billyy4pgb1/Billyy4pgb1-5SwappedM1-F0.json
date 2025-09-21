@@ -16,7 +16,8 @@
             "feetOnGround": true,
             "tags": [
                 "lyingback",
-                "climaxing"
+                "climaxing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -27,7 +28,8 @@
             "feetOnGround": true,
             "tags": [
                 "squatting",
-                "climaxing"
+                "climaxing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -38,7 +40,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -55,29 +58,29 @@
     "actions": [
         {
             "type": "analsex",
-            "actor": 0,
-            "target": 3
-        },
-        {
-            "type": "holdingarm",
-            "actor": 0,
-            "target": 3
-        },
-        {
-            "type": "holdinghead",
             "actor": 1,
             "target": 3
         },
         {
-            "type": "vaginalsex",
+            "type": "holdingarm",
+            "actor": 1,
+            "target": 3
+        },
+        {
+            "type": "holdinghead",
             "actor": 2,
+            "target": 3
+        },
+        {
+            "type": "vaginalsex",
+            "actor": 0,
             "target": 3
         },
         {
             "type": "deepthroat",
             "actor": 3,
-            "target": 1,
-            "performer": 1
+            "target": 2,
+            "performer": 2
         }
     ],
     "tags": [

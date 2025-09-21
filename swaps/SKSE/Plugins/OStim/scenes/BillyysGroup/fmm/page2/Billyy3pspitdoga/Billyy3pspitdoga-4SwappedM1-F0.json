@@ -36,7 +36,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "sitting"
+                "sitting",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "Billyy3pspitdoga-5"
@@ -49,7 +50,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "Billyy3pspitdoga-5"
@@ -71,13 +73,13 @@
     "actions": [
         {
             "type": "analsex",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {
             "type": "deepthroat",
             "actor": 2,
-            "target": 1
+            "target": 0
         }
     ],
     "tags": [

@@ -36,7 +36,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -46,7 +47,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -63,19 +65,19 @@
     "actions": [
         {
             "type": "holdingleg",
-            "actor": 1,
+            "actor": 0,
             "target": 2
         },
         {
             "type": "vaginalsex",
-            "actor": 1,
+            "actor": 0,
             "target": 2
         },
         {
             "type": "deepthroat",
             "actor": 2,
-            "target": 0,
-            "performer": 0
+            "target": 1,
+            "performer": 1
         }
     ],
     "tags": [

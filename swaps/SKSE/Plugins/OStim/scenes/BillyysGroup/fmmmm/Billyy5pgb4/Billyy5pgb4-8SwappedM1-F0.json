@@ -36,7 +36,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex3"
             ],
             "autoTransitions": {
                 "climax": "Billyy5pgb4-9"
@@ -49,7 +50,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "Billyy5pgb4-9"
@@ -62,7 +64,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "Billyy5pgb4-9"
@@ -75,7 +78,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex2"
             ],
             "autoTransitions": {
                 "climax": "Billyy5pgb4-9"
@@ -98,32 +102,32 @@
     "actions": [
         {
             "type": "analsex",
-            "actor": 1,
+            "actor": 2,
             "target": 4
         },
         {
             "type": "holdingarm",
-            "actor": 1,
+            "actor": 2,
             "target": 4
         },
         {
             "type": "deepthroat",
             "actor": 4,
-            "target": 2,
-            "performer": 2
+            "target": 3,
+            "performer": 3
         },
         {
             "type": "holdinghead",
-            "actor": 2,
+            "actor": 3,
             "target": 4
         },
         {
             "type": "malemasturbation",
-            "actor": 0
+            "actor": 1
         },
         {
             "type": "malemasturbation",
-            "actor": 3
+            "actor": 0
         }
     ],
     "tags": [

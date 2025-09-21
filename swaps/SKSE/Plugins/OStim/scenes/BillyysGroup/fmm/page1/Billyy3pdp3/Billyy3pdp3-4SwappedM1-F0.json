@@ -37,7 +37,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback",
-                "onbottom"
+                "onbottom",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "Billyy3pdp3-5"
@@ -50,7 +51,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "Billyy3pdp3-5"
@@ -73,22 +75,22 @@
     "actions": [
         {
             "type": "analsex",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {
             "type": "holdingarm",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {
             "type": "vaginalsex",
-            "actor": 1,
+            "actor": 0,
             "target": 2
         },
         {
             "type": "holdingthigh",
-            "actor": 1,
+            "actor": 0,
             "target": 2
         }
     ],

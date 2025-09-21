@@ -44,7 +44,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -54,7 +55,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "spreadlegs"
+                "spreadlegs",
+                "animationIndex1"
             ],
             "animationIndex": 1
         }
@@ -63,27 +65,27 @@
         {
             "type": "analsex",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "holdingneck",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "hug",
             "actor": 0,
-            "target": 1
+            "target": 2
         },
         {
             "type": "holdingleg",
-            "actor": 2,
-            "target": 1
+            "actor": 1,
+            "target": 2
         },
         {
             "type": "rubbingclitoris",
-            "actor": 2,
-            "target": 1
+            "actor": 1,
+            "target": 2
         }
     ],
     "tags": [

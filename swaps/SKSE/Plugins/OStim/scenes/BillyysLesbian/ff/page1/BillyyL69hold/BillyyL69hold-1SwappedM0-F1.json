@@ -30,7 +30,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -39,7 +40,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "allfours"
+                "allfours",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -47,13 +49,13 @@
     "actions": [
         {
             "type": "lickingvagina",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         },
         {
             "type": "holdinghip",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

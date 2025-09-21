@@ -35,7 +35,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "allfours"
+                "allfours",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "BillyyLfing4-5"
@@ -48,7 +49,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingside",
-                "spreadlegs"
+                "spreadlegs",
+                "animationIndex0"
             ],
             "animationIndex": 0,
             "autoTransitions": {
@@ -59,13 +61,13 @@
     "actions": [
         {
             "type": "hug",
-            "actor": 0,
-            "target": 1
+            "actor": 1,
+            "target": 0
         },
         {
             "type": "vaginalfingering",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

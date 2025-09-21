@@ -15,7 +15,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -25,7 +26,8 @@
             "feetOnGround": true,
             "tags": [
                 "standing",
-                "climaxing"
+                "climaxing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -33,23 +35,23 @@
     "actions": [
         {
             "type": "vaginalfingering",
-            "actor": 0,
-            "target": 1
+            "actor": 1,
+            "target": 0
         },
         {
             "type": "holdinghead",
+            "actor": 1,
+            "target": 0
+        },
+        {
+            "type": "vaginalfingering",
             "actor": 0,
             "target": 1
         },
         {
-            "type": "vaginalfingering",
-            "actor": 1,
-            "target": 0
-        },
-        {
             "type": "hug",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

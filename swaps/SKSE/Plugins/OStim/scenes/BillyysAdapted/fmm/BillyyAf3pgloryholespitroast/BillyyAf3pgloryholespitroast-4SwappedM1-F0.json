@@ -36,7 +36,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "BillyyAf3pgloryholespitroast-5"
@@ -49,7 +50,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "BillyyAf3pgloryholespitroast-5"
@@ -72,14 +74,14 @@
     "actions": [
         {
             "type": "vaginalsex",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {
             "type": "blowjob",
             "actor": 2,
-            "target": 1,
-            "performer": 1
+            "target": 0,
+            "performer": 0
         }
     ],
     "noRandomSelection": true,

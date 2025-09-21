@@ -37,7 +37,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback",
-                "onbottom"
+                "onbottom",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "Billyy3pdp2-5"
@@ -50,7 +51,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "squatting"
+                "squatting",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "Billyy3pdp2-5"
@@ -73,17 +75,17 @@
     "actions": [
         {
             "type": "vaginalsex",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {
             "type": "analsex",
-            "actor": 1,
+            "actor": 0,
             "target": 2
         },
         {
             "type": "holdinghip",
-            "actor": 1,
+            "actor": 0,
             "target": 2
         }
     ],

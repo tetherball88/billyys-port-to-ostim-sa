@@ -16,7 +16,8 @@
             "feetOnGround": true,
             "tags": [
                 "kneeling",
-                "climaxing"
+                "climaxing",
+                "animationIndex3"
             ],
             "animationIndex": 3
         },
@@ -27,7 +28,8 @@
             "feetOnGround": false,
             "tags": [
                 "kneeling",
-                "climaxing"
+                "climaxing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -38,7 +40,8 @@
             "feetOnGround": false,
             "tags": [
                 "kneeling",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -49,7 +52,8 @@
             "feetOnGround": false,
             "tags": [
                 "kneeling",
-                "climaxing"
+                "climaxing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -66,25 +70,16 @@
     "actions": [
         {
             "type": "analsex",
-            "actor": 1,
-            "target": 4
-        },
-        {
-            "type": "malemasturbation",
-            "actor": 0
-        },
-        {
-            "type": "facial",
-            "actor": 0,
-            "target": 4
-        },
-        {
-            "type": "malemasturbation",
-            "actor": 2
-        },
-        {
-            "type": "facial",
             "actor": 2,
+            "target": 4
+        },
+        {
+            "type": "malemasturbation",
+            "actor": 1
+        },
+        {
+            "type": "facial",
+            "actor": 1,
             "target": 4
         },
         {
@@ -94,6 +89,15 @@
         {
             "type": "facial",
             "actor": 3,
+            "target": 4
+        },
+        {
+            "type": "malemasturbation",
+            "actor": 0
+        },
+        {
+            "type": "facial",
+            "actor": 0,
             "target": 4
         }
     ],

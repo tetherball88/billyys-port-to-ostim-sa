@@ -36,7 +36,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex2"
             ],
             "autoTransitions": {
                 "climax": "Billyy4pservgob-5"
@@ -49,7 +50,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex0"
             ],
             "autoTransitions": {
                 "climax": "Billyy4pservgob-5"
@@ -62,7 +64,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "Billyy4pservgob-5"
@@ -81,22 +84,22 @@
     "actions": [
         {
             "type": "holdinghead",
-            "actor": 0,
+            "actor": 1,
             "target": 3
         },
         {
             "type": "blowjob",
             "actor": 3,
-            "target": 1,
-            "performer": 0
+            "target": 2,
+            "performer": 1
+        },
+        {
+            "type": "malemasturbation",
+            "actor": 1
         },
         {
             "type": "malemasturbation",
             "actor": 0
-        },
-        {
-            "type": "malemasturbation",
-            "actor": 2
         }
     ],
     "tags": [
