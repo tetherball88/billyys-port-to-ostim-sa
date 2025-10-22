@@ -10,12 +10,12 @@
     "furniture": "table",
     "navigations": [
         {
-            "origin": "OStimTable2PStandingLeaningMF",
+            "origin": "BillyysFmTablePack",
             "description": "BillyysAdaptedFmTableHub",
             "icon": "OStim/billyy_pack"
         },
         {
-            "destination": "OStimTable2PStandingLeaningMF",
+            "destination": "BillyysFmTablePack",
             "description": "Return",
             "icon": "OStim/symbols/return",
             "priority": -1000
