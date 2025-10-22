@@ -1,0 +1,106 @@
+{
+    "name": "Billyy Lesbian 4p Orgy Standing",
+    "modpack": "BillyyAnimations",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyL4porgystand-3",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "BillyyL4porgystand-1",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "BillyysLesbianFfffHub",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyL4porgystand_2"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "rubbingclitoris",
+            "actor": 0,
+            "target": 2
+        },
+        {
+            "type": "hugging",
+            "actor": 0,
+            "target": 2
+        },
+        {
+            "type": "kissing",
+            "actor": 1,
+            "target": 3
+        },
+        {
+            "type": "rubbingclitoris",
+            "actor": 1,
+            "target": 3
+        },
+        {
+            "type": "hugging",
+            "actor": 1,
+            "target": 3
+        },
+        {
+            "type": "hugging",
+            "actor": 2,
+            "target": 0
+        },
+        {
+            "type": "hugging",
+            "actor": 2,
+            "target": 1
+        },
+        {
+            "type": "hugging",
+            "actor": 3,
+            "target": 1
+        }
+    ],
+    "tags": [
+        "billyy"
+    ]
+}
