@@ -1,0 +1,50 @@
+{
+    "name": "Billyy Amazon",
+    "modpack": "BillyyAnimations",
+    "length": 8.333333,
+    "destination": "BillyyAmazon-4",
+    "speeds": [
+        {
+            "animation": "BillyyAmazon_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": -6,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "squatting",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 1,
+            "performer": 1
+        },
+        {
+            "type": "holdingleg",
+            "actor": 1,
+            "target": 0
+        }
+    ],
+    "tags": [
+        "billyy",
+        "cowgirl",
+        "transition"
+    ]
+}

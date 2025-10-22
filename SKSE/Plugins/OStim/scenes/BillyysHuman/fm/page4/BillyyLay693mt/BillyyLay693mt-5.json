@@ -1,0 +1,51 @@
+{
+    "name": "Billyy Laying 69 3 Male Top",
+    "modpack": "BillyyAnimations",
+    "length": 8.333333,
+    "destination": "BillyyLay693mt-4",
+    "speeds": [
+        {
+            "animation": "BillyyLay693mt_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": -1,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "allfours",
+                "ontop",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "onbottom",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "lickingvagina",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "blowjob",
+            "actor": 1,
+            "target": 0
+        }
+    ],
+    "tags": [
+        "billyy",
+        "sixtynine",
+        "transition"
+    ]
+}
