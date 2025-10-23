@@ -11,7 +11,8 @@
         {
             "origin": "OStim1PStandingF",
             "description": "BillyysFPack",
-            "icon": "OStim/billyy_pack"
+            "icon": "OStim/billyy_pack",
+            "priority": -50
         },
         {
             "destination": "OStim1PStandingF",

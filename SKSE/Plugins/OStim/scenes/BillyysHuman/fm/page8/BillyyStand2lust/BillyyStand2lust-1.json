@@ -6,7 +6,7 @@
         {
             "origin": "BillyysHumanPage8",
             "description": "Billyy Standing 2 Lust",
-            "icon": "OStim/symbols/placeholder"
+            "icon": "OStim/sexual/thighjob_mf"
         },
         {
             "destination": "BillyyStand2lust-2",
@@ -46,8 +46,8 @@
     "actions": [
         {
             "type": "grindingthigh",
-            "actor": 0,
-            "target": 1
+            "actor": 1,
+            "target": 0
         },
         {
             "type": "holdingleg",

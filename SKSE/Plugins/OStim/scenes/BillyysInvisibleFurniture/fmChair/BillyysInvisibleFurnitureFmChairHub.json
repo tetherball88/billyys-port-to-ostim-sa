@@ -12,7 +12,8 @@
         {
             "origin": "OStimChair2PSittingStandingMF",
             "description": "BillyysInvisibleFurnitureFmChairHub",
-            "icon": "OStim/billyy_pack"
+            "icon": "OStim/billyy_pack",
+            "priority": -100
         },
         {
             "destination": "OStimChair2PSittingStandingMF",

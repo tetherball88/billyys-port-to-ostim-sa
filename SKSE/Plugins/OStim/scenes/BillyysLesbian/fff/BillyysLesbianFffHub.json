@@ -11,7 +11,8 @@
         {
             "origin": "OStim3PStandingFFF",
             "description": "BillyysLesbianFffHub",
-            "icon": "OStim/billyy_pack"
+            "icon": "OStim/billyy_pack",
+            "priority": -80
         },
         {
             "destination": "OStim3PStandingFFF",

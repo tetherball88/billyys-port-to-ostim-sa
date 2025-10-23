@@ -11,7 +11,8 @@
         {
             "origin": "BillyysFmPack",
             "description": "BillyysSpawnedFurnitureFmHub",
-            "icon": "OStim/billyy_pack"
+            "icon": "OStim/billyy_pack",
+            "priority": -50
         },
         {
             "destination": "BillyysFmPack",

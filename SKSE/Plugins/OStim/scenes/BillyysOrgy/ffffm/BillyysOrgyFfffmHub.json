@@ -11,7 +11,8 @@
         {
             "origin": "OStim5PStandingMFFFF",
             "description": "BillyysOrgyFfffmHub",
-            "icon": "OStim/billyy_pack"
+            "icon": "OStim/billyy_pack",
+            "priority": -100
         },
         {
             "destination": "OStim5PStandingMFFFF",

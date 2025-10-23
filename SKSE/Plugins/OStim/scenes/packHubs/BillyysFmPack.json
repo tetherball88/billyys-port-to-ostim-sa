@@ -11,7 +11,8 @@
         {
             "origin": "OStim2PStandingApartMF",
             "description": "BillyysFmPack",
-            "icon": "OStim/billyy_pack"
+            "icon": "OStim/billyy_pack",
+            "priority": -100
         },
         {
             "destination": "OStim2PStandingApartMF",

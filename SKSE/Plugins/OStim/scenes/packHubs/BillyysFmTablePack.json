@@ -12,7 +12,8 @@
         {
             "origin": "OStimTable2PStandingLeaningMF",
             "description": "BillyysFmTablePack",
-            "icon": "OStim/billyy_pack"
+            "icon": "OStim/billyy_pack",
+            "priority": -100
         },
         {
             "destination": "OStimTable2PStandingLeaningMF",
