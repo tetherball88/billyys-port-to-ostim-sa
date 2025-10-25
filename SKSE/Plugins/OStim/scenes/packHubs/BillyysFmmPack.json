@@ -12,7 +12,7 @@
             "origin": "OStim3PStandingMMF",
             "description": "BillyysFmmPack",
             "icon": "OStim/billyy_pack",
-            "priority": -50
+            "priority": -100
         },
         {
             "destination": "OStim3PStandingMMF",

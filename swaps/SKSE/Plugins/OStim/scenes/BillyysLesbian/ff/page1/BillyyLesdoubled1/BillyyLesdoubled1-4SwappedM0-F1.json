@@ -4,7 +4,7 @@
     "length": 2,
     "navigations": [
         {
-            "destination": "BillyyLesdoubled1-5",
+            "destination": "BillyyLesdoubled1-5SwappedM0-F1",
             "description": "Next(climax)",
             "icon": "OStim/symbols/climax"
         },
@@ -40,7 +40,7 @@
                 "animationIndex1"
             ],
             "autoTransitions": {
-                "climax": "BillyyLesdoubled1-5"
+                "climax": "BillyyLesdoubled1-5SwappedM0-F1"
             },
             "animationIndex": 1
         },
@@ -53,7 +53,7 @@
                 "animationIndex0"
             ],
             "autoTransitions": {
-                "climax": "BillyyLesdoubled1-5"
+                "climax": "BillyyLesdoubled1-5SwappedM0-F1"
             },
             "animationIndex": 0
         }

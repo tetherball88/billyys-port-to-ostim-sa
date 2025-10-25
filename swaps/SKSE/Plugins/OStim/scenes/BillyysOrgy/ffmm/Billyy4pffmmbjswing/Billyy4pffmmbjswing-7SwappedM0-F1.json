@@ -4,7 +4,7 @@
     "length": 2,
     "navigations": [
         {
-            "destination": "Billyy4pffmmbjswing-8",
+            "destination": "Billyy4pffmmbjswing-8SwappedM0-F1",
             "description": "Next(climax)",
             "icon": "OStim/symbols/climax"
         },
@@ -45,7 +45,7 @@
                 "animationIndex0"
             ],
             "autoTransitions": {
-                "climax": "Billyy4pffmmbjswing-8"
+                "climax": "Billyy4pffmmbjswing-8SwappedM0-F1"
             },
             "animationIndex": 0
         },
@@ -59,7 +59,7 @@
                 "animationIndex1"
             ],
             "autoTransitions": {
-                "climax": "Billyy4pffmmbjswing-8"
+                "climax": "Billyy4pffmmbjswing-8SwappedM0-F1"
             },
             "animationIndex": 1
         },

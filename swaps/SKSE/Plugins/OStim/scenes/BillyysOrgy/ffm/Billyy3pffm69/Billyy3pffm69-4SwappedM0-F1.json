@@ -4,7 +4,7 @@
     "length": 2,
     "navigations": [
         {
-            "destination": "Billyy3pffm69-5",
+            "destination": "Billyy3pffm69-5SwappedM0-F1",
             "description": "Next(climax)",
             "icon": "OStim/symbols/climax"
         },
@@ -39,7 +39,7 @@
                 "squatting"
             ],
             "autoTransitions": {
-                "climax": "Billyy3pffm69-5"
+                "climax": "Billyy3pffm69-5SwappedM0-F1"
             }
         },
         {
@@ -51,7 +51,7 @@
                 "animationIndex2"
             ],
             "autoTransitions": {
-                "climax": "Billyy3pffm69-5"
+                "climax": "Billyy3pffm69-5SwappedM0-F1"
             },
             "animationIndex": 2
         },
@@ -64,7 +64,7 @@
                 "animationIndex1"
             ],
             "autoTransitions": {
-                "climax": "Billyy3pffm69-5"
+                "climax": "Billyy3pffm69-5SwappedM0-F1"
             },
             "animationIndex": 1
         }
