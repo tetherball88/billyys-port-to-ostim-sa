@@ -1,0 +1,66 @@
+{
+    "name": "Billyy Doggy 6 Ass Up",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyDoggy6assup-5",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "BillyyDoggy6assup-3",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_regular_doggy_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyDoggy6assup_4"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": -5,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ],
+            "autoTransitions": {
+                "climax": "BillyyDoggy6assup-5"
+            }
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "allfours",
+                "facingaway"
+            ],
+            "autoTransitions": {
+                "climax": "BillyyDoggy6assup-5"
+            }
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghip"
+        }
+    ],
+    "tags": []
+}

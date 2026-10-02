@@ -1,0 +1,45 @@
+{
+    "name": "Billyy Laying Blowjob Upthrust",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyLayingbjup-5",
+    "speeds": [
+        {
+            "animation": "BillyyLayingbjup_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 1,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "allfours"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "performer": 0,
+            "type": "deepthroat"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghead"
+        }
+    ],
+    "tags": []
+}

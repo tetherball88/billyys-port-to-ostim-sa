@@ -1,0 +1,43 @@
+{
+    "name": "Billyy Tilted Wheel FaceFuck 2",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyTiltwff2-4",
+    "speeds": [
+        {
+            "animation": "BillyyTiltwff2_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "upsidedown"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "performer": 0,
+            "type": "blowjob"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "dom"
+    ]
+}

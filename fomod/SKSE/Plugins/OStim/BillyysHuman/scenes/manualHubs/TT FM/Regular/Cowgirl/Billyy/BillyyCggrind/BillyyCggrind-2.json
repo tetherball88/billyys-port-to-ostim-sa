@@ -1,0 +1,63 @@
+{
+    "name": "Billyy Cowgirl Grinding",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyCggrind-3",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "BillyyCggrind-1",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_regular_cowgirl_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyCggrind_2"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 1,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 1,
+            "performer": 1
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "mounting"
+        }
+    ],
+    "tags": [
+        "billyy",
+        "cowgirl"
+    ]
+}

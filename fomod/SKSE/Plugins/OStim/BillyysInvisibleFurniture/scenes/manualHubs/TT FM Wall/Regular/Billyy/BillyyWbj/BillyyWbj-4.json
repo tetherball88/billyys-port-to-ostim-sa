@@ -1,0 +1,67 @@
+{
+    "name": "Billyy Wall Blowjob",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyWbj-5",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "BillyyWbj-3",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_wall_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyWbj_4"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": -2,
+            "autoTransitions": {
+                "climax": "BillyyWbj-5"
+            }
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "kneeling"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "blowjob"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdingthigh"
+        }
+    ],
+    "tags": [],
+    "furniture": "wall",
+    "offset": {
+        "r": 180,
+        "y": 7
+    }
+}

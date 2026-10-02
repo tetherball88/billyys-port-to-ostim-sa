@@ -1,0 +1,52 @@
+{
+    "name": "Billyy Lesbian Cunnilingus 3 Behind",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyLcunn3-4",
+    "speeds": [
+        {
+            "animation": "BillyyLcunn3_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "handstanding",
+                "facingaway",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "lickingvagina",
+            "actor": 1,
+            "target": 0
+        },
+        {
+            "type": "holdingleg",
+            "actor": 1,
+            "target": 0
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "leglocking"
+        }
+    ],
+    "tags": [
+        "billyy",
+        "transition"
+    ]
+}

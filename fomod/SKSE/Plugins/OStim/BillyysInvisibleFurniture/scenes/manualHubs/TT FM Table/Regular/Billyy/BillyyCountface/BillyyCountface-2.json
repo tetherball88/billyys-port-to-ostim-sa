@@ -1,0 +1,71 @@
+{
+    "name": "Billyy Counter Facing",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyCountface-3",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "BillyyCountface-1",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_table_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyCountface_2"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 8
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "spreadlegs"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingleg"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghip"
+        }
+    ],
+    "tags": [
+        "standing"
+    ],
+    "furniture": "table",
+    "offset": {
+        "z": -12
+    }
+}

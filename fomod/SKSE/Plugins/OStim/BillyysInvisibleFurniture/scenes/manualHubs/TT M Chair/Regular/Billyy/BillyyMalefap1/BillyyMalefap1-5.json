@@ -1,0 +1,35 @@
+{
+    "name": "Billyy Chair Male Masturbation 1",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyMalefap1-4",
+    "speeds": [
+        {
+            "animation": "BillyyMalefap1_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "sitting",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 1
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "type": "malemasturbation"
+        }
+    ],
+    "tags": [],
+    "furniture": "chair",
+    "offset": {
+        "r": 180,
+        "y": 35
+    }
+}

@@ -1,0 +1,68 @@
+{
+    "name": "Billyy Wall Behind",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyWbehind-3",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "BillyyWbehind-1",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_wall_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyWbehind_2"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 0
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "bendover",
+                "facingaway"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghip"
+        }
+    ],
+    "tags": [
+        "doggystyle"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "r": 180,
+        "y": 7
+    }
+}

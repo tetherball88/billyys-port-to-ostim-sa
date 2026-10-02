@@ -1,0 +1,82 @@
+{
+    "name": "Billyy Counter LegUp",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyCountlegup-5",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "BillyyCountlegup-3",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_table_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyCountlegup_4"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 7,
+            "autoTransitions": {
+                "climax": "BillyyCountlegup-5"
+            }
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "spreadlegs"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female",
+            "autoTransitions": {
+                "climax": "BillyyCountlegup-5"
+            }
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingleg"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "hugging"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "hugging"
+        }
+    ],
+    "tags": [
+        "standing"
+    ],
+    "furniture": "table",
+    "offset": {
+        "z": -12
+    }
+}

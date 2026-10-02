@@ -1,0 +1,57 @@
+{
+    "name": "Billyy Cuffed Kneeling Handjob",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyChj-4",
+    "speeds": [
+        {
+            "animation": "BillyyChj_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "performer": 0,
+            "type": "handjob"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingarm"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghead"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "facial"
+        }
+    ],
+    "tags": [
+        "dom"
+    ]
+}

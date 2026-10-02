@@ -1,0 +1,52 @@
+{
+    "name": "Billyy Tilted Wheel Fisting",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyTiltwfist-4",
+    "speeds": [
+        {
+            "animation": "BillyyTiltwfist_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "upsidedown",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalfisting"
+        },
+        {
+            "actor": 0,
+            "type": "malemasturbation"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "cumonchest"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "dom"
+    ]
+}

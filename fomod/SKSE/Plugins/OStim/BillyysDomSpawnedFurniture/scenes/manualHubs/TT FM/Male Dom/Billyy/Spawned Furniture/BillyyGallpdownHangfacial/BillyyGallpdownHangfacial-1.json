@@ -1,0 +1,62 @@
+{
+    "name": "Billyy Gallows Pole (Upside down) Facial",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_male_dom_billyy_spawned_furniture",
+            "description": "Billyy Gallows Pole (Upside down) Facial",
+            "icon": "OStim/sexual/malemasturbation"
+        },
+        {
+            "destination": "BillyyGallpdownHangfacial-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_male_dom_billyy_spawned_furniture",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyGallpdownHangfacial_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 1,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "upsidedown",
+                "suspended"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "breastslapping"
+        },
+        {
+            "actor": 0,
+            "type": "malemasturbation"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "dom"
+    ]
+}

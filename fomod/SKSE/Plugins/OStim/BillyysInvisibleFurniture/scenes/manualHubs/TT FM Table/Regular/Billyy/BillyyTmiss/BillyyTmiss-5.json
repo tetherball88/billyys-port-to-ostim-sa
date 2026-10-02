@@ -1,0 +1,48 @@
+{
+    "name": "Billyy Table Missionary",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyTmiss-4",
+    "speeds": [
+        {
+            "animation": "BillyyTmiss_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 2
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingleg"
+        }
+    ],
+    "tags": [
+        "butterfly"
+    ],
+    "furniture": "table"
+}

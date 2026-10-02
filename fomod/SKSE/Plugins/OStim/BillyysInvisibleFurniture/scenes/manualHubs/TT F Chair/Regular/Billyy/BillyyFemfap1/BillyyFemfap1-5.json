@@ -1,0 +1,34 @@
+{
+    "name": "Billyy Chair Female Masturbation 1",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyFemfap1-4",
+    "speeds": [
+        {
+            "animation": "BillyyFemfap1_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "sitting",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "type": "femalemasturbation"
+        }
+    ],
+    "tags": [],
+    "furniture": "chair",
+    "offset": {
+        "r": 180,
+        "y": 35
+    }
+}

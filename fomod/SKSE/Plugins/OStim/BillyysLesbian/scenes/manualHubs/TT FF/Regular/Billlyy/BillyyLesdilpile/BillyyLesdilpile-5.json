@@ -1,0 +1,54 @@
+{
+    "name": "Billyy Lesbian Dildo Piledriver",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyLesdilpile-4",
+    "speeds": [
+        {
+            "animation": "BillyyLesdilpile_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "sitting",
+                "facingaway",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "lickingvagina",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "analtoying",
+            "actor": 1,
+            "target": 0
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdingleg"
+        }
+    ],
+    "tags": [
+        "billyy",
+        "facesitting",
+        "transition"
+    ]
+}

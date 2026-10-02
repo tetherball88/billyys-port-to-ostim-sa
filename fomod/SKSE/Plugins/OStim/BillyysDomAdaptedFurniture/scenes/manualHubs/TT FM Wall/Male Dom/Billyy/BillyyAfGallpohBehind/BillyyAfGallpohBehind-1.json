@@ -1,0 +1,72 @@
+{
+    "name": "Billyy Gallows Pole (Overhead) Behind",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_wall_male_dom_billyy",
+            "description": "Billyy Gallows Pole (Overhead) Behind",
+            "icon": "OStim/sexual/wheelbarrow_holdingfeet_mf"
+        },
+        {
+            "destination": "BillyyAfGallpohBehind-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_wall_male_dom_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyAfGallpohBehind_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 5,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "facingaway"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingthigh"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghip"
+        }
+    ],
+    "tags": [
+        "dom",
+        "bodyguard"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "y": 20
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "name": "Billyy Counter Standing",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyCountstand-4",
+    "speeds": [
+        {
+            "animation": "BillyyCountstand_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 5
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "facingaway",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "hugging"
+        }
+    ],
+    "tags": [
+        "bodyguard"
+    ],
+    "furniture": "table",
+    "offset": {
+        "z": -12
+    }
+}

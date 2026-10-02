@@ -1,0 +1,50 @@
+{
+    "name": "Billyy Yoke Laying Back Anal",
+    "modpack": "Billyy",
+    "length": 8,
+    "destination": "BillyyYlayba-4",
+    "speeds": [
+        {
+            "animation": "BillyyYlayba_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 7,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "onbottom",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "lyingback",
+                "ontop",
+                "spreadlegs",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "analsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingthigh"
+        }
+    ],
+    "tags": [
+        "dom"
+    ]
+}

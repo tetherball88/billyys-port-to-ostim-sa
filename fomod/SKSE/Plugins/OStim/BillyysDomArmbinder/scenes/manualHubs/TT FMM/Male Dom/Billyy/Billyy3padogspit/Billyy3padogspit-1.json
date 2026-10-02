@@ -1,0 +1,82 @@
+{
+    "name": "Billyy 3p Armbinder Doggy Spitroast",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fmm_male_dom_billyy",
+            "description": "Billyy 3p Armbinder Doggy Spitroast",
+            "icon": "OStim/sexual/doggystyle_mf"
+        },
+        {
+            "destination": "Billyy3padogspit-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fmm_male_dom_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "Billyy3padogspit_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "sosBend": 1,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "bendover"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "holdinghip"
+        },
+        {
+            "actor": 2,
+            "target": 0,
+            "type": "blowjob"
+        },
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "pattinghead"
+        }
+    ],
+    "tags": [
+        "dom",
+        "doggystyle",
+        "spitroast"
+    ]
+}

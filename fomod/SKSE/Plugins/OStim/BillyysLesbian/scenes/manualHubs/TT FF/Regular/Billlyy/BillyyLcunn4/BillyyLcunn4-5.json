@@ -1,0 +1,51 @@
+{
+    "name": "Billyy Lesbian Cunnilingus 4 Standing",
+    "modpack": "Billyy",
+    "length": 8,
+    "destination": "BillyyLcunn4-4",
+    "speeds": [
+        {
+            "animation": "BillyyLcunn4_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "lickingvagina",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "holdinghead",
+            "actor": 1,
+            "target": 0
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingthigh"
+        }
+    ],
+    "tags": [
+        "billyy",
+        "transition"
+    ]
+}

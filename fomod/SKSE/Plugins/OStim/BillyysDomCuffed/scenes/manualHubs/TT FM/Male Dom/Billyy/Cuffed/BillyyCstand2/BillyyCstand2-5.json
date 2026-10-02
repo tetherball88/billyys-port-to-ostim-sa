@@ -1,0 +1,50 @@
+{
+    "name": "Billyy Cuffed Standing 2",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyCstand2-4",
+    "speeds": [
+        {
+            "animation": "BillyyCstand2_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": -1,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "facingaway",
+                "bendover",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingarm"
+        }
+    ],
+    "tags": [
+        "dom",
+        "doggystyle"
+    ]
+}

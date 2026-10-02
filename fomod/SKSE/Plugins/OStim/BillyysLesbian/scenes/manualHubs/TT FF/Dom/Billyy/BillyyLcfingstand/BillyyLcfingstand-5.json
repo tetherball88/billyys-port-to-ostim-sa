@@ -1,0 +1,45 @@
+{
+    "name": "Billyy Lesbian Cuffed Standing Finger",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyLcfingstand-4",
+    "speeds": [
+        {
+            "animation": "BillyyLcfingstand_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "facingaway",
+                "bendover",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "pullinghair"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "vaginalfingering"
+        }
+    ],
+    "tags": []
+}

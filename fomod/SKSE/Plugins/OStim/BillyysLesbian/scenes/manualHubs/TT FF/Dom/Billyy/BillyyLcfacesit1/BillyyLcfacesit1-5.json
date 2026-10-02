@@ -1,0 +1,39 @@
+{
+    "name": "Billyy Lesbian Cuffed Facesit 1",
+    "modpack": "Billyy",
+    "length": 8,
+    "destination": "BillyyLcfacesit1-4",
+    "speeds": [
+        {
+            "animation": "BillyyLcfacesit1_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "performer": 1,
+            "type": "vulvallicking"
+        }
+    ],
+    "tags": []
+}

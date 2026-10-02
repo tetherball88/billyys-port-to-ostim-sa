@@ -1,0 +1,51 @@
+{
+    "name": "Billyy Gallows Pole (Strappedo) Bent Over",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyGallpstrapBentover-4",
+    "speeds": [
+        {
+            "animation": "BillyyGallpstrapBentover_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "bendover",
+                "facingaway",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghip"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "dom",
+        "doggystyle"
+    ]
+}

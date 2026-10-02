@@ -1,0 +1,69 @@
+{
+    "name": "Billyy 3p Yoke Doggy DP",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "Billyy3pydoggydp-4",
+    "speeds": [
+        {
+            "animation": "Billyy3pydoggydp_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 7,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "kneeling",
+                "bendover",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "analsex"
+        },
+        {
+            "actor": 2,
+            "target": 0,
+            "type": "mounting"
+        },
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "holdinghip"
+        }
+    ],
+    "tags": [
+        "dom",
+        "cowgirl",
+        "doggystyle"
+    ]
+}

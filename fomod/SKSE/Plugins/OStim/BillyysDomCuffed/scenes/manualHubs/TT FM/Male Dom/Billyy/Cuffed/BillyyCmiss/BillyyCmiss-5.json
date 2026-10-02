@@ -1,0 +1,48 @@
+{
+    "name": "Billyy Cuffed Missionary",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyCmiss-4",
+    "speeds": [
+        {
+            "animation": "BillyyCmiss_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingleg"
+        }
+    ],
+    "tags": [
+        "dom",
+        "butterfly"
+    ]
+}

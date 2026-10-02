@@ -1,0 +1,43 @@
+{
+    "name": "Billyy Lesbian Armbinder Kneeling Finger",
+    "modpack": "Billyy",
+    "length": 8,
+    "destination": "BillyyLafingsit-4",
+    "speeds": [
+        {
+            "animation": "BillyyLafingsit_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "vulvalrubbing"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "pullinghair"
+        }
+    ],
+    "tags": []
+}

@@ -1,0 +1,85 @@
+{
+    "name": "Billyy 4p FFMM Kneeling Blowjob Swing",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "Billyy4pffmmbjswing-7",
+    "speeds": [
+        {
+            "animation": "Billyy4pffmmbjswing_8"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 3,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ],
+            "offset": {
+                "z": -3
+            }
+        }
+    ],
+    "actions": [
+        {
+            "type": "deepthroating",
+            "actor": 3,
+            "target": 0,
+            "performer": 0
+        },
+        {
+            "type": "holdinghead",
+            "actor": 0,
+            "target": 3
+        },
+        {
+            "type": "blowjob",
+            "actor": 2,
+            "target": 1,
+            "performer": 1
+        },
+        {
+            "type": "holdinghead",
+            "actor": 1,
+            "target": 2
+        },
+        {
+            "type": "holdinghand",
+            "actor": 3,
+            "target": 2
+        }
+    ],
+    "tags": [
+        "billyy",
+        "transition"
+    ]
+}

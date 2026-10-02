@@ -1,0 +1,68 @@
+{
+    "name": "Billyy Cowgirl Hand Holding",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyCghand-4",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "BillyyCghand-2",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_regular_cowgirl_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyCghand_3"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 6,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "performer": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "mounting"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdinghand"
+        }
+    ],
+    "tags": [
+        "romantic",
+        "cowgirl"
+    ]
+}

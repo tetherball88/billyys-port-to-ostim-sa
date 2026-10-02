@@ -1,0 +1,52 @@
+{
+    "name": "Billyy Table Facefuck",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyTbff-4",
+    "speeds": [
+        {
+            "animation": "BillyyTbff_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 1
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "performer": 0,
+            "type": "deepthroating"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalfingering"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdinghip"
+        }
+    ],
+    "tags": [],
+    "furniture": "table"
+}

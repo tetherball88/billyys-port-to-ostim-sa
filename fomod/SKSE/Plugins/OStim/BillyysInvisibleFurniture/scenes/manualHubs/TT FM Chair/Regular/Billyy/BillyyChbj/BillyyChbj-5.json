@@ -1,0 +1,50 @@
+{
+    "name": "Billyy Chair Blowjob",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyChbj-4",
+    "speeds": [
+        {
+            "animation": "BillyyChbj_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": -1,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "bendover"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "deepthroat"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingthigh"
+        }
+    ],
+    "tags": [],
+    "furniture": "chair",
+    "offset": {
+        "r": 180,
+        "y": 33
+    }
+}

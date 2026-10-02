@@ -1,0 +1,56 @@
+{
+    "name": "Billyy Chair Cowgirl",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyChcow-4",
+    "speeds": [
+        {
+            "animation": "BillyyChcow_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 1,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting",
+                "onbottom",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting",
+                "spreadlegs",
+                "ontop",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "performer": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingleg"
+        }
+    ],
+    "tags": [
+        "cowgirl"
+    ],
+    "furniture": "chair",
+    "offset": {
+        "r": 180,
+        "y": 33
+    }
+}

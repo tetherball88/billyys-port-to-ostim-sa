@@ -1,0 +1,84 @@
+{
+    "name": "Billyy 3p Cuffed Doggy Spitroast",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "Billyy3pcdogspit-4",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "Billyy3pcdogspit-2",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fmm_male_dom_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "Billyy3pcdogspit_3"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 3,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "bendover"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "holdinghip"
+        },
+        {
+            "actor": 2,
+            "target": 0,
+            "performer": 0,
+            "type": "deepthroating"
+        },
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "holdinghead"
+        }
+    ],
+    "tags": [
+        "dom",
+        "doggystyle",
+        "spitroast"
+    ]
+}

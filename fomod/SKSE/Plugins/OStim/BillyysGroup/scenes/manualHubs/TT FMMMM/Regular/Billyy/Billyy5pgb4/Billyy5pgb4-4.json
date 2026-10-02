@@ -1,0 +1,110 @@
+{
+    "name": "Billyy 5p Gangbang 4 Doggy MMMMF",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "Billyy5pgb4-3",
+    "speeds": [
+        {
+            "animation": "Billyy5pgb4_4"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "sosBend": 2,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "bendover",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 4
+        },
+        {
+            "type": "holdinghip",
+            "actor": 0,
+            "target": 4
+        },
+        {
+            "type": "deepthroat",
+            "actor": 4,
+            "target": 3,
+            "performer": 3
+        },
+        {
+            "type": "holdinghead",
+            "actor": 3,
+            "target": 4
+        },
+        {
+            "type": "malemasturbation",
+            "actor": 1
+        },
+        {
+            "type": "malemasturbation",
+            "actor": 2
+        },
+        {
+            "actor": 1,
+            "target": 4,
+            "type": "ejaculation_on_chest"
+        },
+        {
+            "actor": 2,
+            "target": 4,
+            "type": "ejaculation_on_chest"
+        }
+    ],
+    "tags": [
+        "billyy",
+        "transition",
+        "doggystyle",
+        "spitroast"
+    ]
+}

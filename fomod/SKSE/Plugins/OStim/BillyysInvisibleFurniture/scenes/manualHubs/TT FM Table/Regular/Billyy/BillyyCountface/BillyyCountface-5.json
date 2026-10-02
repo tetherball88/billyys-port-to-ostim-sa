@@ -1,0 +1,62 @@
+{
+    "name": "Billyy Counter Facing",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyCountface-4",
+    "speeds": [
+        {
+            "animation": "BillyyCountface_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 7
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "suspended",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "leglocking"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "hugging"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "kissing"
+        }
+    ],
+    "tags": [
+        "romantic",
+        "carry"
+    ],
+    "furniture": "table",
+    "offset": {
+        "z": -12
+    }
+}

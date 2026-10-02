@@ -1,0 +1,74 @@
+{
+    "name": "Billyy",
+    "modpack": "Billyy",
+    "length": 10.0,
+    "speeds": [
+        {
+            "animation": "OStim5PStandingMMMMF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "tt_fmmmm_regular",
+            "description": "Billyy",
+            "icon": "OStim/billyy_pack"
+        },
+        {
+            "destination": "tt_fmmmm_regular",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true,
+            "sosBend": -10,
+            "lookUp": -50,
+            "lookLeft": 40
+        },
+        {
+            "intendedSex": "male",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true,
+            "sosBend": -10,
+            "lookUp": -30,
+            "lookLeft": 10
+        },
+        {
+            "intendedSex": "male",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true,
+            "sosBend": -10
+        },
+        {
+            "intendedSex": "male",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true,
+            "sosBend": -10
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true,
+            "lookUp": 20,
+            "lookLeft": -80
+        }
+    ],
+    "noRandomSelection": true
+}

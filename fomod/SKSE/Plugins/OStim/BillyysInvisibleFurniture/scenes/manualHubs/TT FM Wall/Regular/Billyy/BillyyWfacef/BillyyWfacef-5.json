@@ -1,0 +1,50 @@
+{
+    "name": "Billyy Wall Facefuck",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyWfacef-4",
+    "speeds": [
+        {
+            "animation": "BillyyWfacef_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": -7
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "squatting"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "performer": 0,
+            "type": "deepthroating"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdingthigh"
+        }
+    ],
+    "tags": [],
+    "furniture": "wall",
+    "offset": {
+        "r": 180,
+        "y": 7
+    }
+}

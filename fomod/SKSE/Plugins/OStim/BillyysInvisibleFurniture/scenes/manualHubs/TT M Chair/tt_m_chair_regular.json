@@ -1,0 +1,38 @@
+{
+    "name": "Regular",
+    "modpack": "Billyy",
+    "length": 2.0,
+    "furniture": "chair",
+    "speeds": [
+        {
+            "animation": "OStimBench1PSittingM"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "tt_m_chair",
+            "description": "Regular",
+            "icon": "OStim/positional/assup_m",
+            "priority": 0
+        },
+        {
+            "destination": "tt_m_chair",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "tags": [
+                "sitting"
+            ],
+            "feetOnGround": false
+        }
+    ],
+    "noRandomSelection": true
+}

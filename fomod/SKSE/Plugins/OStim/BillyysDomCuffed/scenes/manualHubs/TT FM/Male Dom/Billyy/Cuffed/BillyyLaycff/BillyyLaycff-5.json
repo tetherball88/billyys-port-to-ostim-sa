@@ -1,0 +1,44 @@
+{
+    "name": "Billyy Cuffed Laying FaceFuck",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyLaycff-4",
+    "speeds": [
+        {
+            "animation": "BillyyLaycff_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 1,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "allfours",
+                "ontop",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "onbottom"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "performer": 0,
+            "type": "deepthroat"
+        }
+    ],
+    "tags": [
+        "dom"
+    ]
+}

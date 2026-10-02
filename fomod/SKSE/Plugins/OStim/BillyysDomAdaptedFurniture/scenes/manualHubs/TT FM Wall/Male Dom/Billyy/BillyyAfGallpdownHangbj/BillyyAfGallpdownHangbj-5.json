@@ -1,0 +1,55 @@
+{
+    "name": "Billyy Gallows Pole (Upside down) Hanging Blowjob",
+    "modpack": "Billyy",
+    "length": 8,
+    "destination": "BillyyAfGallpdownHangbj-4",
+    "speeds": [
+        {
+            "animation": "BillyyAfGallpdownHangbj_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "upsidedown",
+                "suspended",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "deepthroat"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "lickingvagina"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "hugging"
+        }
+    ],
+    "tags": [
+        "dom",
+        "sixtynine"
+    ],
+    "furniture": "wall"
+}

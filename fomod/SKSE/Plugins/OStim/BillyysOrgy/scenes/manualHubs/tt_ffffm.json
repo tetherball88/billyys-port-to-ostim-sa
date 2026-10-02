@@ -1,0 +1,81 @@
+{
+    "name": "TT FFFFM",
+    "modpack": "Billyy",
+    "length": 10.0,
+    "speeds": [
+        {
+            "animation": "OStim5PStandingMMMMF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "OStim5PStandingMFFFF",
+            "description": "TT FFFFM",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "origin": "OStim5PLyingMFFFF",
+            "description": "TT FFFFM",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "destination": "OStim5PStandingMFFFF",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true,
+            "sosBend": -10,
+            "lookUp": -50,
+            "lookLeft": 40
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true,
+            "sosBend": -10,
+            "lookUp": -30,
+            "lookLeft": 10
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true,
+            "sosBend": -10
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true,
+            "sosBend": -10
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true,
+            "lookUp": 20,
+            "lookLeft": -80
+        }
+    ],
+    "noRandomSelection": true
+}

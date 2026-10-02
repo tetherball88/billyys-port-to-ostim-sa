@@ -1,0 +1,67 @@
+{
+    "name": "Billyy Boobjob Kneeling",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_regular_foreplay_billyy",
+            "description": "Billyy Boobjob Kneeling",
+            "icon": "OStim/sexual/boobjob_mf"
+        },
+        {
+            "destination": "BillyyKnboobj-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_regular_foreplay_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyKnboobj_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 8,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "boobjob",
+            "actor": 1,
+            "target": 0
+        },
+        {
+            "type": "holdinghand",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "hugging",
+            "actor": 1,
+            "target": 0
+        }
+    ],
+    "tags": [
+        "billyy",
+        "romantic"
+    ]
+}

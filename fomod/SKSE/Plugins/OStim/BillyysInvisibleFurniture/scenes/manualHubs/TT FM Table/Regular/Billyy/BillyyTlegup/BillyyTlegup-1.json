@@ -1,0 +1,64 @@
+{
+    "name": "Billyy Table LegUp",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_table_regular_billyy",
+            "description": "Billyy Table LegUp",
+            "icon": "OStim/sexual/legup_mf"
+        },
+        {
+            "destination": "BillyyTlegup-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_table_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyTlegup_1"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 5
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "spreadlegs",
+                "facingaway"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingleg"
+        }
+    ],
+    "tags": [
+        "bodyguard"
+    ],
+    "furniture": "table"
+}

@@ -1,0 +1,43 @@
+{
+    "name": "Billyy Lesbian Yoke Cunnilingus Kneeling",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyLycunnknl-4",
+    "speeds": [
+        {
+            "animation": "BillyyLycunnknl_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vulvallicking"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdinghead"
+        }
+    ],
+    "tags": []
+}

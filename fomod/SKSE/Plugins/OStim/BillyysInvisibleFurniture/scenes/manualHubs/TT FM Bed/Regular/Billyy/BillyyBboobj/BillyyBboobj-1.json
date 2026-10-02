@@ -1,0 +1,60 @@
+{
+    "name": "Billyy Bed Boobjob",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_bed_regular_billyy",
+            "description": "Billyy Bed Boobjob",
+            "icon": "OStim/sexual/boobjob_mf"
+        },
+        {
+            "destination": "BillyyBboobj-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_bed_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyBboobj_1"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "sitting"
+            ],
+            "feetOnGround": true,
+            "intendedSex": "male",
+            "sosBend": 6
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "kneeling"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "boobjob"
+        }
+    ],
+    "tags": [],
+    "furniture": "bed",
+    "offset": {
+        "r": -90,
+        "x": 90,
+        "z": -45
+    }
+}

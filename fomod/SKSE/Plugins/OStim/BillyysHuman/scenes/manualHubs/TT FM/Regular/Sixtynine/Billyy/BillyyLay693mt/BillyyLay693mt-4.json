@@ -1,0 +1,81 @@
+{
+    "name": "Billyy Laying 69 3 Male Top",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyLay693mt-5",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "BillyyLay693mt-3",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_regular_sixtynine_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyLay693mt_4"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": -1,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "allfours",
+                "ontop"
+            ],
+            "autoTransitions": {
+                "climax": "BillyyLay693mt-5"
+            }
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "onbottom",
+                "spreadlegs"
+            ],
+            "autoTransitions": {
+                "climax": "BillyyLay693mt-5"
+            }
+        }
+    ],
+    "actions": [
+        {
+            "type": "lickingvagina",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "blowjob",
+            "actor": 1,
+            "target": 0
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghip"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdinghip"
+        }
+    ],
+    "tags": [
+        "billyy",
+        "sixtynine"
+    ]
+}

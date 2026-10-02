@@ -1,0 +1,71 @@
+{
+    "name": "Billyy Counter Hidden Blowjob",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyCounthideblow-5",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "BillyyCounthideblow-3",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_table_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyCounthideblow_4"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 1,
+            "autoTransitions": {
+                "climax": "BillyyCounthideblow-5"
+            }
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "sitting"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female",
+            "autoTransitions": {
+                "climax": "BillyyCounthideblow-5"
+            }
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "performer": 0,
+            "type": "blowjob"
+        },
+        {
+            "actor": 1,
+            "type": "femalemasturbation"
+        }
+    ],
+    "tags": [
+        "standing"
+    ],
+    "furniture": "table",
+    "offset": {
+        "z": -7
+    }
+}

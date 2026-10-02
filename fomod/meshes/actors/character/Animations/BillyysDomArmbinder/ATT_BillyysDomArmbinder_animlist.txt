@@ -1,0 +1,152 @@
+b -o Billyy3pacowspit_1_2 ..\BillyysDomArmbinder\Billyy3pacowspit\Billyy3pacowspit_1_2.hkx AO_BArmbinder
+b -o Billyy3pacowspit_2_2 ..\BillyysDomArmbinder\Billyy3pacowspit\Billyy3pacowspit_2_2.hkx AO_BArmbinder
+b -o Billyy3pacowspit_3_2 ..\BillyysDomArmbinder\Billyy3pacowspit\Billyy3pacowspit_3_2.hkx AO_BArmbinder
+b -o Billyy3pacowspit_4_2 ..\BillyysDomArmbinder\Billyy3pacowspit\Billyy3pacowspit_4_2.hkx AO_BArmbinder
+b -o Billyy3pacowspit_5_2 ..\BillyysDomArmbinder\Billyy3pacowspit\Billyy3pacowspit_5_2.hkx AO_BArmbinder
+b -Tn Billyy3pacowspit_1_0 ..\BillyysDomArmbinder\Billyy3pacowspit\Billyy3pacowspit_1_0.hkx
+b -Tn Billyy3pacowspit_2_0 ..\BillyysDomArmbinder\Billyy3pacowspit\Billyy3pacowspit_2_0.hkx
+b -Tn Billyy3pacowspit_3_0 ..\BillyysDomArmbinder\Billyy3pacowspit\Billyy3pacowspit_3_0.hkx
+b -Tn Billyy3pacowspit_4_0 ..\BillyysDomArmbinder\Billyy3pacowspit\Billyy3pacowspit_4_0.hkx
+b -Tn Billyy3pacowspit_5_0 ..\BillyysDomArmbinder\Billyy3pacowspit\Billyy3pacowspit_5_0.hkx
+b -Tn Billyy3pacowspit_1_1 ..\BillyysDomArmbinder\Billyy3pacowspit\Billyy3pacowspit_1_1.hkx
+b -Tn Billyy3pacowspit_2_1 ..\BillyysDomArmbinder\Billyy3pacowspit\Billyy3pacowspit_2_1.hkx
+b -Tn Billyy3pacowspit_3_1 ..\BillyysDomArmbinder\Billyy3pacowspit\Billyy3pacowspit_3_1.hkx
+b -Tn Billyy3pacowspit_4_1 ..\BillyysDomArmbinder\Billyy3pacowspit\Billyy3pacowspit_4_1.hkx
+b -Tn Billyy3pacowspit_5_1 ..\BillyysDomArmbinder\Billyy3pacowspit\Billyy3pacowspit_5_1.hkx
+b -o Billyy3padoggydp_1_2 ..\BillyysDomArmbinder\Billyy3padoggydp\Billyy3padoggydp_1_2.hkx AO_BArmbinder
+b -o Billyy3padoggydp_2_2 ..\BillyysDomArmbinder\Billyy3padoggydp\Billyy3padoggydp_2_2.hkx AO_BArmbinder
+b -o Billyy3padoggydp_3_2 ..\BillyysDomArmbinder\Billyy3padoggydp\Billyy3padoggydp_3_2.hkx AO_BArmbinder
+b -o Billyy3padoggydp_4_2 ..\BillyysDomArmbinder\Billyy3padoggydp\Billyy3padoggydp_4_2.hkx AO_BArmbinder
+b -o Billyy3padoggydp_5_2 ..\BillyysDomArmbinder\Billyy3padoggydp\Billyy3padoggydp_5_2.hkx AO_BArmbinder
+b -Tn Billyy3padoggydp_1_0 ..\BillyysDomArmbinder\Billyy3padoggydp\Billyy3padoggydp_1_0.hkx
+b -Tn Billyy3padoggydp_2_0 ..\BillyysDomArmbinder\Billyy3padoggydp\Billyy3padoggydp_2_0.hkx
+b -Tn Billyy3padoggydp_3_0 ..\BillyysDomArmbinder\Billyy3padoggydp\Billyy3padoggydp_3_0.hkx
+b -Tn Billyy3padoggydp_4_0 ..\BillyysDomArmbinder\Billyy3padoggydp\Billyy3padoggydp_4_0.hkx
+b -Tn Billyy3padoggydp_5_0 ..\BillyysDomArmbinder\Billyy3padoggydp\Billyy3padoggydp_5_0.hkx
+b -Tn Billyy3padoggydp_1_1 ..\BillyysDomArmbinder\Billyy3padoggydp\Billyy3padoggydp_1_1.hkx
+b -Tn Billyy3padoggydp_2_1 ..\BillyysDomArmbinder\Billyy3padoggydp\Billyy3padoggydp_2_1.hkx
+b -Tn Billyy3padoggydp_3_1 ..\BillyysDomArmbinder\Billyy3padoggydp\Billyy3padoggydp_3_1.hkx
+b -Tn Billyy3padoggydp_4_1 ..\BillyysDomArmbinder\Billyy3padoggydp\Billyy3padoggydp_4_1.hkx
+b -Tn Billyy3padoggydp_5_1 ..\BillyysDomArmbinder\Billyy3padoggydp\Billyy3padoggydp_5_1.hkx
+b -o Billyy3padogspit_1_2 ..\BillyysDomArmbinder\Billyy3padogspit\Billyy3padogspit_1_2.hkx AO_BArmbinder
+b -o Billyy3padogspit_2_2 ..\BillyysDomArmbinder\Billyy3padogspit\Billyy3padogspit_2_2.hkx AO_BArmbinder
+b -o Billyy3padogspit_3_2 ..\BillyysDomArmbinder\Billyy3padogspit\Billyy3padogspit_3_2.hkx AO_BArmbinder
+b -o Billyy3padogspit_4_2 ..\BillyysDomArmbinder\Billyy3padogspit\Billyy3padogspit_4_2.hkx AO_BArmbinder
+b -o Billyy3padogspit_5_2 ..\BillyysDomArmbinder\Billyy3padogspit\Billyy3padogspit_5_2.hkx AO_BArmbinder
+b -Tn Billyy3padogspit_1_0 ..\BillyysDomArmbinder\Billyy3padogspit\Billyy3padogspit_1_0.hkx
+b -Tn Billyy3padogspit_2_0 ..\BillyysDomArmbinder\Billyy3padogspit\Billyy3padogspit_2_0.hkx
+b -Tn Billyy3padogspit_3_0 ..\BillyysDomArmbinder\Billyy3padogspit\Billyy3padogspit_3_0.hkx
+b -Tn Billyy3padogspit_4_0 ..\BillyysDomArmbinder\Billyy3padogspit\Billyy3padogspit_4_0.hkx
+b -Tn Billyy3padogspit_5_0 ..\BillyysDomArmbinder\Billyy3padogspit\Billyy3padogspit_5_0.hkx
+b -Tn Billyy3padogspit_1_1 ..\BillyysDomArmbinder\Billyy3padogspit\Billyy3padogspit_1_1.hkx
+b -Tn Billyy3padogspit_2_1 ..\BillyysDomArmbinder\Billyy3padogspit\Billyy3padogspit_2_1.hkx
+b -Tn Billyy3padogspit_3_1 ..\BillyysDomArmbinder\Billyy3padogspit\Billyy3padogspit_3_1.hkx
+b -Tn Billyy3padogspit_4_1 ..\BillyysDomArmbinder\Billyy3padogspit\Billyy3padogspit_4_1.hkx
+b -Tn Billyy3padogspit_5_1 ..\BillyysDomArmbinder\Billyy3padogspit\Billyy3padogspit_5_1.hkx
+b -o Billyy3pamissspit_1_2 ..\BillyysDomArmbinder\Billyy3pamissspit\Billyy3pamissspit_1_2.hkx AO_BArmbinder
+b -o Billyy3pamissspit_2_2 ..\BillyysDomArmbinder\Billyy3pamissspit\Billyy3pamissspit_2_2.hkx AO_BArmbinder
+b -o Billyy3pamissspit_3_2 ..\BillyysDomArmbinder\Billyy3pamissspit\Billyy3pamissspit_3_2.hkx AO_BArmbinder
+b -o Billyy3pamissspit_4_2 ..\BillyysDomArmbinder\Billyy3pamissspit\Billyy3pamissspit_4_2.hkx AO_BArmbinder
+b -o Billyy3pamissspit_5_2 ..\BillyysDomArmbinder\Billyy3pamissspit\Billyy3pamissspit_5_2.hkx AO_BArmbinder
+b -Tn Billyy3pamissspit_1_0 ..\BillyysDomArmbinder\Billyy3pamissspit\Billyy3pamissspit_1_0.hkx
+b -Tn Billyy3pamissspit_2_0 ..\BillyysDomArmbinder\Billyy3pamissspit\Billyy3pamissspit_2_0.hkx
+b -Tn Billyy3pamissspit_3_0 ..\BillyysDomArmbinder\Billyy3pamissspit\Billyy3pamissspit_3_0.hkx
+b -Tn Billyy3pamissspit_4_0 ..\BillyysDomArmbinder\Billyy3pamissspit\Billyy3pamissspit_4_0.hkx
+b -Tn Billyy3pamissspit_5_0 ..\BillyysDomArmbinder\Billyy3pamissspit\Billyy3pamissspit_5_0.hkx
+b -Tn Billyy3pamissspit_1_1 ..\BillyysDomArmbinder\Billyy3pamissspit\Billyy3pamissspit_1_1.hkx
+b -Tn Billyy3pamissspit_2_1 ..\BillyysDomArmbinder\Billyy3pamissspit\Billyy3pamissspit_2_1.hkx
+b -Tn Billyy3pamissspit_3_1 ..\BillyysDomArmbinder\Billyy3pamissspit\Billyy3pamissspit_3_1.hkx
+b -Tn Billyy3pamissspit_4_1 ..\BillyysDomArmbinder\Billyy3pamissspit\Billyy3pamissspit_4_1.hkx
+b -Tn Billyy3pamissspit_5_1 ..\BillyysDomArmbinder\Billyy3pamissspit\Billyy3pamissspit_5_1.hkx
+b -o BillyyAcg_1_1 ..\BillyysDomArmbinder\BillyyAcg\BillyyAcg_1_1.hkx AO_BArmbinder
+b -o BillyyAcg_2_1 ..\BillyysDomArmbinder\BillyyAcg\BillyyAcg_2_1.hkx AO_BArmbinder
+b -o BillyyAcg_3_1 ..\BillyysDomArmbinder\BillyyAcg\BillyyAcg_3_1.hkx AO_BArmbinder
+b -o BillyyAcg_4_1 ..\BillyysDomArmbinder\BillyyAcg\BillyyAcg_4_1.hkx AO_BArmbinder
+b -o BillyyAcg_5_1 ..\BillyysDomArmbinder\BillyyAcg\BillyyAcg_5_1.hkx AO_BArmbinder
+b -Tn BillyyAcg_1_0 ..\BillyysDomArmbinder\BillyyAcg\BillyyAcg_1_0.hkx
+b -Tn BillyyAcg_2_0 ..\BillyysDomArmbinder\BillyyAcg\BillyyAcg_2_0.hkx
+b -Tn BillyyAcg_3_0 ..\BillyysDomArmbinder\BillyyAcg\BillyyAcg_3_0.hkx
+b -Tn BillyyAcg_4_0 ..\BillyysDomArmbinder\BillyyAcg\BillyyAcg_4_0.hkx
+b -Tn BillyyAcg_5_0 ..\BillyysDomArmbinder\BillyyAcg\BillyyAcg_5_0.hkx
+b -o BillyyAdogff_1_1 ..\BillyysDomArmbinder\BillyyAdogff\BillyyAdogff_1_1.hkx AO_BArmbinder
+b -o BillyyAdogff_2_1 ..\BillyysDomArmbinder\BillyyAdogff\BillyyAdogff_2_1.hkx AO_BArmbinder
+b -o BillyyAdogff_3_1 ..\BillyysDomArmbinder\BillyyAdogff\BillyyAdogff_3_1.hkx AO_BArmbinder
+b -o BillyyAdogff_4_1 ..\BillyysDomArmbinder\BillyyAdogff\BillyyAdogff_4_1.hkx AO_BArmbinder
+b -o BillyyAdogff_5_1 ..\BillyysDomArmbinder\BillyyAdogff\BillyyAdogff_5_1.hkx AO_BArmbinder
+b -Tn BillyyAdogff_1_0 ..\BillyysDomArmbinder\BillyyAdogff\BillyyAdogff_1_0.hkx
+b -Tn BillyyAdogff_2_0 ..\BillyysDomArmbinder\BillyyAdogff\BillyyAdogff_2_0.hkx
+b -Tn BillyyAdogff_3_0 ..\BillyysDomArmbinder\BillyyAdogff\BillyyAdogff_3_0.hkx
+b -Tn BillyyAdogff_4_0 ..\BillyysDomArmbinder\BillyyAdogff\BillyyAdogff_4_0.hkx
+b -Tn BillyyAdogff_5_0 ..\BillyysDomArmbinder\BillyyAdogff\BillyyAdogff_5_0.hkx
+b -o BillyyAhogff_1_1 ..\BillyysDomArmbinder\BillyyAhogff\BillyyAhogff_1_1.hkx AO_BArmbinder AORAL AORAR
+b -o BillyyAhogff_2_1 ..\BillyysDomArmbinder\BillyyAhogff\BillyyAhogff_2_1.hkx AO_BArmbinder AORAL AORAR
+b -o BillyyAhogff_3_1 ..\BillyysDomArmbinder\BillyyAhogff\BillyyAhogff_3_1.hkx AO_BArmbinder AORAL AORAR
+b -o BillyyAhogff_4_1 ..\BillyysDomArmbinder\BillyyAhogff\BillyyAhogff_4_1.hkx AO_BArmbinder AORAL AORAR
+b -o BillyyAhogff_5_1 ..\BillyysDomArmbinder\BillyyAhogff\BillyyAhogff_5_1.hkx AO_BArmbinder AORAL AORAR
+b -Tn BillyyAhogff_1_0 ..\BillyysDomArmbinder\BillyyAhogff\BillyyAhogff_1_0.hkx
+b -Tn BillyyAhogff_2_0 ..\BillyysDomArmbinder\BillyyAhogff\BillyyAhogff_2_0.hkx
+b -Tn BillyyAhogff_3_0 ..\BillyysDomArmbinder\BillyyAhogff\BillyyAhogff_3_0.hkx
+b -Tn BillyyAhogff_4_0 ..\BillyysDomArmbinder\BillyyAhogff\BillyyAhogff_4_0.hkx
+b -Tn BillyyAhogff_5_0 ..\BillyysDomArmbinder\BillyyAhogff\BillyyAhogff_5_0.hkx
+b -o BillyyAhold_1_1 ..\BillyysDomArmbinder\BillyyAhold\BillyyAhold_1_1.hkx AO_BArmbinder
+b -o BillyyAhold_2_1 ..\BillyysDomArmbinder\BillyyAhold\BillyyAhold_2_1.hkx AO_BArmbinder
+b -o BillyyAhold_3_1 ..\BillyysDomArmbinder\BillyyAhold\BillyyAhold_3_1.hkx AO_BArmbinder
+b -o BillyyAhold_4_1 ..\BillyysDomArmbinder\BillyyAhold\BillyyAhold_4_1.hkx AO_BArmbinder
+b -o BillyyAhold_5_1 ..\BillyysDomArmbinder\BillyyAhold\BillyyAhold_5_1.hkx AO_BArmbinder
+b -Tn BillyyAhold_1_0 ..\BillyysDomArmbinder\BillyyAhold\BillyyAhold_1_0.hkx
+b -Tn BillyyAhold_2_0 ..\BillyysDomArmbinder\BillyyAhold\BillyyAhold_2_0.hkx
+b -Tn BillyyAhold_3_0 ..\BillyysDomArmbinder\BillyyAhold\BillyyAhold_3_0.hkx
+b -Tn BillyyAhold_4_0 ..\BillyysDomArmbinder\BillyyAhold\BillyyAhold_4_0.hkx
+b -Tn BillyyAhold_5_0 ..\BillyysDomArmbinder\BillyyAhold\BillyyAhold_5_0.hkx
+b -o BillyyAkneelbj_1_1 ..\BillyysDomArmbinder\BillyyAkneelbj\BillyyAkneelbj_1_1.hkx AO_BArmbinder
+b -o BillyyAkneelbj_2_1 ..\BillyysDomArmbinder\BillyyAkneelbj\BillyyAkneelbj_2_1.hkx AO_BArmbinder
+b -o BillyyAkneelbj_3_1 ..\BillyysDomArmbinder\BillyyAkneelbj\BillyyAkneelbj_3_1.hkx AO_BArmbinder
+b -o BillyyAkneelbj_4_1 ..\BillyysDomArmbinder\BillyyAkneelbj\BillyyAkneelbj_4_1.hkx AO_BArmbinder
+b -o BillyyAkneelbj_5_1 ..\BillyysDomArmbinder\BillyyAkneelbj\BillyyAkneelbj_5_1.hkx AO_BArmbinder
+b -Tn BillyyAkneelbj_1_0 ..\BillyysDomArmbinder\BillyyAkneelbj\BillyyAkneelbj_1_0.hkx
+b -Tn BillyyAkneelbj_2_0 ..\BillyysDomArmbinder\BillyyAkneelbj\BillyyAkneelbj_2_0.hkx
+b -Tn BillyyAkneelbj_3_0 ..\BillyysDomArmbinder\BillyyAkneelbj\BillyyAkneelbj_3_0.hkx
+b -Tn BillyyAkneelbj_4_0 ..\BillyysDomArmbinder\BillyyAkneelbj\BillyyAkneelbj_4_0.hkx
+b -Tn BillyyAkneelbj_5_0 ..\BillyysDomArmbinder\BillyyAkneelbj\BillyyAkneelbj_5_0.hkx
+b -o BillyyAkneelff_1_1 ..\BillyysDomArmbinder\BillyyAkneelff\BillyyAkneelff_1_1.hkx AO_BArmbinder
+b -o BillyyAkneelff_2_1 ..\BillyysDomArmbinder\BillyyAkneelff\BillyyAkneelff_2_1.hkx AO_BArmbinder
+b -o BillyyAkneelff_3_1 ..\BillyysDomArmbinder\BillyyAkneelff\BillyyAkneelff_3_1.hkx AO_BArmbinder
+b -o BillyyAkneelff_4_1 ..\BillyysDomArmbinder\BillyyAkneelff\BillyyAkneelff_4_1.hkx AO_BArmbinder
+b -o BillyyAkneelff_5_1 ..\BillyysDomArmbinder\BillyyAkneelff\BillyyAkneelff_5_1.hkx AO_BArmbinder
+b -Tn BillyyAkneelff_1_0 ..\BillyysDomArmbinder\BillyyAkneelff\BillyyAkneelff_1_0.hkx
+b -Tn BillyyAkneelff_2_0 ..\BillyysDomArmbinder\BillyyAkneelff\BillyyAkneelff_2_0.hkx
+b -Tn BillyyAkneelff_3_0 ..\BillyysDomArmbinder\BillyyAkneelff\BillyyAkneelff_3_0.hkx
+b -Tn BillyyAkneelff_4_0 ..\BillyysDomArmbinder\BillyyAkneelff\BillyyAkneelff_4_0.hkx
+b -Tn BillyyAkneelff_5_0 ..\BillyysDomArmbinder\BillyyAkneelff\BillyyAkneelff_5_0.hkx
+b -o BillyyArcg_1_1 ..\BillyysDomArmbinder\BillyyArcg\BillyyArcg_1_1.hkx AO_BArmbinder
+b -o BillyyArcg_2_1 ..\BillyysDomArmbinder\BillyyArcg\BillyyArcg_2_1.hkx AO_BArmbinder
+b -o BillyyArcg_3_1 ..\BillyysDomArmbinder\BillyyArcg\BillyyArcg_3_1.hkx AO_BArmbinder
+b -o BillyyArcg_4_1 ..\BillyysDomArmbinder\BillyyArcg\BillyyArcg_4_1.hkx AO_BArmbinder
+b -o BillyyArcg_5_1 ..\BillyysDomArmbinder\BillyyArcg\BillyyArcg_5_1.hkx AO_BArmbinder
+b -o BillyyArcg_6_1 ..\BillyysDomArmbinder\BillyyArcg\BillyyArcg_6_1.hkx AO_BArmbinder
+b -Tn BillyyArcg_1_0 ..\BillyysDomArmbinder\BillyyArcg\BillyyArcg_1_0.hkx
+b -Tn BillyyArcg_2_0 ..\BillyysDomArmbinder\BillyyArcg\BillyyArcg_2_0.hkx
+b -Tn BillyyArcg_3_0 ..\BillyysDomArmbinder\BillyyArcg\BillyyArcg_3_0.hkx
+b -Tn BillyyArcg_4_0 ..\BillyysDomArmbinder\BillyyArcg\BillyyArcg_4_0.hkx
+b -Tn BillyyArcg_5_0 ..\BillyysDomArmbinder\BillyyArcg\BillyyArcg_5_0.hkx
+b -Tn BillyyArcg_6_0 ..\BillyysDomArmbinder\BillyyArcg\BillyyArcg_6_0.hkx
+b -o BillyyAside_1_1 ..\BillyysDomArmbinder\BillyyAside\BillyyAside_1_1.hkx AO_BArmbinder
+b -o BillyyAside_2_1 ..\BillyysDomArmbinder\BillyyAside\BillyyAside_2_1.hkx AO_BArmbinder
+b -o BillyyAside_3_1 ..\BillyysDomArmbinder\BillyyAside\BillyyAside_3_1.hkx AO_BArmbinder
+b -o BillyyAside_4_1 ..\BillyysDomArmbinder\BillyyAside\BillyyAside_4_1.hkx AO_BArmbinder
+b -o BillyyAside_5_1 ..\BillyysDomArmbinder\BillyyAside\BillyyAside_5_1.hkx AO_BArmbinder
+b -Tn BillyyAside_1_0 ..\BillyysDomArmbinder\BillyyAside\BillyyAside_1_0.hkx
+b -Tn BillyyAside_2_0 ..\BillyysDomArmbinder\BillyyAside\BillyyAside_2_0.hkx
+b -Tn BillyyAside_3_0 ..\BillyysDomArmbinder\BillyyAside\BillyyAside_3_0.hkx
+b -Tn BillyyAside_4_0 ..\BillyysDomArmbinder\BillyyAside\BillyyAside_4_0.hkx
+b -Tn BillyyAside_5_0 ..\BillyysDomArmbinder\BillyyAside\BillyyAside_5_0.hkx
+b -o BillyyLayaff_1_1 ..\BillyysDomArmbinder\BillyyLayaff\BillyyLayaff_1_1.hkx AO_BArmbinder
+b -o BillyyLayaff_2_1 ..\BillyysDomArmbinder\BillyyLayaff\BillyyLayaff_2_1.hkx AO_BArmbinder
+b -o BillyyLayaff_3_1 ..\BillyysDomArmbinder\BillyyLayaff\BillyyLayaff_3_1.hkx AO_BArmbinder
+b -o BillyyLayaff_4_1 ..\BillyysDomArmbinder\BillyyLayaff\BillyyLayaff_4_1.hkx AO_BArmbinder
+b -o BillyyLayaff_5_1 ..\BillyysDomArmbinder\BillyyLayaff\BillyyLayaff_5_1.hkx AO_BArmbinder
+b -Tn BillyyLayaff_1_0 ..\BillyysDomArmbinder\BillyyLayaff\BillyyLayaff_1_0.hkx
+b -Tn BillyyLayaff_2_0 ..\BillyysDomArmbinder\BillyyLayaff\BillyyLayaff_2_0.hkx
+b -Tn BillyyLayaff_3_0 ..\BillyysDomArmbinder\BillyyLayaff\BillyyLayaff_3_0.hkx
+b -Tn BillyyLayaff_4_0 ..\BillyysDomArmbinder\BillyyLayaff\BillyyLayaff_4_0.hkx
+b -Tn BillyyLayaff_5_0 ..\BillyysDomArmbinder\BillyyLayaff\BillyyLayaff_5_0.hkx

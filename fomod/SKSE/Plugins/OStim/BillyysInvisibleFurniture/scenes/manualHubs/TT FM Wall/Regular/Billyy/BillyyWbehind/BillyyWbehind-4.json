@@ -1,0 +1,73 @@
+{
+    "name": "Billyy Wall Behind",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyWbehind-5",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "BillyyWbehind-3",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_wall_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyWbehind_4"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 0,
+            "autoTransitions": {
+                "climax": "BillyyWbehind-5"
+            }
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "facingaway"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female",
+            "autoTransitions": {
+                "climax": "BillyyWbehind-5"
+            }
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghip"
+        }
+    ],
+    "tags": [
+        "bodyguard"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "r": 180,
+        "y": 7
+    }
+}

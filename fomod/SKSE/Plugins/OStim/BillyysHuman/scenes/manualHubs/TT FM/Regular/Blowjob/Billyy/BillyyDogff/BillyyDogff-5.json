@@ -1,0 +1,54 @@
+{
+    "name": "Billyy Doggy Facefuck",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyDogff-4",
+    "speeds": [
+        {
+            "animation": "BillyyDogff_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 1,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "holdinghead",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "deepthroat",
+            "actor": 1,
+            "target": 0,
+            "performer": 0
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdinghip"
+        }
+    ],
+    "tags": [
+        "billyy",
+        "facefuck",
+        "transition"
+    ]
+}

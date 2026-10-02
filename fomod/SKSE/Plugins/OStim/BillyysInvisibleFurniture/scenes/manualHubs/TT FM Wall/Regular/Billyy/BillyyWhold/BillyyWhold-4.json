@@ -1,0 +1,67 @@
+{
+    "name": "Billyy Wall Holding",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyWhold-5",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "BillyyWhold-3",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_wall_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyWhold_4"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 5,
+            "autoTransitions": {
+                "climax": "BillyyWhold-5"
+            }
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "suspended"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female",
+            "autoTransitions": {
+                "climax": "BillyyWhold-5"
+            }
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        }
+    ],
+    "tags": [
+        "carry"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "r": 180,
+        "y": 7
+    }
+}

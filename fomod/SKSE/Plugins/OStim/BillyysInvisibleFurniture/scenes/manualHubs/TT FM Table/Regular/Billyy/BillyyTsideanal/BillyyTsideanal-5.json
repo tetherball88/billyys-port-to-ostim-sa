@@ -1,0 +1,46 @@
+{
+    "name": "Billyy Table Sideways Anal",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyTsideanal-4",
+    "speeds": [
+        {
+            "animation": "BillyyTsideanal_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 0
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "lyingside",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "analsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghand"
+        }
+    ],
+    "tags": [],
+    "furniture": "table"
+}

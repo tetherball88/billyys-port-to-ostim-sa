@@ -1,0 +1,59 @@
+{
+    "name": "Billyy Amazon 2",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_female_dom_billyy",
+            "description": "Billyy Amazon 2",
+            "icon": "OStim/sexual/femdom/amazon_mf"
+        },
+        {
+            "destination": "BillyyAmazon2-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_female_dom_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyAmazon2_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": -3,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "squatting"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "performer": 1,
+            "type": "vaginalsex"
+        }
+    ],
+    "tags": [
+        "dom",
+        "amazon",
+        "femdom"
+    ]
+}

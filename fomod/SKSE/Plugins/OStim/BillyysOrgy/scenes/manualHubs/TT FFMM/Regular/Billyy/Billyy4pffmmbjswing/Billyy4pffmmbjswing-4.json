@@ -1,0 +1,97 @@
+{
+    "name": "Billyy 4p FFMM Kneeling Blowjob Swing",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "Billyy4pffmmbjswing-5",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "Billyy4pffmmbjswing-3",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_ffmm_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "Billyy4pffmmbjswing_4"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ],
+            "offset": {
+                "z": -3
+            }
+        }
+    ],
+    "actions": [
+        {
+            "type": "handjob",
+            "actor": 2,
+            "target": 1
+        },
+        {
+            "type": "blowjob",
+            "actor": 3,
+            "target": 0
+        },
+        {
+            "type": "holdinghand",
+            "actor": 3,
+            "target": 0
+        },
+        {
+            "type": "pattinghead",
+            "actor": 0,
+            "target": 2
+        },
+        {
+            "actor": 3,
+            "target": 0,
+            "type": "holdingthigh"
+        }
+    ],
+    "tags": [
+        "billyy"
+    ],
+    "offset": {}
+}

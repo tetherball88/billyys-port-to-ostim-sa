@@ -1,0 +1,50 @@
+{
+    "name": "Billyy Chair Male Masturbation 1",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyMalefap1-3",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "BillyyMalefap1-1",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_m_chair_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyMalefap1_2"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "sitting"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 2
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "type": "malemasturbation"
+        }
+    ],
+    "tags": [],
+    "furniture": "chair",
+    "offset": {
+        "r": 180,
+        "y": 35
+    }
+}

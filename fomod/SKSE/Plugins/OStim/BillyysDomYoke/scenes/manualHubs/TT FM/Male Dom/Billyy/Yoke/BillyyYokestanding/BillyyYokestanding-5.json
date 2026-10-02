@@ -1,0 +1,50 @@
+{
+    "name": "Billyy Yoke Standing",
+    "modpack": "Billyy",
+    "length": 8.4,
+    "destination": "BillyyYokestanding-4",
+    "speeds": [
+        {
+            "animation": "BillyyYokestanding_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 3,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "facingaway",
+                "bendover",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "pullinghair"
+        }
+    ],
+    "tags": [
+        "dom",
+        "bodyguard"
+    ]
+}

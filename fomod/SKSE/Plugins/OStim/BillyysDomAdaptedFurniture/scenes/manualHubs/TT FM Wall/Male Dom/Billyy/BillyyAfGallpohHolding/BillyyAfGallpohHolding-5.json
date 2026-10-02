@@ -1,0 +1,58 @@
+{
+    "name": "Billyy Gallows Pole (Overhead) Holding",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyAfGallpohHolding-4",
+    "speeds": [
+        {
+            "animation": "BillyyAfGallpohHolding_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 6,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "suspended",
+                "spreadlegs",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghip"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "leglocking"
+        }
+    ],
+    "tags": [
+        "dom",
+        "carry"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "y": -12
+    }
+}

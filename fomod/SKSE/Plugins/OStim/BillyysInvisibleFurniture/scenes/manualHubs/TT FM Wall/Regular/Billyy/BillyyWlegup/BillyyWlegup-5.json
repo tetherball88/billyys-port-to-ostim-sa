@@ -1,0 +1,53 @@
+{
+    "name": "Billyy Wall LegUp",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyWlegup-4",
+    "speeds": [
+        {
+            "animation": "BillyyWlegup_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 0
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "spreadlegs",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingleg"
+        }
+    ],
+    "tags": [
+        "standing"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "r": 180,
+        "y": 7
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "name": "Billyy Gallows Pole (Upside down) Hanging Facefuck",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyGallpdownHangff-4",
+    "speeds": [
+        {
+            "animation": "BillyyGallpdownHangff_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 7,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "upsidedown",
+                "suspended"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "performer": 0,
+            "type": "deepthroat"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "hugging"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "dom"
+    ]
+}

@@ -1,0 +1,85 @@
+{
+    "name": "Billyy 3p Armbinder Missionary Spitroast",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "Billyy3pamissspit-3",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "Billyy3pamissspit-1",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fmm_male_dom_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "Billyy3pamissspit_2"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 3,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "onbottom"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "sosBend": -2,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "sitting",
+                "ontop"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "holdingbody"
+        },
+        {
+            "actor": 2,
+            "target": 1,
+            "performer": 1,
+            "type": "deepthroating"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "holdingneck"
+        }
+    ],
+    "tags": [
+        "dom",
+        "lap",
+        "spitroast"
+    ]
+}

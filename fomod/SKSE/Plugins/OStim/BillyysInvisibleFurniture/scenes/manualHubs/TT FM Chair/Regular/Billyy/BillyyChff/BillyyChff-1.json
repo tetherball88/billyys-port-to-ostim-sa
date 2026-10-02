@@ -1,0 +1,59 @@
+{
+    "name": "Billyy Chair Facefuck",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_chair_regular_billyy",
+            "description": "Billyy Chair Facefuck",
+            "icon": "OStim/sexual/facefuck_mf"
+        },
+        {
+            "destination": "BillyyChff-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_chair_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyChff_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 2,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "handjob"
+        }
+    ],
+    "tags": [],
+    "furniture": "chair",
+    "offset": {
+        "r": 180,
+        "y": 33
+    }
+}

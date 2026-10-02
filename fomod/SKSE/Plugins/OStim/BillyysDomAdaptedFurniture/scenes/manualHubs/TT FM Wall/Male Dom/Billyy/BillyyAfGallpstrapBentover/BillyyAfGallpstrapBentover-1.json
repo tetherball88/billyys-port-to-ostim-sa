@@ -1,0 +1,68 @@
+{
+    "name": "Billyy Gallows Pole (Strappedo) Bent Over",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_wall_male_dom_billyy",
+            "description": "Billyy Gallows Pole (Strappedo) Bent Over",
+            "icon": "OStim/sexual/bendover_standing_mf"
+        },
+        {
+            "destination": "BillyyAfGallpstrapBentover-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_wall_male_dom_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyAfGallpstrapBentover_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 9,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "bendover",
+                "facingaway"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "performer": 0,
+            "type": "buttjob"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "gropingbutt"
+        }
+    ],
+    "tags": [
+        "dom"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "y": 20
+    }
+}

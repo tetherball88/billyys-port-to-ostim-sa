@@ -1,0 +1,52 @@
+{
+    "name": "Billyy Wall Holding",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyWhold-4",
+    "speeds": [
+        {
+            "animation": "BillyyWhold_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 8
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "suspended",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "leglocking"
+        }
+    ],
+    "tags": [
+        "carry"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "r": 180,
+        "y": 7
+    }
+}

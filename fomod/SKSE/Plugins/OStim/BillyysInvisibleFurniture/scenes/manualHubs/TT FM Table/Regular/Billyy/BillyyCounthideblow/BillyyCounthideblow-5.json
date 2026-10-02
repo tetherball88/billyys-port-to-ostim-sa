@@ -1,0 +1,56 @@
+{
+    "name": "Billyy Counter Hidden Blowjob",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyCounthideblow-4",
+    "speeds": [
+        {
+            "animation": "BillyyCounthideblow_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 0
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "sitting",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "performer": 0,
+            "type": "deepthroating"
+        },
+        {
+            "actor": 1,
+            "type": "femalemasturbation"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdingthigh"
+        }
+    ],
+    "tags": [
+        "standing"
+    ],
+    "furniture": "table",
+    "offset": {
+        "z": -7
+    }
+}

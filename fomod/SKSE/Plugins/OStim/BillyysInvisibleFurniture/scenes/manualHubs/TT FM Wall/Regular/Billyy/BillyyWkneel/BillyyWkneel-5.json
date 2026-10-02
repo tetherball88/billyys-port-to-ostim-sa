@@ -1,0 +1,54 @@
+{
+    "name": "Billyy Wall Kneeling",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyWkneel-4",
+    "speeds": [
+        {
+            "animation": "BillyyWkneel_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 5
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "kneeling",
+                "facingaway",
+                "bendover",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdinghip"
+        }
+    ],
+    "tags": [
+        "doggystyle"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "r": 180,
+        "y": 7
+    }
+}

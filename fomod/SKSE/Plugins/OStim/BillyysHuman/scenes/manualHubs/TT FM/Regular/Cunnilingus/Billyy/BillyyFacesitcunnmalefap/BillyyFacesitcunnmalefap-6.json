@@ -1,0 +1,49 @@
+{
+    "name": "Billyy Facesit Cunnilingus Male Fap",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyFacesitcunnmalefap-5",
+    "speeds": [
+        {
+            "animation": "BillyyFacesitcunnmalefap_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 1,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "malemasturbation",
+            "actor": 0
+        },
+        {
+            "type": "lickingvagina",
+            "actor": 0,
+            "target": 1,
+            "performer": 1
+        }
+    ],
+    "tags": [
+        "billyy",
+        "facesitting",
+        "transition"
+    ]
+}

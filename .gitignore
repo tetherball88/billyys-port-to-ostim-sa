@@ -1,5 +1,4 @@
 
 Nemesis_Engine/
 *.zip
-fomod/*
-!fomod/fomod
+fomod/count-scenes.js

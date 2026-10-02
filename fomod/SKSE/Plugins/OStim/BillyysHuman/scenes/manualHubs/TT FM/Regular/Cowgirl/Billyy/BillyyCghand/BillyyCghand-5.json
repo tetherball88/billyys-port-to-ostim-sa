@@ -1,0 +1,54 @@
+{
+    "name": "Billyy Cowgirl Hand Holding",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyCghand-4",
+    "speeds": [
+        {
+            "animation": "BillyyCghand_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": -1,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "performer": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "mounting"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdinghand"
+        }
+    ],
+    "tags": [
+        "romantic",
+        "cowgirl"
+    ]
+}

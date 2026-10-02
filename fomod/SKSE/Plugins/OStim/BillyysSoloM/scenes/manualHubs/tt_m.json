@@ -1,0 +1,44 @@
+{
+    "name": "TT M",
+    "modpack": "Billyy",
+    "length": 2.0,
+    "speeds": [
+        {
+            "animation": "OStim1PStandingM"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "OStim1PStandingM",
+            "description": "TT M",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "origin": "OStim1PSittingM",
+            "description": "TT M",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "destination": "OStim1PStandingM",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1.03,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

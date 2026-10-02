@@ -1,0 +1,49 @@
+{
+    "name": "Billyy Table LegUp",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyTlegup-4",
+    "speeds": [
+        {
+            "animation": "BillyyTlegup_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 1
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "spreadlegs",
+                "facingaway",
+                "bendover",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingleg"
+        }
+    ],
+    "tags": [],
+    "furniture": "table"
+}

@@ -1,0 +1,89 @@
+{
+    "name": "Billyy 4p FFFM Missionarys",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "Billyy4pfffmmiss-4",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "Billyy4pfffmmiss-2",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fffm_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "Billyy4pfffmmiss_3"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 3,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingfront"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "spreadlegs"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingside"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 3,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 3,
+            "target": 0,
+            "type": "hugging"
+        },
+        {
+            "actor": 2,
+            "target": 1,
+            "type": "kissing"
+        },
+        {
+            "actor": 1,
+            "type": "femalemasturbation"
+        },
+        {
+            "actor": 2,
+            "type": "femalemasturbation"
+        }
+    ],
+    "tags": []
+}

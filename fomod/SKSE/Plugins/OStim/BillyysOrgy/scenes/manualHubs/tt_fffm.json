@@ -1,0 +1,73 @@
+{
+    "name": "TT FFFM",
+    "modpack": "Billyy",
+    "length": 10.0,
+    "speeds": [
+        {
+            "animation": "OStim4PStandingMMMF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "OStim4PStandingMFFF",
+            "description": "TT FFFM",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "origin": "OStim4PLyingMFFF",
+            "description": "TT FFFM",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "destination": "OStim4PStandingMFFF",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true,
+            "sosBend": -10,
+            "lookUp": -50,
+            "lookLeft": 40
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true,
+            "sosBend": -10,
+            "lookUp": -30,
+            "lookLeft": 10
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true,
+            "sosBend": -10
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true,
+            "lookUp": 20,
+            "lookLeft": -80
+        }
+    ],
+    "noRandomSelection": true
+}

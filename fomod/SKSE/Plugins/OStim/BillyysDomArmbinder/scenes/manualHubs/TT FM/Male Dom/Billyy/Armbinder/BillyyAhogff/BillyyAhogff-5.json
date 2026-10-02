@@ -1,0 +1,47 @@
+{
+    "name": "Billyy Armbinder Hogtied FaceFuck",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyAhogff-4",
+    "speeds": [
+        {
+            "animation": "BillyyAhogff_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "squatting",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingfront"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "performer": 0,
+            "type": "deepthroat"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghead"
+        }
+    ],
+    "tags": [
+        "dom"
+    ]
+}

@@ -1,0 +1,48 @@
+{
+    "name": "Billyy Counter LegUp",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyCountlegup-4",
+    "speeds": [
+        {
+            "animation": "BillyyCountlegup_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 3
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "facingaway",
+                "spreadlegs",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        }
+    ],
+    "tags": [
+        "bodyguard"
+    ],
+    "furniture": "table",
+    "offset": {
+        "z": -12
+    }
+}

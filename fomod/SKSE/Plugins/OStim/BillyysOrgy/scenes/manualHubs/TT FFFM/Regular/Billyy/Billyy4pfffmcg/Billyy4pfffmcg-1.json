@@ -1,0 +1,87 @@
+{
+    "name": "Billyy 4p FFFM Cowgirls",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fffm_regular_billyy",
+            "description": "Billyy 4p FFFM Cowgirls",
+            "icon": "OStim/sexual/cowgirl_mff"
+        },
+        {
+            "destination": "Billyy4pfffmcg-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fffm_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "Billyy4pfffmcg_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingside"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingside"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "allfours"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "penilelicking",
+            "actor": 1,
+            "target": 0
+        },
+        {
+            "type": "penilelicking",
+            "actor": 2,
+            "target": 0
+        },
+        {
+            "type": "kissing",
+            "actor": 3,
+            "target": 0
+        },
+        {
+            "actor": 3,
+            "target": 0,
+            "type": "pattinghead"
+        }
+    ],
+    "tags": [
+        "billyy"
+    ]
+}

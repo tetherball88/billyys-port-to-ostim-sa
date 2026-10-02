@@ -1,0 +1,79 @@
+{
+    "name": "Billyy 4p FFMM Doggy 69",
+    "modpack": "Billyy",
+    "length": 2,
+    "destination": "Billyy4pffmmdoggy69-6",
+    "speeds": [
+        {
+            "animation": "Billyy4pffmmdoggy69_7"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": -2,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "sosBend": 7,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "holdingleg"
+        },
+        {
+            "actor": 1,
+            "target": 3,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 3,
+            "type": "holdingarm"
+        },
+        {
+            "actor": 1,
+            "target": 3,
+            "type": "holdingchin"
+        }
+    ],
+    "tags": []
+}

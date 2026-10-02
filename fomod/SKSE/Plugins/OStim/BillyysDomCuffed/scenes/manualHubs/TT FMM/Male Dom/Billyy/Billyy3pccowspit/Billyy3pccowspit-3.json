@@ -1,0 +1,87 @@
+{
+    "name": "Billyy 3p Cuffed Cowgirl Spitroast",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "Billyy3pccowspit-4",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "Billyy3pccowspit-2",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fmm_male_dom_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "Billyy3pccowspit_3"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": 1,
+            "feetOnGround": false,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "sosBend": 4,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 2,
+            "target": 0,
+            "type": "deepthroating"
+        },
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "pattinghead"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 2,
+            "target": 1,
+            "type": "mounting"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "holdinghip"
+        }
+    ],
+    "tags": [
+        "dom",
+        "cowgirl",
+        "spitroast"
+    ]
+}

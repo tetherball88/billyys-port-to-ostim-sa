@@ -1,0 +1,92 @@
+{
+    "name": "Billyy 3p Cuffed Doggy DP",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "Billyy3pcdoggydp-3",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "Billyy3pcdoggydp-1",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fmm_male_dom_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "Billyy3pcdoggydp_2"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 6,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "lyingback"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "kneeling"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "kneeling",
+                "bendover"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "analsex"
+        },
+        {
+            "actor": 2,
+            "target": 0,
+            "type": "mounting"
+        },
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "hugging"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "holdinghip"
+        },
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "choking"
+        }
+    ],
+    "tags": [
+        "dom",
+        "cowgirl",
+        "doggystyle"
+    ]
+}

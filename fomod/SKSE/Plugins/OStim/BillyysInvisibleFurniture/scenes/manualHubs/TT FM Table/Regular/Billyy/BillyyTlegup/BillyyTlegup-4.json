@@ -1,0 +1,74 @@
+{
+    "name": "Billyy Table LegUp",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyTlegup-5",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "BillyyTlegup-3",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_table_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyTlegup_4"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 1,
+            "autoTransitions": {
+                "climax": "BillyyTlegup-5"
+            }
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "spreadlegs",
+                "facingaway",
+                "bendover"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female",
+            "autoTransitions": {
+                "climax": "BillyyTlegup-5"
+            }
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingleg"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingarm"
+        }
+    ],
+    "tags": [],
+    "furniture": "table"
+}

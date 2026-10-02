@@ -1,0 +1,92 @@
+{
+    "name": "Billyy 4p Gangbang 9 Rev Cowgirl MMMF",
+    "modpack": "Billyy",
+    "length": 8,
+    "destination": "Billyy4pgb9-5",
+    "speeds": [
+        {
+            "animation": "Billyy4pgb9_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 2,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "squatting",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 3
+        },
+        {
+            "type": "malemasturbation",
+            "actor": 1
+        },
+        {
+            "type": "facial",
+            "actor": 1,
+            "target": 3
+        },
+        {
+            "type": "malemasturbation",
+            "actor": 2
+        },
+        {
+            "type": "cumonchest",
+            "actor": 2,
+            "target": 3
+        },
+        {
+            "actor": 3,
+            "target": 0,
+            "type": "mounting"
+        },
+        {
+            "actor": 0,
+            "target": 3,
+            "type": "holdinghip"
+        }
+    ],
+    "tags": [
+        "billyy",
+        "transition",
+        "reversecowgirl"
+    ]
+}

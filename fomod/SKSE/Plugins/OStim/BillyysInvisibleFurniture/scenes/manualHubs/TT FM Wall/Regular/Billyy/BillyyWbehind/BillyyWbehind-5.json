@@ -1,0 +1,53 @@
+{
+    "name": "Billyy Wall Behind",
+    "modpack": "Billyy",
+    "length": 8,
+    "destination": "BillyyWbehind-4",
+    "speeds": [
+        {
+            "animation": "BillyyWbehind_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 2
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "facingaway",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghand"
+        }
+    ],
+    "tags": [
+        "bodyguard"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "r": 180,
+        "y": 7
+    }
+}

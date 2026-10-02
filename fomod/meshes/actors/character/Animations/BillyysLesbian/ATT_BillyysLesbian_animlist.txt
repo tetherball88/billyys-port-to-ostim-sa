@@ -1,0 +1,534 @@
+b -Tn BillyyL3porgy1_1_0 ..\BillyysLesbian\BillyyL3porgy1\BillyyL3porgy1_1_0.hkx
+b -Tn BillyyL3porgy1_2_0 ..\BillyysLesbian\BillyyL3porgy1\BillyyL3porgy1_2_0.hkx
+b -Tn BillyyL3porgy1_3_0 ..\BillyysLesbian\BillyyL3porgy1\BillyyL3porgy1_3_0.hkx
+b -Tn BillyyL3porgy1_4_0 ..\BillyysLesbian\BillyyL3porgy1\BillyyL3porgy1_4_0.hkx
+b -Tn BillyyL3porgy1_5_0 ..\BillyysLesbian\BillyyL3porgy1\BillyyL3porgy1_5_0.hkx
+b -Tn BillyyL3porgy1_1_1 ..\BillyysLesbian\BillyyL3porgy1\BillyyL3porgy1_1_1.hkx
+b -Tn BillyyL3porgy1_2_1 ..\BillyysLesbian\BillyyL3porgy1\BillyyL3porgy1_2_1.hkx
+b -Tn BillyyL3porgy1_3_1 ..\BillyysLesbian\BillyyL3porgy1\BillyyL3porgy1_3_1.hkx
+b -Tn BillyyL3porgy1_4_1 ..\BillyysLesbian\BillyyL3porgy1\BillyyL3porgy1_4_1.hkx
+b -Tn BillyyL3porgy1_5_1 ..\BillyysLesbian\BillyyL3porgy1\BillyyL3porgy1_5_1.hkx
+b -Tn BillyyL3porgy1_1_2 ..\BillyysLesbian\BillyyL3porgy1\BillyyL3porgy1_1_2.hkx
+b -Tn BillyyL3porgy1_2_2 ..\BillyysLesbian\BillyyL3porgy1\BillyyL3porgy1_2_2.hkx
+b -Tn BillyyL3porgy1_3_2 ..\BillyysLesbian\BillyyL3porgy1\BillyyL3porgy1_3_2.hkx
+b -Tn BillyyL3porgy1_4_2 ..\BillyysLesbian\BillyyL3porgy1\BillyyL3porgy1_4_2.hkx
+b -Tn BillyyL3porgy1_5_2 ..\BillyysLesbian\BillyyL3porgy1\BillyyL3porgy1_5_2.hkx
+b -Tn BillyyL3porgy2_1_0 ..\BillyysLesbian\BillyyL3porgy2\BillyyL3porgy2_1_0.hkx
+b -Tn BillyyL3porgy2_2_0 ..\BillyysLesbian\BillyyL3porgy2\BillyyL3porgy2_2_0.hkx
+b -Tn BillyyL3porgy2_3_0 ..\BillyysLesbian\BillyyL3porgy2\BillyyL3porgy2_3_0.hkx
+b -Tn BillyyL3porgy2_4_0 ..\BillyysLesbian\BillyyL3porgy2\BillyyL3porgy2_4_0.hkx
+b -Tn BillyyL3porgy2_5_0 ..\BillyysLesbian\BillyyL3porgy2\BillyyL3porgy2_5_0.hkx
+b -Tn BillyyL3porgy2_1_1 ..\BillyysLesbian\BillyyL3porgy2\BillyyL3porgy2_1_1.hkx
+b -Tn BillyyL3porgy2_2_1 ..\BillyysLesbian\BillyyL3porgy2\BillyyL3porgy2_2_1.hkx
+b -Tn BillyyL3porgy2_3_1 ..\BillyysLesbian\BillyyL3porgy2\BillyyL3porgy2_3_1.hkx
+b -Tn BillyyL3porgy2_4_1 ..\BillyysLesbian\BillyyL3porgy2\BillyyL3porgy2_4_1.hkx
+b -Tn BillyyL3porgy2_5_1 ..\BillyysLesbian\BillyyL3porgy2\BillyyL3porgy2_5_1.hkx
+b -Tn BillyyL3porgy2_1_2 ..\BillyysLesbian\BillyyL3porgy2\BillyyL3porgy2_1_2.hkx
+b -Tn BillyyL3porgy2_2_2 ..\BillyysLesbian\BillyyL3porgy2\BillyyL3porgy2_2_2.hkx
+b -Tn BillyyL3porgy2_3_2 ..\BillyysLesbian\BillyyL3porgy2\BillyyL3porgy2_3_2.hkx
+b -Tn BillyyL3porgy2_4_2 ..\BillyysLesbian\BillyyL3porgy2\BillyyL3porgy2_4_2.hkx
+b -Tn BillyyL3porgy2_5_2 ..\BillyysLesbian\BillyyL3porgy2\BillyyL3porgy2_5_2.hkx
+b -Tn BillyyL3porgy3_1_0 ..\BillyysLesbian\BillyyL3porgy3\BillyyL3porgy3_1_0.hkx
+b -Tn BillyyL3porgy3_2_0 ..\BillyysLesbian\BillyyL3porgy3\BillyyL3porgy3_2_0.hkx
+b -Tn BillyyL3porgy3_3_0 ..\BillyysLesbian\BillyyL3porgy3\BillyyL3porgy3_3_0.hkx
+b -Tn BillyyL3porgy3_4_0 ..\BillyysLesbian\BillyyL3porgy3\BillyyL3porgy3_4_0.hkx
+b -Tn BillyyL3porgy3_5_0 ..\BillyysLesbian\BillyyL3porgy3\BillyyL3porgy3_5_0.hkx
+b -Tn BillyyL3porgy3_1_1 ..\BillyysLesbian\BillyyL3porgy3\BillyyL3porgy3_1_1.hkx
+b -Tn BillyyL3porgy3_2_1 ..\BillyysLesbian\BillyyL3porgy3\BillyyL3porgy3_2_1.hkx
+b -Tn BillyyL3porgy3_3_1 ..\BillyysLesbian\BillyyL3porgy3\BillyyL3porgy3_3_1.hkx
+b -Tn BillyyL3porgy3_4_1 ..\BillyysLesbian\BillyyL3porgy3\BillyyL3porgy3_4_1.hkx
+b -Tn BillyyL3porgy3_5_1 ..\BillyysLesbian\BillyyL3porgy3\BillyyL3porgy3_5_1.hkx
+b -Tn BillyyL3porgy3_1_2 ..\BillyysLesbian\BillyyL3porgy3\BillyyL3porgy3_1_2.hkx
+b -Tn BillyyL3porgy3_2_2 ..\BillyysLesbian\BillyyL3porgy3\BillyyL3porgy3_2_2.hkx
+b -Tn BillyyL3porgy3_3_2 ..\BillyysLesbian\BillyyL3porgy3\BillyyL3porgy3_3_2.hkx
+b -Tn BillyyL3porgy3_4_2 ..\BillyysLesbian\BillyyL3porgy3\BillyyL3porgy3_4_2.hkx
+b -Tn BillyyL3porgy3_5_2 ..\BillyysLesbian\BillyyL3porgy3\BillyyL3porgy3_5_2.hkx
+b -Tn BillyyL3porgy4_1_0 ..\BillyysLesbian\BillyyL3porgy4\BillyyL3porgy4_1_0.hkx
+b -Tn BillyyL3porgy4_2_0 ..\BillyysLesbian\BillyyL3porgy4\BillyyL3porgy4_2_0.hkx
+b -Tn BillyyL3porgy4_3_0 ..\BillyysLesbian\BillyyL3porgy4\BillyyL3porgy4_3_0.hkx
+b -Tn BillyyL3porgy4_4_0 ..\BillyysLesbian\BillyyL3porgy4\BillyyL3porgy4_4_0.hkx
+b -Tn BillyyL3porgy4_5_0 ..\BillyysLesbian\BillyyL3porgy4\BillyyL3porgy4_5_0.hkx
+b -Tn BillyyL3porgy4_1_1 ..\BillyysLesbian\BillyyL3porgy4\BillyyL3porgy4_1_1.hkx
+b -Tn BillyyL3porgy4_2_1 ..\BillyysLesbian\BillyyL3porgy4\BillyyL3porgy4_2_1.hkx
+b -Tn BillyyL3porgy4_3_1 ..\BillyysLesbian\BillyyL3porgy4\BillyyL3porgy4_3_1.hkx
+b -Tn BillyyL3porgy4_4_1 ..\BillyysLesbian\BillyyL3porgy4\BillyyL3porgy4_4_1.hkx
+b -Tn BillyyL3porgy4_5_1 ..\BillyysLesbian\BillyyL3porgy4\BillyyL3porgy4_5_1.hkx
+b -Tn BillyyL3porgy4_1_2 ..\BillyysLesbian\BillyyL3porgy4\BillyyL3porgy4_1_2.hkx
+b -Tn BillyyL3porgy4_2_2 ..\BillyysLesbian\BillyyL3porgy4\BillyyL3porgy4_2_2.hkx
+b -Tn BillyyL3porgy4_3_2 ..\BillyysLesbian\BillyyL3porgy4\BillyyL3porgy4_3_2.hkx
+b -Tn BillyyL3porgy4_4_2 ..\BillyysLesbian\BillyyL3porgy4\BillyyL3porgy4_4_2.hkx
+b -Tn BillyyL3porgy4_5_2 ..\BillyysLesbian\BillyyL3porgy4\BillyyL3porgy4_5_2.hkx
+b -Tn BillyyL3porgy5_1_0 ..\BillyysLesbian\BillyyL3porgy5\BillyyL3porgy5_1_0.hkx
+b -Tn BillyyL3porgy5_2_0 ..\BillyysLesbian\BillyyL3porgy5\BillyyL3porgy5_2_0.hkx
+b -Tn BillyyL3porgy5_3_0 ..\BillyysLesbian\BillyyL3porgy5\BillyyL3porgy5_3_0.hkx
+b -Tn BillyyL3porgy5_4_0 ..\BillyysLesbian\BillyyL3porgy5\BillyyL3porgy5_4_0.hkx
+b -Tn BillyyL3porgy5_5_0 ..\BillyysLesbian\BillyyL3porgy5\BillyyL3porgy5_5_0.hkx
+b -Tn BillyyL3porgy5_1_1 ..\BillyysLesbian\BillyyL3porgy5\BillyyL3porgy5_1_1.hkx
+b -Tn BillyyL3porgy5_2_1 ..\BillyysLesbian\BillyyL3porgy5\BillyyL3porgy5_2_1.hkx
+b -Tn BillyyL3porgy5_3_1 ..\BillyysLesbian\BillyyL3porgy5\BillyyL3porgy5_3_1.hkx
+b -Tn BillyyL3porgy5_4_1 ..\BillyysLesbian\BillyyL3porgy5\BillyyL3porgy5_4_1.hkx
+b -Tn BillyyL3porgy5_5_1 ..\BillyysLesbian\BillyyL3porgy5\BillyyL3porgy5_5_1.hkx
+b -Tn BillyyL3porgy5_1_2 ..\BillyysLesbian\BillyyL3porgy5\BillyyL3porgy5_1_2.hkx
+b -Tn BillyyL3porgy5_2_2 ..\BillyysLesbian\BillyyL3porgy5\BillyyL3porgy5_2_2.hkx
+b -Tn BillyyL3porgy5_3_2 ..\BillyysLesbian\BillyyL3porgy5\BillyyL3porgy5_3_2.hkx
+b -Tn BillyyL3porgy5_4_2 ..\BillyysLesbian\BillyyL3porgy5\BillyyL3porgy5_4_2.hkx
+b -Tn BillyyL3porgy5_5_2 ..\BillyysLesbian\BillyyL3porgy5\BillyyL3porgy5_5_2.hkx
+b -Tn BillyyL3porgy6_1_0 ..\BillyysLesbian\BillyyL3porgy6\BillyyL3porgy6_1_0.hkx
+b -Tn BillyyL3porgy6_2_0 ..\BillyysLesbian\BillyyL3porgy6\BillyyL3porgy6_2_0.hkx
+b -Tn BillyyL3porgy6_3_0 ..\BillyysLesbian\BillyyL3porgy6\BillyyL3porgy6_3_0.hkx
+b -Tn BillyyL3porgy6_4_0 ..\BillyysLesbian\BillyyL3porgy6\BillyyL3porgy6_4_0.hkx
+b -Tn BillyyL3porgy6_5_0 ..\BillyysLesbian\BillyyL3porgy6\BillyyL3porgy6_5_0.hkx
+b -Tn BillyyL3porgy6_1_1 ..\BillyysLesbian\BillyyL3porgy6\BillyyL3porgy6_1_1.hkx
+b -Tn BillyyL3porgy6_2_1 ..\BillyysLesbian\BillyyL3porgy6\BillyyL3porgy6_2_1.hkx
+b -Tn BillyyL3porgy6_3_1 ..\BillyysLesbian\BillyyL3porgy6\BillyyL3porgy6_3_1.hkx
+b -Tn BillyyL3porgy6_4_1 ..\BillyysLesbian\BillyyL3porgy6\BillyyL3porgy6_4_1.hkx
+b -Tn BillyyL3porgy6_5_1 ..\BillyysLesbian\BillyyL3porgy6\BillyyL3porgy6_5_1.hkx
+b -Tn BillyyL3porgy6_1_2 ..\BillyysLesbian\BillyyL3porgy6\BillyyL3porgy6_1_2.hkx
+b -Tn BillyyL3porgy6_2_2 ..\BillyysLesbian\BillyyL3porgy6\BillyyL3porgy6_2_2.hkx
+b -Tn BillyyL3porgy6_3_2 ..\BillyysLesbian\BillyyL3porgy6\BillyyL3porgy6_3_2.hkx
+b -Tn BillyyL3porgy6_4_2 ..\BillyysLesbian\BillyyL3porgy6\BillyyL3porgy6_4_2.hkx
+b -Tn BillyyL3porgy6_5_2 ..\BillyysLesbian\BillyyL3porgy6\BillyyL3porgy6_5_2.hkx
+b -Tn BillyyL4pdaisy_1_0 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_1_0.hkx
+b -Tn BillyyL4pdaisy_2_0 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_2_0.hkx
+b -Tn BillyyL4pdaisy_3_0 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_3_0.hkx
+b -Tn BillyyL4pdaisy_4_0 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_4_0.hkx
+b -Tn BillyyL4pdaisy_5_0 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_5_0.hkx
+b -Tn BillyyL4pdaisy_1_1 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_1_1.hkx
+b -Tn BillyyL4pdaisy_2_1 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_2_1.hkx
+b -Tn BillyyL4pdaisy_3_1 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_3_1.hkx
+b -Tn BillyyL4pdaisy_4_1 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_4_1.hkx
+b -Tn BillyyL4pdaisy_5_1 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_5_1.hkx
+b -Tn BillyyL4pdaisy_1_2 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_1_2.hkx
+b -Tn BillyyL4pdaisy_2_2 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_2_2.hkx
+b -Tn BillyyL4pdaisy_3_2 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_3_2.hkx
+b -Tn BillyyL4pdaisy_4_2 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_4_2.hkx
+b -Tn BillyyL4pdaisy_5_2 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_5_2.hkx
+b -Tn BillyyL4pdaisy_1_3 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_1_3.hkx
+b -Tn BillyyL4pdaisy_2_3 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_2_3.hkx
+b -Tn BillyyL4pdaisy_3_3 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_3_3.hkx
+b -Tn BillyyL4pdaisy_4_3 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_4_3.hkx
+b -Tn BillyyL4pdaisy_5_3 ..\BillyysLesbian\BillyyL4pdaisy\BillyyL4pdaisy_5_3.hkx
+b -Tn BillyyL4porgykneeling_1_0 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_1_0.hkx
+b -Tn BillyyL4porgykneeling_2_0 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_2_0.hkx
+b -Tn BillyyL4porgykneeling_3_0 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_3_0.hkx
+b -Tn BillyyL4porgykneeling_4_0 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_4_0.hkx
+b -Tn BillyyL4porgykneeling_5_0 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_5_0.hkx
+b -Tn BillyyL4porgykneeling_6_0 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_6_0.hkx
+b -Tn BillyyL4porgykneeling_7_0 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_7_0.hkx
+b -Tn BillyyL4porgykneeling_8_0 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_8_0.hkx
+b -Tn BillyyL4porgykneeling_1_1 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_1_1.hkx
+b -Tn BillyyL4porgykneeling_2_1 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_2_1.hkx
+b -Tn BillyyL4porgykneeling_3_1 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_3_1.hkx
+b -Tn BillyyL4porgykneeling_4_1 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_4_1.hkx
+b -Tn BillyyL4porgykneeling_5_1 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_5_1.hkx
+b -Tn BillyyL4porgykneeling_6_1 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_6_1.hkx
+b -Tn BillyyL4porgykneeling_7_1 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_7_1.hkx
+b -Tn BillyyL4porgykneeling_8_1 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_8_1.hkx
+b -Tn BillyyL4porgykneeling_1_2 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_1_2.hkx
+b -Tn BillyyL4porgykneeling_2_2 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_2_2.hkx
+b -Tn BillyyL4porgykneeling_3_2 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_3_2.hkx
+b -Tn BillyyL4porgykneeling_4_2 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_4_2.hkx
+b -Tn BillyyL4porgykneeling_5_2 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_5_2.hkx
+b -Tn BillyyL4porgykneeling_6_2 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_6_2.hkx
+b -Tn BillyyL4porgykneeling_7_2 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_7_2.hkx
+b -Tn BillyyL4porgykneeling_8_2 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_8_2.hkx
+b -Tn BillyyL4porgykneeling_1_3 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_1_3.hkx
+b -Tn BillyyL4porgykneeling_2_3 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_2_3.hkx
+b -Tn BillyyL4porgykneeling_3_3 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_3_3.hkx
+b -Tn BillyyL4porgykneeling_4_3 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_4_3.hkx
+b -Tn BillyyL4porgykneeling_5_3 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_5_3.hkx
+b -Tn BillyyL4porgykneeling_6_3 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_6_3.hkx
+b -Tn BillyyL4porgykneeling_7_3 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_7_3.hkx
+b -Tn BillyyL4porgykneeling_8_3 ..\BillyysLesbian\BillyyL4porgykneeling\BillyyL4porgykneeling_8_3.hkx
+b -Tn BillyyL4porgystand_1_0 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_1_0.hkx
+b -Tn BillyyL4porgystand_2_0 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_2_0.hkx
+b -Tn BillyyL4porgystand_3_0 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_3_0.hkx
+b -Tn BillyyL4porgystand_4_0 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_4_0.hkx
+b -Tn BillyyL4porgystand_5_0 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_5_0.hkx
+b -Tn BillyyL4porgystand_6_0 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_6_0.hkx
+b -Tn BillyyL4porgystand_7_0 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_7_0.hkx
+b -Tn BillyyL4porgystand_8_0 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_8_0.hkx
+b -Tn BillyyL4porgystand_1_1 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_1_1.hkx
+b -Tn BillyyL4porgystand_2_1 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_2_1.hkx
+b -Tn BillyyL4porgystand_3_1 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_3_1.hkx
+b -Tn BillyyL4porgystand_4_1 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_4_1.hkx
+b -Tn BillyyL4porgystand_5_1 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_5_1.hkx
+b -Tn BillyyL4porgystand_6_1 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_6_1.hkx
+b -Tn BillyyL4porgystand_7_1 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_7_1.hkx
+b -Tn BillyyL4porgystand_8_1 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_8_1.hkx
+b -Tn BillyyL4porgystand_1_2 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_1_2.hkx
+b -Tn BillyyL4porgystand_2_2 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_2_2.hkx
+b -Tn BillyyL4porgystand_3_2 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_3_2.hkx
+b -Tn BillyyL4porgystand_4_2 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_4_2.hkx
+b -Tn BillyyL4porgystand_5_2 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_5_2.hkx
+b -Tn BillyyL4porgystand_6_2 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_6_2.hkx
+b -Tn BillyyL4porgystand_7_2 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_7_2.hkx
+b -Tn BillyyL4porgystand_8_2 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_8_2.hkx
+b -Tn BillyyL4porgystand_1_3 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_1_3.hkx
+b -Tn BillyyL4porgystand_2_3 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_2_3.hkx
+b -Tn BillyyL4porgystand_3_3 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_3_3.hkx
+b -Tn BillyyL4porgystand_4_3 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_4_3.hkx
+b -Tn BillyyL4porgystand_5_3 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_5_3.hkx
+b -Tn BillyyL4porgystand_6_3 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_6_3.hkx
+b -Tn BillyyL4porgystand_7_3 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_7_3.hkx
+b -Tn BillyyL4porgystand_8_3 ..\BillyysLesbian\BillyyL4porgystand\BillyyL4porgystand_8_3.hkx
+b -Tn BillyyL69hold_1_0 ..\BillyysLesbian\BillyyL69hold\BillyyL69hold_1_0.hkx
+b -Tn BillyyL69hold_2_0 ..\BillyysLesbian\BillyyL69hold\BillyyL69hold_2_0.hkx
+b -Tn BillyyL69hold_3_0 ..\BillyysLesbian\BillyyL69hold\BillyyL69hold_3_0.hkx
+b -Tn BillyyL69hold_4_0 ..\BillyysLesbian\BillyyL69hold\BillyyL69hold_4_0.hkx
+b -Tn BillyyL69hold_5_0 ..\BillyysLesbian\BillyyL69hold\BillyyL69hold_5_0.hkx
+b -Tn BillyyL69hold_1_1 ..\BillyysLesbian\BillyyL69hold\BillyyL69hold_1_1.hkx
+b -Tn BillyyL69hold_2_1 ..\BillyysLesbian\BillyyL69hold\BillyyL69hold_2_1.hkx
+b -Tn BillyyL69hold_3_1 ..\BillyysLesbian\BillyyL69hold\BillyyL69hold_3_1.hkx
+b -Tn BillyyL69hold_4_1 ..\BillyysLesbian\BillyyL69hold\BillyyL69hold_4_1.hkx
+b -Tn BillyyL69hold_5_1 ..\BillyysLesbian\BillyyL69hold\BillyyL69hold_5_1.hkx
+b -Tn BillyyL69side_1_0 ..\BillyysLesbian\BillyyL69side\BillyyL69side_1_0.hkx
+b -Tn BillyyL69side_2_0 ..\BillyysLesbian\BillyyL69side\BillyyL69side_2_0.hkx
+b -Tn BillyyL69side_3_0 ..\BillyysLesbian\BillyyL69side\BillyyL69side_3_0.hkx
+b -Tn BillyyL69side_4_0 ..\BillyysLesbian\BillyyL69side\BillyyL69side_4_0.hkx
+b -Tn BillyyL69side_5_0 ..\BillyysLesbian\BillyyL69side\BillyyL69side_5_0.hkx
+b -Tn BillyyL69side_1_1 ..\BillyysLesbian\BillyyL69side\BillyyL69side_1_1.hkx
+b -Tn BillyyL69side_2_1 ..\BillyysLesbian\BillyyL69side\BillyyL69side_2_1.hkx
+b -Tn BillyyL69side_3_1 ..\BillyysLesbian\BillyyL69side\BillyyL69side_3_1.hkx
+b -Tn BillyyL69side_4_1 ..\BillyysLesbian\BillyyL69side\BillyyL69side_4_1.hkx
+b -Tn BillyyL69side_5_1 ..\BillyysLesbian\BillyyL69side\BillyyL69side_5_1.hkx
+b -Tn BillyyL69_1_0 ..\BillyysLesbian\BillyyL69\BillyyL69_1_0.hkx
+b -Tn BillyyL69_2_0 ..\BillyysLesbian\BillyyL69\BillyyL69_2_0.hkx
+b -Tn BillyyL69_3_0 ..\BillyysLesbian\BillyyL69\BillyyL69_3_0.hkx
+b -Tn BillyyL69_4_0 ..\BillyysLesbian\BillyyL69\BillyyL69_4_0.hkx
+b -Tn BillyyL69_5_0 ..\BillyysLesbian\BillyyL69\BillyyL69_5_0.hkx
+b -Tn BillyyL69_1_1 ..\BillyysLesbian\BillyyL69\BillyyL69_1_1.hkx
+b -Tn BillyyL69_2_1 ..\BillyysLesbian\BillyyL69\BillyyL69_2_1.hkx
+b -Tn BillyyL69_3_1 ..\BillyysLesbian\BillyyL69\BillyyL69_3_1.hkx
+b -Tn BillyyL69_4_1 ..\BillyysLesbian\BillyyL69\BillyyL69_4_1.hkx
+b -Tn BillyyL69_5_1 ..\BillyysLesbian\BillyyL69\BillyyL69_5_1.hkx
+b -Tn BillyyLcunn1_1_0 ..\BillyysLesbian\BillyyLcunn1\BillyyLcunn1_1_0.hkx
+b -Tn BillyyLcunn1_2_0 ..\BillyysLesbian\BillyyLcunn1\BillyyLcunn1_2_0.hkx
+b -Tn BillyyLcunn1_3_0 ..\BillyysLesbian\BillyyLcunn1\BillyyLcunn1_3_0.hkx
+b -Tn BillyyLcunn1_4_0 ..\BillyysLesbian\BillyyLcunn1\BillyyLcunn1_4_0.hkx
+b -Tn BillyyLcunn1_5_0 ..\BillyysLesbian\BillyyLcunn1\BillyyLcunn1_5_0.hkx
+b -Tn BillyyLcunn1_1_1 ..\BillyysLesbian\BillyyLcunn1\BillyyLcunn1_1_1.hkx
+b -Tn BillyyLcunn1_2_1 ..\BillyysLesbian\BillyyLcunn1\BillyyLcunn1_2_1.hkx
+b -Tn BillyyLcunn1_3_1 ..\BillyysLesbian\BillyyLcunn1\BillyyLcunn1_3_1.hkx
+b -Tn BillyyLcunn1_4_1 ..\BillyysLesbian\BillyyLcunn1\BillyyLcunn1_4_1.hkx
+b -Tn BillyyLcunn1_5_1 ..\BillyysLesbian\BillyyLcunn1\BillyyLcunn1_5_1.hkx
+b -Tn BillyyLcunn2_1_0 ..\BillyysLesbian\BillyyLcunn2\BillyyLcunn2_1_0.hkx
+b -Tn BillyyLcunn2_2_0 ..\BillyysLesbian\BillyyLcunn2\BillyyLcunn2_2_0.hkx
+b -Tn BillyyLcunn2_3_0 ..\BillyysLesbian\BillyyLcunn2\BillyyLcunn2_3_0.hkx
+b -Tn BillyyLcunn2_4_0 ..\BillyysLesbian\BillyyLcunn2\BillyyLcunn2_4_0.hkx
+b -Tn BillyyLcunn2_5_0 ..\BillyysLesbian\BillyyLcunn2\BillyyLcunn2_5_0.hkx
+b -Tn BillyyLcunn2_1_1 ..\BillyysLesbian\BillyyLcunn2\BillyyLcunn2_1_1.hkx
+b -Tn BillyyLcunn2_2_1 ..\BillyysLesbian\BillyyLcunn2\BillyyLcunn2_2_1.hkx
+b -Tn BillyyLcunn2_3_1 ..\BillyysLesbian\BillyyLcunn2\BillyyLcunn2_3_1.hkx
+b -Tn BillyyLcunn2_4_1 ..\BillyysLesbian\BillyyLcunn2\BillyyLcunn2_4_1.hkx
+b -Tn BillyyLcunn2_5_1 ..\BillyysLesbian\BillyyLcunn2\BillyyLcunn2_5_1.hkx
+b -Tn BillyyLcunn3_1_0 ..\BillyysLesbian\BillyyLcunn3\BillyyLcunn3_1_0.hkx
+b -Tn BillyyLcunn3_2_0 ..\BillyysLesbian\BillyyLcunn3\BillyyLcunn3_2_0.hkx
+b -Tn BillyyLcunn3_3_0 ..\BillyysLesbian\BillyyLcunn3\BillyyLcunn3_3_0.hkx
+b -Tn BillyyLcunn3_4_0 ..\BillyysLesbian\BillyyLcunn3\BillyyLcunn3_4_0.hkx
+b -Tn BillyyLcunn3_5_0 ..\BillyysLesbian\BillyyLcunn3\BillyyLcunn3_5_0.hkx
+b -Tn BillyyLcunn3_1_1 ..\BillyysLesbian\BillyyLcunn3\BillyyLcunn3_1_1.hkx
+b -Tn BillyyLcunn3_2_1 ..\BillyysLesbian\BillyyLcunn3\BillyyLcunn3_2_1.hkx
+b -Tn BillyyLcunn3_3_1 ..\BillyysLesbian\BillyyLcunn3\BillyyLcunn3_3_1.hkx
+b -Tn BillyyLcunn3_4_1 ..\BillyysLesbian\BillyyLcunn3\BillyyLcunn3_4_1.hkx
+b -Tn BillyyLcunn3_5_1 ..\BillyysLesbian\BillyyLcunn3\BillyyLcunn3_5_1.hkx
+b -Tn BillyyLcunn4_1_0 ..\BillyysLesbian\BillyyLcunn4\BillyyLcunn4_1_0.hkx
+b -Tn BillyyLcunn4_2_0 ..\BillyysLesbian\BillyyLcunn4\BillyyLcunn4_2_0.hkx
+b -Tn BillyyLcunn4_3_0 ..\BillyysLesbian\BillyyLcunn4\BillyyLcunn4_3_0.hkx
+b -Tn BillyyLcunn4_4_0 ..\BillyysLesbian\BillyyLcunn4\BillyyLcunn4_4_0.hkx
+b -Tn BillyyLcunn4_5_0 ..\BillyysLesbian\BillyyLcunn4\BillyyLcunn4_5_0.hkx
+b -Tn BillyyLcunn4_1_1 ..\BillyysLesbian\BillyyLcunn4\BillyyLcunn4_1_1.hkx
+b -Tn BillyyLcunn4_2_1 ..\BillyysLesbian\BillyyLcunn4\BillyyLcunn4_2_1.hkx
+b -Tn BillyyLcunn4_3_1 ..\BillyysLesbian\BillyyLcunn4\BillyyLcunn4_3_1.hkx
+b -Tn BillyyLcunn4_4_1 ..\BillyysLesbian\BillyyLcunn4\BillyyLcunn4_4_1.hkx
+b -Tn BillyyLcunn4_5_1 ..\BillyysLesbian\BillyyLcunn4\BillyyLcunn4_5_1.hkx
+b -Tn BillyyLcunn5_1_0 ..\BillyysLesbian\BillyyLcunn5\BillyyLcunn5_1_0.hkx
+b -Tn BillyyLcunn5_2_0 ..\BillyysLesbian\BillyyLcunn5\BillyyLcunn5_2_0.hkx
+b -Tn BillyyLcunn5_3_0 ..\BillyysLesbian\BillyyLcunn5\BillyyLcunn5_3_0.hkx
+b -Tn BillyyLcunn5_4_0 ..\BillyysLesbian\BillyyLcunn5\BillyyLcunn5_4_0.hkx
+b -Tn BillyyLcunn5_5_0 ..\BillyysLesbian\BillyyLcunn5\BillyyLcunn5_5_0.hkx
+b -Tn BillyyLcunn5_1_1 ..\BillyysLesbian\BillyyLcunn5\BillyyLcunn5_1_1.hkx
+b -Tn BillyyLcunn5_2_1 ..\BillyysLesbian\BillyyLcunn5\BillyyLcunn5_2_1.hkx
+b -Tn BillyyLcunn5_3_1 ..\BillyysLesbian\BillyyLcunn5\BillyyLcunn5_3_1.hkx
+b -Tn BillyyLcunn5_4_1 ..\BillyysLesbian\BillyyLcunn5\BillyyLcunn5_4_1.hkx
+b -Tn BillyyLcunn5_5_1 ..\BillyysLesbian\BillyyLcunn5\BillyyLcunn5_5_1.hkx
+b -Tn BillyyLesdilpile_1_0 ..\BillyysLesbian\BillyyLesdilpile\BillyyLesdilpile_1_0.hkx
+b -Tn BillyyLesdilpile_2_0 ..\BillyysLesbian\BillyyLesdilpile\BillyyLesdilpile_2_0.hkx
+b -Tn BillyyLesdilpile_3_0 ..\BillyysLesbian\BillyyLesdilpile\BillyyLesdilpile_3_0.hkx
+b -Tn BillyyLesdilpile_4_0 ..\BillyysLesbian\BillyyLesdilpile\BillyyLesdilpile_4_0.hkx
+b -Tn BillyyLesdilpile_5_0 ..\BillyysLesbian\BillyyLesdilpile\BillyyLesdilpile_5_0.hkx
+b -o BillyyLesdilpile_1_1 ..\BillyysLesbian\BillyyLesdilpile\BillyyLesdilpile_1_1.hkx AOShockyDogDildoB
+b -o BillyyLesdilpile_2_1 ..\BillyysLesbian\BillyyLesdilpile\BillyyLesdilpile_2_1.hkx AOShockyDogDildoB
+b -o BillyyLesdilpile_3_1 ..\BillyysLesbian\BillyyLesdilpile\BillyyLesdilpile_3_1.hkx AOShockyDogDildoB
+b -o BillyyLesdilpile_4_1 ..\BillyysLesbian\BillyyLesdilpile\BillyyLesdilpile_4_1.hkx AOShockyDogDildoB
+b -o BillyyLesdilpile_5_1 ..\BillyysLesbian\BillyyLesdilpile\BillyyLesdilpile_5_1.hkx AOShockyDogDildoB
+b -o BillyyLesdoubled1_1_0 ..\BillyysLesbian\BillyyLesdoubled1\BillyyLesdoubled1_1_0.hkx AO_BDDL
+b -o BillyyLesdoubled1_2_0 ..\BillyysLesbian\BillyyLesdoubled1\BillyyLesdoubled1_2_0.hkx AO_BDDL
+b -o BillyyLesdoubled1_3_0 ..\BillyysLesbian\BillyyLesdoubled1\BillyyLesdoubled1_3_0.hkx AO_BDDL
+b -o BillyyLesdoubled1_4_0 ..\BillyysLesbian\BillyyLesdoubled1\BillyyLesdoubled1_4_0.hkx AO_BDDL
+b -o BillyyLesdoubled1_5_0 ..\BillyysLesbian\BillyyLesdoubled1\BillyyLesdoubled1_5_0.hkx AO_BDDL
+b -Tn BillyyLesdoubled1_1_1 ..\BillyysLesbian\BillyyLesdoubled1\BillyyLesdoubled1_1_1.hkx
+b -Tn BillyyLesdoubled1_2_1 ..\BillyysLesbian\BillyyLesdoubled1\BillyyLesdoubled1_2_1.hkx
+b -Tn BillyyLesdoubled1_3_1 ..\BillyysLesbian\BillyyLesdoubled1\BillyyLesdoubled1_3_1.hkx
+b -Tn BillyyLesdoubled1_4_1 ..\BillyysLesbian\BillyyLesdoubled1\BillyyLesdoubled1_4_1.hkx
+b -Tn BillyyLesdoubled1_5_1 ..\BillyysLesbian\BillyyLesdoubled1\BillyyLesdoubled1_5_1.hkx
+b -Tn BillyyLesdoubled2_1_0 ..\BillyysLesbian\BillyyLesdoubled2\BillyyLesdoubled2_1_0.hkx
+b -Tn BillyyLesdoubled2_2_0 ..\BillyysLesbian\BillyyLesdoubled2\BillyyLesdoubled2_2_0.hkx
+b -Tn BillyyLesdoubled2_3_0 ..\BillyysLesbian\BillyyLesdoubled2\BillyyLesdoubled2_3_0.hkx
+b -Tn BillyyLesdoubled2_4_0 ..\BillyysLesbian\BillyyLesdoubled2\BillyyLesdoubled2_4_0.hkx
+b -Tn BillyyLesdoubled2_5_0 ..\BillyysLesbian\BillyyLesdoubled2\BillyyLesdoubled2_5_0.hkx
+b -o BillyyLesdoubled2_1_1 ..\BillyysLesbian\BillyyLesdoubled2\BillyyLesdoubled2_1_1.hkx AO_BDDL
+b -o BillyyLesdoubled2_2_1 ..\BillyysLesbian\BillyyLesdoubled2\BillyyLesdoubled2_2_1.hkx AO_BDDL
+b -o BillyyLesdoubled2_3_1 ..\BillyysLesbian\BillyyLesdoubled2\BillyyLesdoubled2_3_1.hkx AO_BDDL
+b -o BillyyLesdoubled2_4_1 ..\BillyysLesbian\BillyyLesdoubled2\BillyyLesdoubled2_4_1.hkx AO_BDDL
+b -o BillyyLesdoubled2_5_1 ..\BillyysLesbian\BillyyLesdoubled2\BillyyLesdoubled2_5_1.hkx AO_BDDL
+b -Tn BillyyLesmdil1_1_0 ..\BillyysLesbian\BillyyLesmdil1\BillyyLesmdil1_1_0.hkx
+b -o BillyyLesmdil1_2_0 ..\BillyysLesbian\BillyyLesmdil1\BillyyLesmdil1_2_0.hkx AOMDildoB
+b -o BillyyLesmdil1_3_0 ..\BillyysLesbian\BillyyLesmdil1\BillyyLesmdil1_3_0.hkx AOMDildoA AOMDildoB
+b -o BillyyLesmdil1_4_0 ..\BillyysLesbian\BillyyLesmdil1\BillyyLesmdil1_4_0.hkx AOMDildoA AOMDildoB
+b -o BillyyLesmdil1_5_0 ..\BillyysLesbian\BillyyLesmdil1\BillyyLesmdil1_5_0.hkx AOMDildoA AOMDildoB
+b -o BillyyLesmdil1_1_1 ..\BillyysLesbian\BillyyLesmdil1\BillyyLesmdil1_1_1.hkx AOMBallMNodeL AOMDildoB
+b -o BillyyLesmdil1_2_1 ..\BillyysLesbian\BillyyLesmdil1\BillyyLesmdil1_2_1.hkx AOMBallMNodeL AOMBallMNodeR AOMDildoA
+b -o BillyyLesmdil1_3_1 ..\BillyysLesbian\BillyyLesmdil1\BillyyLesmdil1_3_1.hkx AOMBallMNodeL AOMBallMNodeR
+b -o BillyyLesmdil1_4_1 ..\BillyysLesbian\BillyyLesmdil1\BillyyLesmdil1_4_1.hkx AOMBallMNodeL AOMBallMNodeR
+b -o BillyyLesmdil1_5_1 ..\BillyysLesbian\BillyyLesmdil1\BillyyLesmdil1_5_1.hkx AOMBallMNodeL AOMBallMNodeR
+b -Tn BillyyLesmdil2_1_0 ..\BillyysLesbian\BillyyLesmdil2\BillyyLesmdil2_1_0.hkx
+b -o BillyyLesmdil2_2_0 ..\BillyysLesbian\BillyyLesmdil2\BillyyLesmdil2_2_0.hkx AOMDildoB
+b -o BillyyLesmdil2_3_0 ..\BillyysLesbian\BillyyLesmdil2\BillyyLesmdil2_3_0.hkx AOMDildoB
+b -o BillyyLesmdil2_4_0 ..\BillyysLesbian\BillyyLesmdil2\BillyyLesmdil2_4_0.hkx AOMDildoB
+b -o BillyyLesmdil2_5_0 ..\BillyysLesbian\BillyyLesmdil2\BillyyLesmdil2_5_0.hkx AOMDildoB
+b -o BillyyLesmdil2_1_1 ..\BillyysLesbian\BillyyLesmdil2\BillyyLesmdil2_1_1.hkx AOMBallMNodeL AOMDildoA AOMDildoB
+b -o BillyyLesmdil2_2_1 ..\BillyysLesbian\BillyyLesmdil2\BillyyLesmdil2_2_1.hkx AOMBallMNodeL AOMDildoB
+b -o BillyyLesmdil2_3_1 ..\BillyysLesbian\BillyyLesmdil2\BillyyLesmdil2_3_1.hkx AOMBallMNodeL AOMDildoB
+b -o BillyyLesmdil2_4_1 ..\BillyysLesbian\BillyyLesmdil2\BillyyLesmdil2_4_1.hkx AOMBallMNodeL AOMDildoB
+b -o BillyyLesmdil2_5_1 ..\BillyysLesbian\BillyyLesmdil2\BillyyLesmdil2_5_1.hkx AOMBallMNodeL AOMDildoB
+b -Tn BillyyLesmdil3_1_0 ..\BillyysLesbian\BillyyLesmdil3\BillyyLesmdil3_1_0.hkx
+b -o BillyyLesmdil3_2_0 ..\BillyysLesbian\BillyyLesmdil3\BillyyLesmdil3_2_0.hkx AOMDildoB
+b -o BillyyLesmdil3_3_0 ..\BillyysLesbian\BillyyLesmdil3\BillyyLesmdil3_3_0.hkx AOMDildoB
+b -o BillyyLesmdil3_4_0 ..\BillyysLesbian\BillyyLesmdil3\BillyyLesmdil3_4_0.hkx AOMDildoB
+b -o BillyyLesmdil3_5_0 ..\BillyysLesbian\BillyyLesmdil3\BillyyLesmdil3_5_0.hkx AOMDildoB
+b -o BillyyLesmdil3_1_1 ..\BillyysLesbian\BillyyLesmdil3\BillyyLesmdil3_1_1.hkx AOMBallMNodeR AOMDildoA AOMDildoB
+b -o BillyyLesmdil3_2_1 ..\BillyysLesbian\BillyyLesmdil3\BillyyLesmdil3_2_1.hkx AOMBallMNodeR AOMDildoB
+b -o BillyyLesmdil3_3_1 ..\BillyysLesbian\BillyyLesmdil3\BillyyLesmdil3_3_1.hkx AOMBallMNodeR AOMDildoB
+b -o BillyyLesmdil3_4_1 ..\BillyysLesbian\BillyyLesmdil3\BillyyLesmdil3_4_1.hkx AOMBallMNodeR AOMDildoB
+b -o BillyyLesmdil3_5_1 ..\BillyysLesbian\BillyyLesmdil3\BillyyLesmdil3_5_1.hkx AOMBallMNodeR AOMDildoB
+b -Tn BillyyLfing1_1_0 ..\BillyysLesbian\BillyyLfing1\BillyyLfing1_1_0.hkx
+b -Tn BillyyLfing1_2_0 ..\BillyysLesbian\BillyyLfing1\BillyyLfing1_2_0.hkx
+b -Tn BillyyLfing1_3_0 ..\BillyysLesbian\BillyyLfing1\BillyyLfing1_3_0.hkx
+b -Tn BillyyLfing1_4_0 ..\BillyysLesbian\BillyyLfing1\BillyyLfing1_4_0.hkx
+b -Tn BillyyLfing1_5_0 ..\BillyysLesbian\BillyyLfing1\BillyyLfing1_5_0.hkx
+b -Tn BillyyLfing1_1_1 ..\BillyysLesbian\BillyyLfing1\BillyyLfing1_1_1.hkx
+b -Tn BillyyLfing1_2_1 ..\BillyysLesbian\BillyyLfing1\BillyyLfing1_2_1.hkx
+b -Tn BillyyLfing1_3_1 ..\BillyysLesbian\BillyyLfing1\BillyyLfing1_3_1.hkx
+b -Tn BillyyLfing1_4_1 ..\BillyysLesbian\BillyyLfing1\BillyyLfing1_4_1.hkx
+b -Tn BillyyLfing1_5_1 ..\BillyysLesbian\BillyyLfing1\BillyyLfing1_5_1.hkx
+b -Tn BillyyLfing2_1_0 ..\BillyysLesbian\BillyyLfing2\BillyyLfing2_1_0.hkx
+b -Tn BillyyLfing2_2_0 ..\BillyysLesbian\BillyyLfing2\BillyyLfing2_2_0.hkx
+b -Tn BillyyLfing2_3_0 ..\BillyysLesbian\BillyyLfing2\BillyyLfing2_3_0.hkx
+b -Tn BillyyLfing2_4_0 ..\BillyysLesbian\BillyyLfing2\BillyyLfing2_4_0.hkx
+b -Tn BillyyLfing2_5_0 ..\BillyysLesbian\BillyyLfing2\BillyyLfing2_5_0.hkx
+b -Tn BillyyLfing2_1_1 ..\BillyysLesbian\BillyyLfing2\BillyyLfing2_1_1.hkx
+b -Tn BillyyLfing2_2_1 ..\BillyysLesbian\BillyyLfing2\BillyyLfing2_2_1.hkx
+b -Tn BillyyLfing2_3_1 ..\BillyysLesbian\BillyyLfing2\BillyyLfing2_3_1.hkx
+b -Tn BillyyLfing2_4_1 ..\BillyysLesbian\BillyyLfing2\BillyyLfing2_4_1.hkx
+b -Tn BillyyLfing2_5_1 ..\BillyysLesbian\BillyyLfing2\BillyyLfing2_5_1.hkx
+b -Tn BillyyLfing3_1_0 ..\BillyysLesbian\BillyyLfing3\BillyyLfing3_1_0.hkx
+b -Tn BillyyLfing3_2_0 ..\BillyysLesbian\BillyyLfing3\BillyyLfing3_2_0.hkx
+b -Tn BillyyLfing3_3_0 ..\BillyysLesbian\BillyyLfing3\BillyyLfing3_3_0.hkx
+b -Tn BillyyLfing3_4_0 ..\BillyysLesbian\BillyyLfing3\BillyyLfing3_4_0.hkx
+b -Tn BillyyLfing3_5_0 ..\BillyysLesbian\BillyyLfing3\BillyyLfing3_5_0.hkx
+b -Tn BillyyLfing3_1_1 ..\BillyysLesbian\BillyyLfing3\BillyyLfing3_1_1.hkx
+b -Tn BillyyLfing3_2_1 ..\BillyysLesbian\BillyyLfing3\BillyyLfing3_2_1.hkx
+b -Tn BillyyLfing3_3_1 ..\BillyysLesbian\BillyyLfing3\BillyyLfing3_3_1.hkx
+b -Tn BillyyLfing3_4_1 ..\BillyysLesbian\BillyyLfing3\BillyyLfing3_4_1.hkx
+b -Tn BillyyLfing3_5_1 ..\BillyysLesbian\BillyyLfing3\BillyyLfing3_5_1.hkx
+b -Tn BillyyLfing4_1_0 ..\BillyysLesbian\BillyyLfing4\BillyyLfing4_1_0.hkx
+b -Tn BillyyLfing4_2_0 ..\BillyysLesbian\BillyyLfing4\BillyyLfing4_2_0.hkx
+b -Tn BillyyLfing4_3_0 ..\BillyysLesbian\BillyyLfing4\BillyyLfing4_3_0.hkx
+b -Tn BillyyLfing4_4_0 ..\BillyysLesbian\BillyyLfing4\BillyyLfing4_4_0.hkx
+b -Tn BillyyLfing4_5_0 ..\BillyysLesbian\BillyyLfing4\BillyyLfing4_5_0.hkx
+b -Tn BillyyLfing4_1_1 ..\BillyysLesbian\BillyyLfing4\BillyyLfing4_1_1.hkx
+b -Tn BillyyLfing4_2_1 ..\BillyysLesbian\BillyyLfing4\BillyyLfing4_2_1.hkx
+b -Tn BillyyLfing4_3_1 ..\BillyysLesbian\BillyyLfing4\BillyyLfing4_3_1.hkx
+b -Tn BillyyLfing4_4_1 ..\BillyysLesbian\BillyyLfing4\BillyyLfing4_4_1.hkx
+b -Tn BillyyLfing4_5_1 ..\BillyysLesbian\BillyyLfing4\BillyyLfing4_5_1.hkx
+b -Tn BillyyLfing5_1_0 ..\BillyysLesbian\BillyyLfing5\BillyyLfing5_1_0.hkx
+b -Tn BillyyLfing5_2_0 ..\BillyysLesbian\BillyyLfing5\BillyyLfing5_2_0.hkx
+b -Tn BillyyLfing5_3_0 ..\BillyysLesbian\BillyyLfing5\BillyyLfing5_3_0.hkx
+b -Tn BillyyLfing5_4_0 ..\BillyysLesbian\BillyyLfing5\BillyyLfing5_4_0.hkx
+b -Tn BillyyLfing5_5_0 ..\BillyysLesbian\BillyyLfing5\BillyyLfing5_5_0.hkx
+b -Tn BillyyLfing5_1_1 ..\BillyysLesbian\BillyyLfing5\BillyyLfing5_1_1.hkx
+b -Tn BillyyLfing5_2_1 ..\BillyysLesbian\BillyyLfing5\BillyyLfing5_2_1.hkx
+b -Tn BillyyLfing5_3_1 ..\BillyysLesbian\BillyyLfing5\BillyyLfing5_3_1.hkx
+b -Tn BillyyLfing5_4_1 ..\BillyysLesbian\BillyyLfing5\BillyyLfing5_4_1.hkx
+b -Tn BillyyLfing5_5_1 ..\BillyysLesbian\BillyyLfing5\BillyyLfing5_5_1.hkx
+b -Tn BillyyLskiss1_1_0 ..\BillyysLesbian\BillyyLskiss1\BillyyLskiss1_1_0.hkx
+b -Tn BillyyLskiss1_2_0 ..\BillyysLesbian\BillyyLskiss1\BillyyLskiss1_2_0.hkx
+b -Tn BillyyLskiss1_3_0 ..\BillyysLesbian\BillyyLskiss1\BillyyLskiss1_3_0.hkx
+b -Tn BillyyLskiss1_4_0 ..\BillyysLesbian\BillyyLskiss1\BillyyLskiss1_4_0.hkx
+b -Tn BillyyLskiss1_5_0 ..\BillyysLesbian\BillyyLskiss1\BillyyLskiss1_5_0.hkx
+b -Tn BillyyLskiss1_1_1 ..\BillyysLesbian\BillyyLskiss1\BillyyLskiss1_1_1.hkx
+b -Tn BillyyLskiss1_2_1 ..\BillyysLesbian\BillyyLskiss1\BillyyLskiss1_2_1.hkx
+b -Tn BillyyLskiss1_3_1 ..\BillyysLesbian\BillyyLskiss1\BillyyLskiss1_3_1.hkx
+b -Tn BillyyLskiss1_4_1 ..\BillyysLesbian\BillyyLskiss1\BillyyLskiss1_4_1.hkx
+b -Tn BillyyLskiss1_5_1 ..\BillyysLesbian\BillyyLskiss1\BillyyLskiss1_5_1.hkx
+b -Tn BillyyLtrib1_1_0 ..\BillyysLesbian\BillyyLtrib1\BillyyLtrib1_1_0.hkx
+b -Tn BillyyLtrib1_2_0 ..\BillyysLesbian\BillyyLtrib1\BillyyLtrib1_2_0.hkx
+b -Tn BillyyLtrib1_3_0 ..\BillyysLesbian\BillyyLtrib1\BillyyLtrib1_3_0.hkx
+b -Tn BillyyLtrib1_4_0 ..\BillyysLesbian\BillyyLtrib1\BillyyLtrib1_4_0.hkx
+b -Tn BillyyLtrib1_5_0 ..\BillyysLesbian\BillyyLtrib1\BillyyLtrib1_5_0.hkx
+b -Tn BillyyLtrib1_1_1 ..\BillyysLesbian\BillyyLtrib1\BillyyLtrib1_1_1.hkx
+b -Tn BillyyLtrib1_2_1 ..\BillyysLesbian\BillyyLtrib1\BillyyLtrib1_2_1.hkx
+b -Tn BillyyLtrib1_3_1 ..\BillyysLesbian\BillyyLtrib1\BillyyLtrib1_3_1.hkx
+b -Tn BillyyLtrib1_4_1 ..\BillyysLesbian\BillyyLtrib1\BillyyLtrib1_4_1.hkx
+b -Tn BillyyLtrib1_5_1 ..\BillyysLesbian\BillyyLtrib1\BillyyLtrib1_5_1.hkx
+b -Tn BillyyLtrib2_1_0 ..\BillyysLesbian\BillyyLtrib2\BillyyLtrib2_1_0.hkx
+b -Tn BillyyLtrib2_2_0 ..\BillyysLesbian\BillyyLtrib2\BillyyLtrib2_2_0.hkx
+b -Tn BillyyLtrib2_3_0 ..\BillyysLesbian\BillyyLtrib2\BillyyLtrib2_3_0.hkx
+b -Tn BillyyLtrib2_4_0 ..\BillyysLesbian\BillyyLtrib2\BillyyLtrib2_4_0.hkx
+b -Tn BillyyLtrib2_5_0 ..\BillyysLesbian\BillyyLtrib2\BillyyLtrib2_5_0.hkx
+b -Tn BillyyLtrib2_1_1 ..\BillyysLesbian\BillyyLtrib2\BillyyLtrib2_1_1.hkx
+b -Tn BillyyLtrib2_2_1 ..\BillyysLesbian\BillyyLtrib2\BillyyLtrib2_2_1.hkx
+b -Tn BillyyLtrib2_3_1 ..\BillyysLesbian\BillyyLtrib2\BillyyLtrib2_3_1.hkx
+b -Tn BillyyLtrib2_4_1 ..\BillyysLesbian\BillyyLtrib2\BillyyLtrib2_4_1.hkx
+b -Tn BillyyLtrib2_5_1 ..\BillyysLesbian\BillyyLtrib2\BillyyLtrib2_5_1.hkx
+b -o BillyyLacunnknl_1_0 ..\BillyysLesbian\BillyyLacunnknl\BillyyLacunnknl_1_0.hkx AO_BArmbinder
+b -o BillyyLacunnknl_2_0 ..\BillyysLesbian\BillyyLacunnknl\BillyyLacunnknl_2_0.hkx AO_BArmbinder
+b -o BillyyLacunnknl_3_0 ..\BillyysLesbian\BillyyLacunnknl\BillyyLacunnknl_3_0.hkx AO_BArmbinder
+b -o BillyyLacunnknl_4_0 ..\BillyysLesbian\BillyyLacunnknl\BillyyLacunnknl_4_0.hkx AO_BArmbinder
+b -o BillyyLacunnknl_5_0 ..\BillyysLesbian\BillyyLacunnknl\BillyyLacunnknl_5_0.hkx AO_BArmbinder
+b -o BillyyLacunnknl_1_1 ..\BillyysLesbian\BillyyLacunnknl\BillyyLacunnknl_1_1.hkx AO_BCrop
+b -o BillyyLacunnknl_2_1 ..\BillyysLesbian\BillyyLacunnknl\BillyyLacunnknl_2_1.hkx AO_BCrop
+b -o BillyyLacunnknl_3_1 ..\BillyysLesbian\BillyyLacunnknl\BillyyLacunnknl_3_1.hkx AO_BCrop
+b -o BillyyLacunnknl_4_1 ..\BillyysLesbian\BillyyLacunnknl\BillyyLacunnknl_4_1.hkx AO_BCrop
+b -o BillyyLacunnknl_5_1 ..\BillyysLesbian\BillyyLacunnknl\BillyyLacunnknl_5_1.hkx AO_BCrop
+b -o BillyyLafacesit1_1_0 ..\BillyysLesbian\BillyyLafacesit1\BillyyLafacesit1_1_0.hkx AO_BArmbinder
+b -o BillyyLafacesit1_2_0 ..\BillyysLesbian\BillyyLafacesit1\BillyyLafacesit1_2_0.hkx AO_BArmbinder
+b -o BillyyLafacesit1_3_0 ..\BillyysLesbian\BillyyLafacesit1\BillyyLafacesit1_3_0.hkx AO_BArmbinder
+b -o BillyyLafacesit1_4_0 ..\BillyysLesbian\BillyyLafacesit1\BillyyLafacesit1_4_0.hkx AO_BArmbinder
+b -o BillyyLafacesit1_5_0 ..\BillyysLesbian\BillyyLafacesit1\BillyyLafacesit1_5_0.hkx AO_BArmbinder
+b -Tn BillyyLafacesit1_1_1 ..\BillyysLesbian\BillyyLafacesit1\BillyyLafacesit1_1_1.hkx
+b -Tn BillyyLafacesit1_2_1 ..\BillyysLesbian\BillyyLafacesit1\BillyyLafacesit1_2_1.hkx
+b -Tn BillyyLafacesit1_3_1 ..\BillyysLesbian\BillyyLafacesit1\BillyyLafacesit1_3_1.hkx
+b -Tn BillyyLafacesit1_4_1 ..\BillyysLesbian\BillyyLafacesit1\BillyyLafacesit1_4_1.hkx
+b -Tn BillyyLafacesit1_5_1 ..\BillyysLesbian\BillyyLafacesit1\BillyyLafacesit1_5_1.hkx
+b -o BillyyLafingsit_1_0 ..\BillyysLesbian\BillyyLafingsit\BillyyLafingsit_1_0.hkx AO_BArmbinder
+b -o BillyyLafingsit_2_0 ..\BillyysLesbian\BillyyLafingsit\BillyyLafingsit_2_0.hkx AO_BArmbinder
+b -o BillyyLafingsit_3_0 ..\BillyysLesbian\BillyyLafingsit\BillyyLafingsit_3_0.hkx AO_BArmbinder
+b -o BillyyLafingsit_4_0 ..\BillyysLesbian\BillyyLafingsit\BillyyLafingsit_4_0.hkx AO_BArmbinder
+b -o BillyyLafingsit_5_0 ..\BillyysLesbian\BillyyLafingsit\BillyyLafingsit_5_0.hkx AO_BArmbinder
+b -Tn BillyyLafingsit_1_1 ..\BillyysLesbian\BillyyLafingsit\BillyyLafingsit_1_1.hkx
+b -Tn BillyyLafingsit_2_1 ..\BillyysLesbian\BillyyLafingsit\BillyyLafingsit_2_1.hkx
+b -Tn BillyyLafingsit_3_1 ..\BillyysLesbian\BillyyLafingsit\BillyyLafingsit_3_1.hkx
+b -Tn BillyyLafingsit_4_1 ..\BillyysLesbian\BillyyLafingsit\BillyyLafingsit_4_1.hkx
+b -Tn BillyyLafingsit_5_1 ..\BillyysLesbian\BillyyLafingsit\BillyyLafingsit_5_1.hkx
+b -o BillyyLafingstand_1_0 ..\BillyysLesbian\BillyyLafingstand\BillyyLafingstand_1_0.hkx AO_BArmbinder
+b -o BillyyLafingstand_2_0 ..\BillyysLesbian\BillyyLafingstand\BillyyLafingstand_2_0.hkx AO_BArmbinder
+b -o BillyyLafingstand_3_0 ..\BillyysLesbian\BillyyLafingstand\BillyyLafingstand_3_0.hkx AO_BArmbinder
+b -o BillyyLafingstand_4_0 ..\BillyysLesbian\BillyyLafingstand\BillyyLafingstand_4_0.hkx AO_BArmbinder
+b -o BillyyLafingstand_5_0 ..\BillyysLesbian\BillyyLafingstand\BillyyLafingstand_5_0.hkx AO_BArmbinder
+b -Tn BillyyLafingstand_1_1 ..\BillyysLesbian\BillyyLafingstand\BillyyLafingstand_1_1.hkx
+b -Tn BillyyLafingstand_2_1 ..\BillyysLesbian\BillyyLafingstand\BillyyLafingstand_2_1.hkx
+b -Tn BillyyLafingstand_3_1 ..\BillyysLesbian\BillyyLafingstand\BillyyLafingstand_3_1.hkx
+b -Tn BillyyLafingstand_4_1 ..\BillyysLesbian\BillyyLafingstand\BillyyLafingstand_4_1.hkx
+b -Tn BillyyLafingstand_5_1 ..\BillyysLesbian\BillyyLafingstand\BillyyLafingstand_5_1.hkx
+b -o BillyyLccunnknl_1_0 ..\BillyysLesbian\BillyyLccunnknl\BillyyLccunnknl_1_0.hkx AORL AORR
+b -o BillyyLccunnknl_2_0 ..\BillyysLesbian\BillyyLccunnknl\BillyyLccunnknl_2_0.hkx AORL AORR
+b -o BillyyLccunnknl_3_0 ..\BillyysLesbian\BillyyLccunnknl\BillyyLccunnknl_3_0.hkx AORL AORR
+b -o BillyyLccunnknl_4_0 ..\BillyysLesbian\BillyyLccunnknl\BillyyLccunnknl_4_0.hkx AORL AORR
+b -o BillyyLccunnknl_5_0 ..\BillyysLesbian\BillyyLccunnknl\BillyyLccunnknl_5_0.hkx AORL AORR
+b -o BillyyLccunnknl_1_1 ..\BillyysLesbian\BillyyLccunnknl\BillyyLccunnknl_1_1.hkx AO_BCrop
+b -o BillyyLccunnknl_2_1 ..\BillyysLesbian\BillyyLccunnknl\BillyyLccunnknl_2_1.hkx AO_BCrop
+b -o BillyyLccunnknl_3_1 ..\BillyysLesbian\BillyyLccunnknl\BillyyLccunnknl_3_1.hkx AO_BCrop
+b -o BillyyLccunnknl_4_1 ..\BillyysLesbian\BillyyLccunnknl\BillyyLccunnknl_4_1.hkx AO_BCrop
+b -o BillyyLccunnknl_5_1 ..\BillyysLesbian\BillyyLccunnknl\BillyyLccunnknl_5_1.hkx AO_BCrop
+b -o BillyyLcfacesit1_1_0 ..\BillyysLesbian\BillyyLcfacesit1\BillyyLcfacesit1_1_0.hkx AORL AORR
+b -o BillyyLcfacesit1_2_0 ..\BillyysLesbian\BillyyLcfacesit1\BillyyLcfacesit1_2_0.hkx AORL AORR
+b -o BillyyLcfacesit1_3_0 ..\BillyysLesbian\BillyyLcfacesit1\BillyyLcfacesit1_3_0.hkx AORL AORR
+b -o BillyyLcfacesit1_4_0 ..\BillyysLesbian\BillyyLcfacesit1\BillyyLcfacesit1_4_0.hkx AORL AORR
+b -o BillyyLcfacesit1_5_0 ..\BillyysLesbian\BillyyLcfacesit1\BillyyLcfacesit1_5_0.hkx AORL AORR
+b -Tn BillyyLcfacesit1_1_1 ..\BillyysLesbian\BillyyLcfacesit1\BillyyLcfacesit1_1_1.hkx
+b -Tn BillyyLcfacesit1_2_1 ..\BillyysLesbian\BillyyLcfacesit1\BillyyLcfacesit1_2_1.hkx
+b -Tn BillyyLcfacesit1_3_1 ..\BillyysLesbian\BillyyLcfacesit1\BillyyLcfacesit1_3_1.hkx
+b -Tn BillyyLcfacesit1_4_1 ..\BillyysLesbian\BillyyLcfacesit1\BillyyLcfacesit1_4_1.hkx
+b -Tn BillyyLcfacesit1_5_1 ..\BillyysLesbian\BillyyLcfacesit1\BillyyLcfacesit1_5_1.hkx
+b -o BillyyLcfingmiss_1_0 ..\BillyysLesbian\BillyyLcfingmiss\BillyyLcfingmiss_1_0.hkx AORL AORR
+b -o BillyyLcfingmiss_2_0 ..\BillyysLesbian\BillyyLcfingmiss\BillyyLcfingmiss_2_0.hkx AORL AORR
+b -o BillyyLcfingmiss_3_0 ..\BillyysLesbian\BillyyLcfingmiss\BillyyLcfingmiss_3_0.hkx AORL AORR
+b -o BillyyLcfingmiss_4_0 ..\BillyysLesbian\BillyyLcfingmiss\BillyyLcfingmiss_4_0.hkx AORL AORR
+b -o BillyyLcfingmiss_5_0 ..\BillyysLesbian\BillyyLcfingmiss\BillyyLcfingmiss_5_0.hkx AORL AORR
+b -Tn BillyyLcfingmiss_1_1 ..\BillyysLesbian\BillyyLcfingmiss\BillyyLcfingmiss_1_1.hkx
+b -Tn BillyyLcfingmiss_2_1 ..\BillyysLesbian\BillyyLcfingmiss\BillyyLcfingmiss_2_1.hkx
+b -Tn BillyyLcfingmiss_3_1 ..\BillyysLesbian\BillyyLcfingmiss\BillyyLcfingmiss_3_1.hkx
+b -Tn BillyyLcfingmiss_4_1 ..\BillyysLesbian\BillyyLcfingmiss\BillyyLcfingmiss_4_1.hkx
+b -Tn BillyyLcfingmiss_5_1 ..\BillyysLesbian\BillyyLcfingmiss\BillyyLcfingmiss_5_1.hkx
+b -o BillyyLcfingsit_1_0 ..\BillyysLesbian\BillyyLcfingsit\BillyyLcfingsit_1_0.hkx AORL AORR
+b -o BillyyLcfingsit_2_0 ..\BillyysLesbian\BillyyLcfingsit\BillyyLcfingsit_2_0.hkx AORL AORR
+b -o BillyyLcfingsit_3_0 ..\BillyysLesbian\BillyyLcfingsit\BillyyLcfingsit_3_0.hkx AORL AORR
+b -o BillyyLcfingsit_4_0 ..\BillyysLesbian\BillyyLcfingsit\BillyyLcfingsit_4_0.hkx AORL AORR
+b -o BillyyLcfingsit_5_0 ..\BillyysLesbian\BillyyLcfingsit\BillyyLcfingsit_5_0.hkx AORL AORR
+b -Tn BillyyLcfingsit_1_1 ..\BillyysLesbian\BillyyLcfingsit\BillyyLcfingsit_1_1.hkx
+b -Tn BillyyLcfingsit_2_1 ..\BillyysLesbian\BillyyLcfingsit\BillyyLcfingsit_2_1.hkx
+b -Tn BillyyLcfingsit_3_1 ..\BillyysLesbian\BillyyLcfingsit\BillyyLcfingsit_3_1.hkx
+b -Tn BillyyLcfingsit_4_1 ..\BillyysLesbian\BillyyLcfingsit\BillyyLcfingsit_4_1.hkx
+b -Tn BillyyLcfingsit_5_1 ..\BillyysLesbian\BillyyLcfingsit\BillyyLcfingsit_5_1.hkx
+b -o BillyyLcfingstand_1_0 ..\BillyysLesbian\BillyyLcfingstand\BillyyLcfingstand_1_0.hkx AORL AORR
+b -o BillyyLcfingstand_2_0 ..\BillyysLesbian\BillyyLcfingstand\BillyyLcfingstand_2_0.hkx AORL AORR
+b -o BillyyLcfingstand_3_0 ..\BillyysLesbian\BillyyLcfingstand\BillyyLcfingstand_3_0.hkx AORL AORR
+b -o BillyyLcfingstand_4_0 ..\BillyysLesbian\BillyyLcfingstand\BillyyLcfingstand_4_0.hkx AORL AORR
+b -o BillyyLcfingstand_5_0 ..\BillyysLesbian\BillyyLcfingstand\BillyyLcfingstand_5_0.hkx AORL AORR
+b -Tn BillyyLcfingstand_1_1 ..\BillyysLesbian\BillyyLcfingstand\BillyyLcfingstand_1_1.hkx
+b -Tn BillyyLcfingstand_2_1 ..\BillyysLesbian\BillyyLcfingstand\BillyyLcfingstand_2_1.hkx
+b -Tn BillyyLcfingstand_3_1 ..\BillyysLesbian\BillyyLcfingstand\BillyyLcfingstand_3_1.hkx
+b -Tn BillyyLcfingstand_4_1 ..\BillyysLesbian\BillyyLcfingstand\BillyyLcfingstand_4_1.hkx
+b -Tn BillyyLcfingstand_5_1 ..\BillyysLesbian\BillyyLcfingstand\BillyyLcfingstand_5_1.hkx
+b -o BillyyLycunnknl_1_0 ..\BillyysLesbian\BillyyLycunnknl\BillyyLycunnknl_1_0.hkx AOYokeIron
+b -o BillyyLycunnknl_2_0 ..\BillyysLesbian\BillyyLycunnknl\BillyyLycunnknl_2_0.hkx AOYokeIron
+b -o BillyyLycunnknl_3_0 ..\BillyysLesbian\BillyyLycunnknl\BillyyLycunnknl_3_0.hkx AOYokeIron
+b -o BillyyLycunnknl_4_0 ..\BillyysLesbian\BillyyLycunnknl\BillyyLycunnknl_4_0.hkx AOYokeIron
+b -o BillyyLycunnknl_5_0 ..\BillyysLesbian\BillyyLycunnknl\BillyyLycunnknl_5_0.hkx AOYokeIron
+b -o BillyyLycunnknl_1_1 ..\BillyysLesbian\BillyyLycunnknl\BillyyLycunnknl_1_1.hkx AO_BCrop
+b -o BillyyLycunnknl_2_1 ..\BillyysLesbian\BillyyLycunnknl\BillyyLycunnknl_2_1.hkx AO_BCrop
+b -o BillyyLycunnknl_3_1 ..\BillyysLesbian\BillyyLycunnknl\BillyyLycunnknl_3_1.hkx AO_BCrop
+b -o BillyyLycunnknl_4_1 ..\BillyysLesbian\BillyyLycunnknl\BillyyLycunnknl_4_1.hkx AO_BCrop
+b -o BillyyLycunnknl_5_1 ..\BillyysLesbian\BillyyLycunnknl\BillyyLycunnknl_5_1.hkx AO_BCrop
+b -o BillyyLyfacesit1_1_0 ..\BillyysLesbian\BillyyLyfacesit1\BillyyLyfacesit1_1_0.hkx AOYokeIron
+b -o BillyyLyfacesit1_2_0 ..\BillyysLesbian\BillyyLyfacesit1\BillyyLyfacesit1_2_0.hkx AOYokeIron
+b -o BillyyLyfacesit1_3_0 ..\BillyysLesbian\BillyyLyfacesit1\BillyyLyfacesit1_3_0.hkx AOYokeIron
+b -o BillyyLyfacesit1_4_0 ..\BillyysLesbian\BillyyLyfacesit1\BillyyLyfacesit1_4_0.hkx AOYokeIron
+b -o BillyyLyfacesit1_5_0 ..\BillyysLesbian\BillyyLyfacesit1\BillyyLyfacesit1_5_0.hkx AOYokeIron
+b -Tn BillyyLyfacesit1_1_1 ..\BillyysLesbian\BillyyLyfacesit1\BillyyLyfacesit1_1_1.hkx
+b -Tn BillyyLyfacesit1_2_1 ..\BillyysLesbian\BillyyLyfacesit1\BillyyLyfacesit1_2_1.hkx
+b -Tn BillyyLyfacesit1_3_1 ..\BillyysLesbian\BillyyLyfacesit1\BillyyLyfacesit1_3_1.hkx
+b -Tn BillyyLyfacesit1_4_1 ..\BillyysLesbian\BillyyLyfacesit1\BillyyLyfacesit1_4_1.hkx
+b -Tn BillyyLyfacesit1_5_1 ..\BillyysLesbian\BillyyLyfacesit1\BillyyLyfacesit1_5_1.hkx
+b -o BillyyLyfingmiss_1_0 ..\BillyysLesbian\BillyyLyfingmiss\BillyyLyfingmiss_1_0.hkx AOYokeIron
+b -o BillyyLyfingmiss_2_0 ..\BillyysLesbian\BillyyLyfingmiss\BillyyLyfingmiss_2_0.hkx AOYokeIron
+b -o BillyyLyfingmiss_3_0 ..\BillyysLesbian\BillyyLyfingmiss\BillyyLyfingmiss_3_0.hkx AOYokeIron
+b -o BillyyLyfingmiss_4_0 ..\BillyysLesbian\BillyyLyfingmiss\BillyyLyfingmiss_4_0.hkx AOYokeIron
+b -o BillyyLyfingmiss_5_0 ..\BillyysLesbian\BillyyLyfingmiss\BillyyLyfingmiss_5_0.hkx AOYokeIron
+b -Tn BillyyLyfingmiss_1_1 ..\BillyysLesbian\BillyyLyfingmiss\BillyyLyfingmiss_1_1.hkx
+b -Tn BillyyLyfingmiss_2_1 ..\BillyysLesbian\BillyyLyfingmiss\BillyyLyfingmiss_2_1.hkx
+b -Tn BillyyLyfingmiss_3_1 ..\BillyysLesbian\BillyyLyfingmiss\BillyyLyfingmiss_3_1.hkx
+b -Tn BillyyLyfingmiss_4_1 ..\BillyysLesbian\BillyyLyfingmiss\BillyyLyfingmiss_4_1.hkx
+b -Tn BillyyLyfingmiss_5_1 ..\BillyysLesbian\BillyyLyfingmiss\BillyyLyfingmiss_5_1.hkx
+b -o BillyyLyfingsit_1_0 ..\BillyysLesbian\BillyyLyfingsit\BillyyLyfingsit_1_0.hkx AOYokeIron
+b -o BillyyLyfingsit_2_0 ..\BillyysLesbian\BillyyLyfingsit\BillyyLyfingsit_2_0.hkx AOYokeIron
+b -o BillyyLyfingsit_3_0 ..\BillyysLesbian\BillyyLyfingsit\BillyyLyfingsit_3_0.hkx AOYokeIron
+b -o BillyyLyfingsit_4_0 ..\BillyysLesbian\BillyyLyfingsit\BillyyLyfingsit_4_0.hkx AOYokeIron
+b -o BillyyLyfingsit_5_0 ..\BillyysLesbian\BillyyLyfingsit\BillyyLyfingsit_5_0.hkx AOYokeIron
+b -Tn BillyyLyfingsit_1_1 ..\BillyysLesbian\BillyyLyfingsit\BillyyLyfingsit_1_1.hkx
+b -Tn BillyyLyfingsit_2_1 ..\BillyysLesbian\BillyyLyfingsit\BillyyLyfingsit_2_1.hkx
+b -Tn BillyyLyfingsit_3_1 ..\BillyysLesbian\BillyyLyfingsit\BillyyLyfingsit_3_1.hkx
+b -Tn BillyyLyfingsit_4_1 ..\BillyysLesbian\BillyyLyfingsit\BillyyLyfingsit_4_1.hkx
+b -Tn BillyyLyfingsit_5_1 ..\BillyysLesbian\BillyyLyfingsit\BillyyLyfingsit_5_1.hkx
+b -o BillyyLyfingstand_1_0 ..\BillyysLesbian\BillyyLyfingstand\BillyyLyfingstand_1_0.hkx AOYokeIron
+b -o BillyyLyfingstand_2_0 ..\BillyysLesbian\BillyyLyfingstand\BillyyLyfingstand_2_0.hkx AOYokeIron
+b -o BillyyLyfingstand_3_0 ..\BillyysLesbian\BillyyLyfingstand\BillyyLyfingstand_3_0.hkx AOYokeIron
+b -o BillyyLyfingstand_4_0 ..\BillyysLesbian\BillyyLyfingstand\BillyyLyfingstand_4_0.hkx AOYokeIron
+b -o BillyyLyfingstand_5_0 ..\BillyysLesbian\BillyyLyfingstand\BillyyLyfingstand_5_0.hkx AOYokeIron
+b -Tn BillyyLyfingstand_1_1 ..\BillyysLesbian\BillyyLyfingstand\BillyyLyfingstand_1_1.hkx
+b -Tn BillyyLyfingstand_2_1 ..\BillyysLesbian\BillyyLyfingstand\BillyyLyfingstand_2_1.hkx
+b -Tn BillyyLyfingstand_3_1 ..\BillyysLesbian\BillyyLyfingstand\BillyyLyfingstand_3_1.hkx
+b -Tn BillyyLyfingstand_4_1 ..\BillyysLesbian\BillyyLyfingstand\BillyyLyfingstand_4_1.hkx
+b -Tn BillyyLyfingstand_5_1 ..\BillyysLesbian\BillyyLyfingstand\BillyyLyfingstand_5_1.hkx

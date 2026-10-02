@@ -1,0 +1,66 @@
+{
+    "name": "Billyy Lesbian Armbinder Cunnilingus Kneeling",
+    "modpack": "Billyy",
+    "length": 7.93,
+    "navigations": [
+        {
+            "destination": "BillyyLacunnknl-5",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "BillyyLacunnknl-3",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_ff_dom_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyLacunnknl_4"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "standing"
+            ],
+            "autoTransitions": {
+                "climax": "BillyyLacunnknl-5"
+            }
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vulvallicking"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdinghead"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "spanking"
+        }
+    ],
+    "tags": []
+}

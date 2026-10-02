@@ -1,0 +1,57 @@
+{
+    "name": "Billyy Cowgirl Femdom FeetFace",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyCgfemdom2-4",
+    "speeds": [
+        {
+            "animation": "BillyyCgfemdom2_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": -3,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "onbottom",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "sitting",
+                "ontop",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "performer": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "kissingfoot"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingleg"
+        }
+    ],
+    "tags": [
+        "dom",
+        "femdom",
+        "cowgirl"
+    ]
+}

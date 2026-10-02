@@ -1,0 +1,43 @@
+{
+    "name": "Billyy Tilted Wheel FaceFuck 1",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyTiltwff-4",
+    "speeds": [
+        {
+            "animation": "BillyyTiltwff_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "suspended"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "performer": 0,
+            "type": "deepthroat"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "dom"
+    ]
+}

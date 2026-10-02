@@ -1,0 +1,63 @@
+{
+    "name": "Billyy Lesbian Cuffed Cunnilingus Kneeling",
+    "modpack": "Billyy",
+    "length": 8,
+    "navigations": [
+        {
+            "destination": "BillyyLccunnknl-4",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "BillyyLccunnknl-2",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_ff_dom_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyLccunnknl_3"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "standing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vulvallicking"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdinghead"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "spanking"
+        }
+    ],
+    "tags": []
+}

@@ -1,0 +1,33 @@
+{
+    "name": "Billyy F Masturbation Staff",
+    "modpack": "Billyy",
+    "length": 8,
+    "destination": "BillyyFmaststaff-5",
+    "speeds": [
+        {
+            "animation": "BillyyFmaststaff_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "allfours",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginaltoying",
+            "actor": 0
+        }
+    ],
+    "tags": [
+        "billyy",
+        "magic",
+        "transition"
+    ]
+}

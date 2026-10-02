@@ -1,0 +1,71 @@
+{
+    "name": "Billyy 3p Yoke Doggy Spitroast",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "Billyy3pydogspit-4",
+    "speeds": [
+        {
+            "animation": "Billyy3pydogspit_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 3,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "bendover",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "holdinghip"
+        },
+        {
+            "actor": 2,
+            "target": 0,
+            "performer": 0,
+            "type": "deepthroating"
+        },
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "holdinghead"
+        }
+    ],
+    "tags": [
+        "dom",
+        "doggystyle",
+        "spitroast"
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "name": "BIllyy",
+    "modpack": "Billyy",
+    "length": 2.0,
+    "speeds": [
+        {
+            "animation": "OStim1PStandingF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "tt_f_regular",
+            "description": "BIllyy",
+            "icon": "OStim/billyy_pack"
+        },
+        {
+            "destination": "tt_f_regular",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

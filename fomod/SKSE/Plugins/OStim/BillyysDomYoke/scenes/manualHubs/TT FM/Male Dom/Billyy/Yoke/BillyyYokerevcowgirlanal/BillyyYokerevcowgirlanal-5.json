@@ -1,0 +1,49 @@
+{
+    "name": "Billyy Yoke Reverse Cowgirl Anal",
+    "modpack": "Billyy",
+    "length": 8.4,
+    "destination": "BillyyYokerevcowgirlanal-4",
+    "speeds": [
+        {
+            "animation": "BillyyYokerevcowgirlanal_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 2,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "onbottom",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "ontop",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "analsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingneck"
+        }
+    ],
+    "tags": [
+        "dom"
+    ]
+}

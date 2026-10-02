@@ -1,0 +1,76 @@
+{
+    "name": "Billyy 3p Yoke Standing Spitroast",
+    "modpack": "Billyy",
+    "length": 16.666666,
+    "destination": "Billyy3pystandspit-4",
+    "speeds": [
+        {
+            "animation": "Billyy3pystandspit_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 4,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "sosBend": -1,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "standing",
+                "bendover",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 2,
+            "target": 0,
+            "performer": 0,
+            "type": "deepthroating"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "holdingarm"
+        },
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "holdinghead"
+        },
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "holdingneck"
+        }
+    ],
+    "tags": [
+        "dom",
+        "doggystyle",
+        "spitroast"
+    ]
+}

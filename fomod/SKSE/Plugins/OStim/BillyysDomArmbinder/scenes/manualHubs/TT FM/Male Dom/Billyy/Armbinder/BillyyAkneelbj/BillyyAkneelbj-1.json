@@ -1,0 +1,56 @@
+{
+    "name": "Billyy Armbinder Kneeling Blowjob",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_male_dom_billyy_armbinder",
+            "description": "Billyy Armbinder Kneeling Blowjob",
+            "icon": "OStim/sexual/blowjob_mf"
+        },
+        {
+            "destination": "BillyyAkneelbj-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_male_dom_billyy_armbinder",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyAkneelbj_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 7,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "lickingpenis"
+        }
+    ],
+    "tags": [
+        "dom"
+    ]
+}

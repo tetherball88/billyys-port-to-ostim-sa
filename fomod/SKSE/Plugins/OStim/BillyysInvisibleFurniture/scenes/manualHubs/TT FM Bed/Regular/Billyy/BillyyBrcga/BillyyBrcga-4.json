@@ -1,0 +1,74 @@
+{
+    "name": "Billyy Bed Reverse Cowgirl Anal",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyBrcga-5",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "BillyyBrcga-3",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_bed_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyBrcga_4"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "lyingback"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 5,
+            "autoTransitions": {
+                "climax": "BillyyBrcga-5"
+            }
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "squatting",
+                "facingaway"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female",
+            "autoTransitions": {
+                "climax": "BillyyBrcga-5"
+            }
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "analsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingbody"
+        }
+    ],
+    "tags": [
+        "reversecowgirl"
+    ],
+    "furniture": "bed",
+    "offset": {
+        "r": -90,
+        "x": 90,
+        "z": -45
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "name": "Billyy Gallows Pole (Overhead) Behind",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyGallpohBehind-4",
+    "speeds": [
+        {
+            "animation": "BillyyGallpohBehind_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 4,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "facingaway",
+                "suspended",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghip"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "leglocking"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "dom",
+        "bodyguard"
+    ]
+}

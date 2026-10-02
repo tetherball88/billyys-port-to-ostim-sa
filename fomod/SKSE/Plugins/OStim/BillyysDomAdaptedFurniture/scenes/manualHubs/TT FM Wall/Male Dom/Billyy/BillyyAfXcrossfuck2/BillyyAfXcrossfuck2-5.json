@@ -1,0 +1,51 @@
+{
+    "name": "Billyy XCross Fuck 2",
+    "modpack": "Billyy",
+    "length": 8.4,
+    "destination": "BillyyAfXcrossfuck2-4",
+    "speeds": [
+        {
+            "animation": "BillyyAfXcrossfuck2_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 6,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "kissing"
+        }
+    ],
+    "tags": [
+        "dom"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "y": -8
+    }
+}
