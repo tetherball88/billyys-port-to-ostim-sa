@@ -1,8 +1,3 @@
-b -o BillyyMalemmug_1_0 ..\BillyysSoloM\BillyyMalemmug\BillyyMalemmug_1_0.hkx AOMugB
-b -o BillyyMalemmug_2_0 ..\BillyysSoloM\BillyyMalemmug\BillyyMalemmug_2_0.hkx AOMugB
-b -o BillyyMalemmug_3_0 ..\BillyysSoloM\BillyyMalemmug\BillyyMalemmug_3_0.hkx AOMugB
-b -o BillyyMalemmug_4_0 ..\BillyysSoloM\BillyyMalemmug\BillyyMalemmug_4_0.hkx AOMugB
-b -o BillyyMalemmug_5_0 ..\BillyysSoloM\BillyyMalemmug\BillyyMalemmug_5_0.hkx AOMugB
 b -Tn BillyyMkneelmast1_1_0 ..\BillyysSoloM\BillyyMkneelmast1\BillyyMkneelmast1_1_0.hkx
 b -Tn BillyyMkneelmast1_2_0 ..\BillyysSoloM\BillyyMkneelmast1\BillyyMkneelmast1_2_0.hkx
 b -Tn BillyyMkneelmast1_3_0 ..\BillyysSoloM\BillyyMkneelmast1\BillyyMkneelmast1_3_0.hkx
@@ -28,3 +23,8 @@ b -Tn BillyyMstandmast2_2_0 ..\BillyysSoloM\BillyyMstandmast2\BillyyMstandmast2_
 b -Tn BillyyMstandmast2_3_0 ..\BillyysSoloM\BillyyMstandmast2\BillyyMstandmast2_3_0.hkx
 b -Tn BillyyMstandmast2_4_0 ..\BillyysSoloM\BillyyMstandmast2\BillyyMstandmast2_4_0.hkx
 b -Tn BillyyMstandmast2_5_0 ..\BillyysSoloM\BillyyMstandmast2\BillyyMstandmast2_5_0.hkx
+b -o BillyyMalemmug_1_0 ..\BillyysSoloM\BillyyMalemmug\BillyyMalemmug_1_0.hkx AOMugB
+b -o BillyyMalemmug_2_0 ..\BillyysSoloM\BillyyMalemmug\BillyyMalemmug_2_0.hkx AOMugB
+b -o BillyyMalemmug_3_0 ..\BillyysSoloM\BillyyMalemmug\BillyyMalemmug_3_0.hkx AOMugB
+b -o BillyyMalemmug_4_0 ..\BillyysSoloM\BillyyMalemmug\BillyyMalemmug_4_0.hkx AOMugB
+b -o BillyyMalemmug_5_0 ..\BillyysSoloM\BillyyMalemmug\BillyyMalemmug_5_0.hkx AOMugB

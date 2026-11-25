@@ -42,11 +42,6 @@
             "actor": 0,
             "target": 1,
             "type": "kissingfoot"
-        },
-        {
-            "actor": 0,
-            "target": 1,
-            "type": "holdingleg"
         }
     ],
     "tags": [

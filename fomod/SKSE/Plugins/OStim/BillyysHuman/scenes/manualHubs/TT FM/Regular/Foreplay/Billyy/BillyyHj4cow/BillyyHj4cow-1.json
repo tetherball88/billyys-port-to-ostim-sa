@@ -27,7 +27,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 9,
+            "sosBend": 5,
             "scale": 1,
             "feetOnGround": false,
             "tags": [

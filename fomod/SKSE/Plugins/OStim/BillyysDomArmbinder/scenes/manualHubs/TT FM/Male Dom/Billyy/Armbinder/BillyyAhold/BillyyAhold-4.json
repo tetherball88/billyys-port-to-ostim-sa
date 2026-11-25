@@ -43,7 +43,10 @@
             "feetOnGround": false,
             "tags": [
                 "suspended"
-            ]
+            ],
+            "autoTransitions": {
+                "climax": "BillyyAhold-5"
+            }
         }
     ],
     "actions": [

@@ -2,7 +2,7 @@
     "name": "Billyy 5p Gangbang 4 Doggy MMMMF",
     "modpack": "Billyy",
     "length": 8.333333,
-    "destination": "Billyy5pgb4-3",
+    "destination": "Billyy5pgb4-5",
     "speeds": [
         {
             "animation": "Billyy5pgb4_4"
@@ -25,8 +25,7 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling",
-                "climaxing"
+                "kneeling"
             ]
         },
         {
@@ -35,8 +34,7 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling",
-                "climaxing"
+                "kneeling"
             ]
         },
         {
@@ -89,16 +87,6 @@
         {
             "type": "malemasturbation",
             "actor": 2
-        },
-        {
-            "actor": 1,
-            "target": 4,
-            "type": "ejaculation_on_chest"
-        },
-        {
-            "actor": 2,
-            "target": 4,
-            "type": "ejaculation_on_chest"
         }
     ],
     "tags": [

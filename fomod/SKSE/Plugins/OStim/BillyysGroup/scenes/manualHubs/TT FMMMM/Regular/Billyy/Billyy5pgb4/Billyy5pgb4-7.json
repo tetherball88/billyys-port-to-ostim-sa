@@ -5,8 +5,8 @@
     "navigations": [
         {
             "destination": "Billyy5pgb4-8",
-            "description": "Next",
-            "icon": "OStim/symbols/next"
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
         },
         {
             "destination": "Billyy5pgb4-6",
@@ -50,7 +50,10 @@
             "feetOnGround": false,
             "tags": [
                 "kneeling"
-            ]
+            ],
+            "autoTransitions": {
+                "climax": "Billyy5pgb4-8"
+            }
         },
         {
             "intendedSex": "male",

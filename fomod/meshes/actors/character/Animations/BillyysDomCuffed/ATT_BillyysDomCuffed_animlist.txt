@@ -1,252 +1,252 @@
-b -o Billyy3pccowspit_1_2 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_1_2.hkx AORL AORR
-b -o Billyy3pccowspit_2_2 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_2_2.hkx AORL AORR
-b -o Billyy3pccowspit_3_2 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_3_2.hkx AORL AORR
-b -o Billyy3pccowspit_4_2 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_4_2.hkx AORL AORR
-b -o Billyy3pccowspit_5_2 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_5_2.hkx AORL AORR
 b -Tn Billyy3pccowspit_1_0 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_1_0.hkx
-b -Tn Billyy3pccowspit_2_0 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_2_0.hkx
-b -Tn Billyy3pccowspit_3_0 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_3_0.hkx
-b -Tn Billyy3pccowspit_4_0 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_4_0.hkx
-b -Tn Billyy3pccowspit_5_0 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_5_0.hkx
 b -Tn Billyy3pccowspit_1_1 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_1_1.hkx
+b -Tn Billyy3pccowspit_2_0 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_2_0.hkx
 b -Tn Billyy3pccowspit_2_1 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_2_1.hkx
+b -Tn Billyy3pccowspit_3_0 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_3_0.hkx
 b -Tn Billyy3pccowspit_3_1 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_3_1.hkx
+b -Tn Billyy3pccowspit_4_0 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_4_0.hkx
 b -Tn Billyy3pccowspit_4_1 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_4_1.hkx
+b -Tn Billyy3pccowspit_5_0 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_5_0.hkx
 b -Tn Billyy3pccowspit_5_1 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_5_1.hkx
-b -o Billyy3pcdoggydp_1_2 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_1_2.hkx AORL AORR
-b -o Billyy3pcdoggydp_2_2 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_2_2.hkx AORL AORR
-b -o Billyy3pcdoggydp_3_2 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_3_2.hkx AORL AORR
-b -o Billyy3pcdoggydp_4_2 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_4_2.hkx AORL AORR
-b -o Billyy3pcdoggydp_5_2 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_5_2.hkx AORL AORR
 b -Tn Billyy3pcdoggydp_1_0 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_1_0.hkx
-b -Tn Billyy3pcdoggydp_2_0 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_2_0.hkx
-b -Tn Billyy3pcdoggydp_3_0 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_3_0.hkx
-b -Tn Billyy3pcdoggydp_4_0 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_4_0.hkx
-b -Tn Billyy3pcdoggydp_5_0 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_5_0.hkx
 b -Tn Billyy3pcdoggydp_1_1 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_1_1.hkx
+b -Tn Billyy3pcdoggydp_2_0 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_2_0.hkx
 b -Tn Billyy3pcdoggydp_2_1 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_2_1.hkx
+b -Tn Billyy3pcdoggydp_3_0 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_3_0.hkx
 b -Tn Billyy3pcdoggydp_3_1 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_3_1.hkx
+b -Tn Billyy3pcdoggydp_4_0 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_4_0.hkx
 b -Tn Billyy3pcdoggydp_4_1 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_4_1.hkx
+b -Tn Billyy3pcdoggydp_5_0 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_5_0.hkx
 b -Tn Billyy3pcdoggydp_5_1 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_5_1.hkx
-b -o Billyy3pcdogspit_1_2 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_1_2.hkx AORL AORR
-b -o Billyy3pcdogspit_2_2 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_2_2.hkx AORL AORR
-b -o Billyy3pcdogspit_3_2 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_3_2.hkx AORL AORR
-b -o Billyy3pcdogspit_4_2 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_4_2.hkx AORL AORR
-b -o Billyy3pcdogspit_5_2 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_5_2.hkx AORL AORR
 b -Tn Billyy3pcdogspit_1_0 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_1_0.hkx
-b -Tn Billyy3pcdogspit_2_0 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_2_0.hkx
-b -Tn Billyy3pcdogspit_3_0 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_3_0.hkx
-b -Tn Billyy3pcdogspit_4_0 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_4_0.hkx
-b -Tn Billyy3pcdogspit_5_0 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_5_0.hkx
 b -Tn Billyy3pcdogspit_1_1 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_1_1.hkx
+b -Tn Billyy3pcdogspit_2_0 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_2_0.hkx
 b -Tn Billyy3pcdogspit_2_1 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_2_1.hkx
+b -Tn Billyy3pcdogspit_3_0 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_3_0.hkx
 b -Tn Billyy3pcdogspit_3_1 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_3_1.hkx
+b -Tn Billyy3pcdogspit_4_0 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_4_0.hkx
 b -Tn Billyy3pcdogspit_4_1 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_4_1.hkx
+b -Tn Billyy3pcdogspit_5_0 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_5_0.hkx
 b -Tn Billyy3pcdogspit_5_1 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_5_1.hkx
-b -o Billyy3pcstandspit_1_2 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_1_2.hkx AORL AORR
-b -o Billyy3pcstandspit_2_2 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_2_2.hkx AORL AORR
-b -o Billyy3pcstandspit_3_2 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_3_2.hkx AORL AORR
-b -o Billyy3pcstandspit_4_2 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_4_2.hkx AORL AORR
-b -o Billyy3pcstandspit_5_2 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_5_2.hkx AORL AORR
 b -Tn Billyy3pcstandspit_1_0 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_1_0.hkx
-b -Tn Billyy3pcstandspit_2_0 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_2_0.hkx
-b -Tn Billyy3pcstandspit_3_0 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_3_0.hkx
-b -Tn Billyy3pcstandspit_4_0 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_4_0.hkx
-b -Tn Billyy3pcstandspit_5_0 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_5_0.hkx
 b -Tn Billyy3pcstandspit_1_1 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_1_1.hkx
+b -Tn Billyy3pcstandspit_2_0 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_2_0.hkx
 b -Tn Billyy3pcstandspit_2_1 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_2_1.hkx
+b -Tn Billyy3pcstandspit_3_0 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_3_0.hkx
 b -Tn Billyy3pcstandspit_3_1 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_3_1.hkx
+b -Tn Billyy3pcstandspit_4_0 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_4_0.hkx
 b -Tn Billyy3pcstandspit_4_1 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_4_1.hkx
+b -Tn Billyy3pcstandspit_5_0 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_5_0.hkx
 b -Tn Billyy3pcstandspit_5_1 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_5_1.hkx
-b -o BillyyC69_1_1 ..\BillyysDomCuffed\BillyyC69\BillyyC69_1_1.hkx AORL AORR
-b -o BillyyC69_2_1 ..\BillyysDomCuffed\BillyyC69\BillyyC69_2_1.hkx AORL AORR
-b -o BillyyC69_3_1 ..\BillyysDomCuffed\BillyyC69\BillyyC69_3_1.hkx AORL AORR
-b -o BillyyC69_4_1 ..\BillyysDomCuffed\BillyyC69\BillyyC69_4_1.hkx AORL AORR
-b -o BillyyC69_5_1 ..\BillyysDomCuffed\BillyyC69\BillyyC69_5_1.hkx AORL AORR
 b -Tn BillyyC69_1_0 ..\BillyysDomCuffed\BillyyC69\BillyyC69_1_0.hkx
 b -Tn BillyyC69_2_0 ..\BillyysDomCuffed\BillyyC69\BillyyC69_2_0.hkx
 b -Tn BillyyC69_3_0 ..\BillyysDomCuffed\BillyyC69\BillyyC69_3_0.hkx
 b -Tn BillyyC69_4_0 ..\BillyysDomCuffed\BillyyC69\BillyyC69_4_0.hkx
 b -Tn BillyyC69_5_0 ..\BillyysDomCuffed\BillyyC69\BillyyC69_5_0.hkx
-b -o BillyyCcg_1_1 ..\BillyysDomCuffed\BillyyCcg\BillyyCcg_1_1.hkx AORL AORR
-b -o BillyyCcg_2_1 ..\BillyysDomCuffed\BillyyCcg\BillyyCcg_2_1.hkx AORL AORR
-b -o BillyyCcg_3_1 ..\BillyysDomCuffed\BillyyCcg\BillyyCcg_3_1.hkx AORL AORR
-b -o BillyyCcg_4_1 ..\BillyysDomCuffed\BillyyCcg\BillyyCcg_4_1.hkx AORL AORR
-b -o BillyyCcg_5_1 ..\BillyysDomCuffed\BillyyCcg\BillyyCcg_5_1.hkx AORL AORR
 b -Tn BillyyCcg_1_0 ..\BillyysDomCuffed\BillyyCcg\BillyyCcg_1_0.hkx
 b -Tn BillyyCcg_2_0 ..\BillyysDomCuffed\BillyyCcg\BillyyCcg_2_0.hkx
 b -Tn BillyyCcg_3_0 ..\BillyysDomCuffed\BillyyCcg\BillyyCcg_3_0.hkx
 b -Tn BillyyCcg_4_0 ..\BillyysDomCuffed\BillyyCcg\BillyyCcg_4_0.hkx
 b -Tn BillyyCcg_5_0 ..\BillyysDomCuffed\BillyyCcg\BillyyCcg_5_0.hkx
-b -o BillyyCdog2_1_1 ..\BillyysDomCuffed\BillyyCdog2\BillyyCdog2_1_1.hkx AORL AORR
-b -o BillyyCdog2_2_1 ..\BillyysDomCuffed\BillyyCdog2\BillyyCdog2_2_1.hkx AORL AORR
-b -o BillyyCdog2_3_1 ..\BillyysDomCuffed\BillyyCdog2\BillyyCdog2_3_1.hkx AORL AORR
-b -o BillyyCdog2_4_1 ..\BillyysDomCuffed\BillyyCdog2\BillyyCdog2_4_1.hkx AORL AORR
-b -o BillyyCdog2_5_1 ..\BillyysDomCuffed\BillyyCdog2\BillyyCdog2_5_1.hkx AORL AORR
 b -Tn BillyyCdog2_1_0 ..\BillyysDomCuffed\BillyyCdog2\BillyyCdog2_1_0.hkx
 b -Tn BillyyCdog2_2_0 ..\BillyysDomCuffed\BillyyCdog2\BillyyCdog2_2_0.hkx
 b -Tn BillyyCdog2_3_0 ..\BillyysDomCuffed\BillyyCdog2\BillyyCdog2_3_0.hkx
 b -Tn BillyyCdog2_4_0 ..\BillyysDomCuffed\BillyyCdog2\BillyyCdog2_4_0.hkx
 b -Tn BillyyCdog2_5_0 ..\BillyysDomCuffed\BillyyCdog2\BillyyCdog2_5_0.hkx
-b -o BillyyCdoga_1_1 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_1_1.hkx AORL AORR
-b -o BillyyCdoga_2_1 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_2_1.hkx AORL AORR
-b -o BillyyCdoga_3_1 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_3_1.hkx AORL AORR
-b -o BillyyCdoga_4_1 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_4_1.hkx AORL AORR
-b -o BillyyCdoga_5_1 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_5_1.hkx AORL AORR
-b -Tn BillyyCdoga_1_0 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_1_0.hkx
-b -Tn BillyyCdoga_2_0 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_2_0.hkx
-b -Tn BillyyCdoga_3_0 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_3_0.hkx
-b -Tn BillyyCdoga_4_0 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_4_0.hkx
-b -Tn BillyyCdoga_5_0 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_5_0.hkx
-b -o BillyyCdogff_1_1 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_1_1.hkx AORL AORR
-b -o BillyyCdogff_2_1 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_2_1.hkx AORL AORR
-b -o BillyyCdogff_3_1 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_3_1.hkx AORL AORR
-b -o BillyyCdogff_4_1 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_4_1.hkx AORL AORR
-b -o BillyyCdogff_5_1 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_5_1.hkx AORL AORR
-b -Tn BillyyCdogff_1_0 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_1_0.hkx
-b -Tn BillyyCdogff_2_0 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_2_0.hkx
-b -Tn BillyyCdogff_3_0 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_3_0.hkx
-b -Tn BillyyCdogff_4_0 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_4_0.hkx
-b -Tn BillyyCdogff_5_0 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_5_0.hkx
-b -o BillyyCdog_1_1 ..\BillyysDomCuffed\BillyyCdog\BillyyCdog_1_1.hkx AORL AORR
-b -o BillyyCdog_2_1 ..\BillyysDomCuffed\BillyyCdog\BillyyCdog_2_1.hkx AORL AORR
-b -o BillyyCdog_3_1 ..\BillyysDomCuffed\BillyyCdog\BillyyCdog_3_1.hkx AORL AORR
-b -o BillyyCdog_4_1 ..\BillyysDomCuffed\BillyyCdog\BillyyCdog_4_1.hkx AORL AORR
-b -o BillyyCdog_5_1 ..\BillyysDomCuffed\BillyyCdog\BillyyCdog_5_1.hkx AORL AORR
 b -Tn BillyyCdog_1_0 ..\BillyysDomCuffed\BillyyCdog\BillyyCdog_1_0.hkx
 b -Tn BillyyCdog_2_0 ..\BillyysDomCuffed\BillyyCdog\BillyyCdog_2_0.hkx
 b -Tn BillyyCdog_3_0 ..\BillyysDomCuffed\BillyyCdog\BillyyCdog_3_0.hkx
 b -Tn BillyyCdog_4_0 ..\BillyysDomCuffed\BillyyCdog\BillyyCdog_4_0.hkx
 b -Tn BillyyCdog_5_0 ..\BillyysDomCuffed\BillyyCdog\BillyyCdog_5_0.hkx
-b -o BillyyChj_1_1 ..\BillyysDomCuffed\BillyyChj\BillyyChj_1_1.hkx AORL AORR
-b -o BillyyChj_2_1 ..\BillyysDomCuffed\BillyyChj\BillyyChj_2_1.hkx AORL AORR
-b -o BillyyChj_3_1 ..\BillyysDomCuffed\BillyyChj\BillyyChj_3_1.hkx AORL AORR
-b -o BillyyChj_4_1 ..\BillyysDomCuffed\BillyyChj\BillyyChj_4_1.hkx AORL AORR
-b -o BillyyChj_5_1 ..\BillyysDomCuffed\BillyyChj\BillyyChj_5_1.hkx AORL AORR
+b -Tn BillyyCdoga_1_0 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_1_0.hkx
+b -Tn BillyyCdoga_2_0 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_2_0.hkx
+b -Tn BillyyCdoga_3_0 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_3_0.hkx
+b -Tn BillyyCdoga_4_0 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_4_0.hkx
+b -Tn BillyyCdoga_5_0 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_5_0.hkx
+b -Tn BillyyCdogff_1_0 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_1_0.hkx
+b -Tn BillyyCdogff_2_0 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_2_0.hkx
+b -Tn BillyyCdogff_3_0 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_3_0.hkx
+b -Tn BillyyCdogff_4_0 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_4_0.hkx
+b -Tn BillyyCdogff_5_0 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_5_0.hkx
 b -Tn BillyyChj_1_0 ..\BillyysDomCuffed\BillyyChj\BillyyChj_1_0.hkx
 b -Tn BillyyChj_2_0 ..\BillyysDomCuffed\BillyyChj\BillyyChj_2_0.hkx
 b -Tn BillyyChj_3_0 ..\BillyysDomCuffed\BillyyChj\BillyyChj_3_0.hkx
 b -Tn BillyyChj_4_0 ..\BillyysDomCuffed\BillyyChj\BillyyChj_4_0.hkx
 b -Tn BillyyChj_5_0 ..\BillyysDomCuffed\BillyyChj\BillyyChj_5_0.hkx
-b -o BillyyChogff_1_1 ..\BillyysDomCuffed\BillyyChogff\BillyyChogff_1_1.hkx AORL AORR AORAL AORAR
-b -o BillyyChogff_2_1 ..\BillyysDomCuffed\BillyyChogff\BillyyChogff_2_1.hkx AORL AORR AORAL AORAR
-b -o BillyyChogff_3_1 ..\BillyysDomCuffed\BillyyChogff\BillyyChogff_3_1.hkx AORL AORR AORAL AORAR
-b -o BillyyChogff_4_1 ..\BillyysDomCuffed\BillyyChogff\BillyyChogff_4_1.hkx AORL AORR AORAL AORAR
-b -o BillyyChogff_5_1 ..\BillyysDomCuffed\BillyyChogff\BillyyChogff_5_1.hkx AORL AORR AORAL AORAR
 b -Tn BillyyChogff_1_0 ..\BillyysDomCuffed\BillyyChogff\BillyyChogff_1_0.hkx
 b -Tn BillyyChogff_2_0 ..\BillyysDomCuffed\BillyyChogff\BillyyChogff_2_0.hkx
 b -Tn BillyyChogff_3_0 ..\BillyysDomCuffed\BillyyChogff\BillyyChogff_3_0.hkx
 b -Tn BillyyChogff_4_0 ..\BillyysDomCuffed\BillyyChogff\BillyyChogff_4_0.hkx
 b -Tn BillyyChogff_5_0 ..\BillyysDomCuffed\BillyyChogff\BillyyChogff_5_0.hkx
-b -o BillyyChold_1_1 ..\BillyysDomCuffed\BillyyChold\BillyyChold_1_1.hkx AORL AORR
-b -o BillyyChold_2_1 ..\BillyysDomCuffed\BillyyChold\BillyyChold_2_1.hkx AORL AORR
-b -o BillyyChold_3_1 ..\BillyysDomCuffed\BillyyChold\BillyyChold_3_1.hkx AORL AORR
-b -o BillyyChold_4_1 ..\BillyysDomCuffed\BillyyChold\BillyyChold_4_1.hkx AORL AORR
-b -o BillyyChold_5_1 ..\BillyysDomCuffed\BillyyChold\BillyyChold_5_1.hkx AORL AORR
 b -Tn BillyyChold_1_0 ..\BillyysDomCuffed\BillyyChold\BillyyChold_1_0.hkx
 b -Tn BillyyChold_2_0 ..\BillyysDomCuffed\BillyyChold\BillyyChold_2_0.hkx
 b -Tn BillyyChold_3_0 ..\BillyysDomCuffed\BillyyChold\BillyyChold_3_0.hkx
 b -Tn BillyyChold_4_0 ..\BillyysDomCuffed\BillyyChold\BillyyChold_4_0.hkx
 b -Tn BillyyChold_5_0 ..\BillyysDomCuffed\BillyyChold\BillyyChold_5_0.hkx
-b -o BillyyCkneelbj_1_1 ..\BillyysDomCuffed\BillyyCkneelbj\BillyyCkneelbj_1_1.hkx AORL AORR
-b -o BillyyCkneelbj_2_1 ..\BillyysDomCuffed\BillyyCkneelbj\BillyyCkneelbj_2_1.hkx AORL AORR
-b -o BillyyCkneelbj_3_1 ..\BillyysDomCuffed\BillyyCkneelbj\BillyyCkneelbj_3_1.hkx AORL AORR
-b -o BillyyCkneelbj_4_1 ..\BillyysDomCuffed\BillyyCkneelbj\BillyyCkneelbj_4_1.hkx AORL AORR
-b -o BillyyCkneelbj_5_1 ..\BillyysDomCuffed\BillyyCkneelbj\BillyyCkneelbj_5_1.hkx AORL AORR
 b -Tn BillyyCkneelbj_1_0 ..\BillyysDomCuffed\BillyyCkneelbj\BillyyCkneelbj_1_0.hkx
 b -Tn BillyyCkneelbj_2_0 ..\BillyysDomCuffed\BillyyCkneelbj\BillyyCkneelbj_2_0.hkx
 b -Tn BillyyCkneelbj_3_0 ..\BillyysDomCuffed\BillyyCkneelbj\BillyyCkneelbj_3_0.hkx
 b -Tn BillyyCkneelbj_4_0 ..\BillyysDomCuffed\BillyyCkneelbj\BillyyCkneelbj_4_0.hkx
 b -Tn BillyyCkneelbj_5_0 ..\BillyysDomCuffed\BillyyCkneelbj\BillyyCkneelbj_5_0.hkx
-b -o BillyyClayba_1_1 ..\BillyysDomCuffed\BillyyClayba\BillyyClayba_1_1.hkx AORL AORR
-b -o BillyyClayba_2_1 ..\BillyysDomCuffed\BillyyClayba\BillyyClayba_2_1.hkx AORL AORR
-b -o BillyyClayba_3_1 ..\BillyysDomCuffed\BillyyClayba\BillyyClayba_3_1.hkx AORL AORR
-b -o BillyyClayba_4_1 ..\BillyysDomCuffed\BillyyClayba\BillyyClayba_4_1.hkx AORL AORR
-b -o BillyyClayba_5_1 ..\BillyysDomCuffed\BillyyClayba\BillyyClayba_5_1.hkx AORL AORR
 b -Tn BillyyClayba_1_0 ..\BillyysDomCuffed\BillyyClayba\BillyyClayba_1_0.hkx
 b -Tn BillyyClayba_2_0 ..\BillyysDomCuffed\BillyyClayba\BillyyClayba_2_0.hkx
 b -Tn BillyyClayba_3_0 ..\BillyysDomCuffed\BillyyClayba\BillyyClayba_3_0.hkx
 b -Tn BillyyClayba_4_0 ..\BillyysDomCuffed\BillyyClayba\BillyyClayba_4_0.hkx
 b -Tn BillyyClayba_5_0 ..\BillyysDomCuffed\BillyyClayba\BillyyClayba_5_0.hkx
-b -o BillyyCmiss_1_1 ..\BillyysDomCuffed\BillyyCmiss\BillyyCmiss_1_1.hkx AORL AORR
-b -o BillyyCmiss_2_1 ..\BillyysDomCuffed\BillyyCmiss\BillyyCmiss_2_1.hkx AORL AORR
-b -o BillyyCmiss_3_1 ..\BillyysDomCuffed\BillyyCmiss\BillyyCmiss_3_1.hkx AORL AORR
-b -o BillyyCmiss_4_1 ..\BillyysDomCuffed\BillyyCmiss\BillyyCmiss_4_1.hkx AORL AORR
-b -o BillyyCmiss_5_1 ..\BillyysDomCuffed\BillyyCmiss\BillyyCmiss_5_1.hkx AORL AORR
 b -Tn BillyyCmiss_1_0 ..\BillyysDomCuffed\BillyyCmiss\BillyyCmiss_1_0.hkx
 b -Tn BillyyCmiss_2_0 ..\BillyysDomCuffed\BillyyCmiss\BillyyCmiss_2_0.hkx
 b -Tn BillyyCmiss_3_0 ..\BillyysDomCuffed\BillyyCmiss\BillyyCmiss_3_0.hkx
 b -Tn BillyyCmiss_4_0 ..\BillyysDomCuffed\BillyyCmiss\BillyyCmiss_4_0.hkx
 b -Tn BillyyCmiss_5_0 ..\BillyysDomCuffed\BillyyCmiss\BillyyCmiss_5_0.hkx
-b -o BillyyCrcg_1_1 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_1_1.hkx AORL AORR
-b -o BillyyCrcg_2_1 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_2_1.hkx AORL AORR
-b -o BillyyCrcg_3_1 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_3_1.hkx AORL AORR
-b -o BillyyCrcg_4_1 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_4_1.hkx AORL AORR
-b -o BillyyCrcg_5_1 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_5_1.hkx AORL AORR
-b -o BillyyCrcg_6_1 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_6_1.hkx AORL AORR
 b -Tn BillyyCrcg_1_0 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_1_0.hkx
 b -Tn BillyyCrcg_2_0 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_2_0.hkx
 b -Tn BillyyCrcg_3_0 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_3_0.hkx
 b -Tn BillyyCrcg_4_0 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_4_0.hkx
 b -Tn BillyyCrcg_5_0 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_5_0.hkx
 b -Tn BillyyCrcg_6_0 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_6_0.hkx
-b -o BillyyCside_1_1 ..\BillyysDomCuffed\BillyyCside\BillyyCside_1_1.hkx AORL AORR
-b -o BillyyCside_2_1 ..\BillyysDomCuffed\BillyyCside\BillyyCside_2_1.hkx AORL AORR
-b -o BillyyCside_3_1 ..\BillyysDomCuffed\BillyyCside\BillyyCside_3_1.hkx AORL AORR
-b -o BillyyCside_4_1 ..\BillyysDomCuffed\BillyyCside\BillyyCside_4_1.hkx AORL AORR
-b -o BillyyCside_5_1 ..\BillyysDomCuffed\BillyyCside\BillyyCside_5_1.hkx AORL AORR
 b -Tn BillyyCside_1_0 ..\BillyysDomCuffed\BillyyCside\BillyyCside_1_0.hkx
 b -Tn BillyyCside_2_0 ..\BillyysDomCuffed\BillyyCside\BillyyCside_2_0.hkx
 b -Tn BillyyCside_3_0 ..\BillyysDomCuffed\BillyyCside\BillyyCside_3_0.hkx
 b -Tn BillyyCside_4_0 ..\BillyysDomCuffed\BillyyCside\BillyyCside_4_0.hkx
 b -Tn BillyyCside_5_0 ..\BillyysDomCuffed\BillyyCside\BillyyCside_5_0.hkx
-b -o BillyyCstand2_1_1 ..\BillyysDomCuffed\BillyyCstand2\BillyyCstand2_1_1.hkx AORL AORR
-b -o BillyyCstand2_2_1 ..\BillyysDomCuffed\BillyyCstand2\BillyyCstand2_2_1.hkx AORL AORR
-b -o BillyyCstand2_3_1 ..\BillyysDomCuffed\BillyyCstand2\BillyyCstand2_3_1.hkx AORL AORR
-b -o BillyyCstand2_4_1 ..\BillyysDomCuffed\BillyyCstand2\BillyyCstand2_4_1.hkx AORL AORR
-b -o BillyyCstand2_5_1 ..\BillyysDomCuffed\BillyyCstand2\BillyyCstand2_5_1.hkx AORL AORR
 b -Tn BillyyCstand2_1_0 ..\BillyysDomCuffed\BillyyCstand2\BillyyCstand2_1_0.hkx
 b -Tn BillyyCstand2_2_0 ..\BillyysDomCuffed\BillyyCstand2\BillyyCstand2_2_0.hkx
 b -Tn BillyyCstand2_3_0 ..\BillyysDomCuffed\BillyyCstand2\BillyyCstand2_3_0.hkx
 b -Tn BillyyCstand2_4_0 ..\BillyysDomCuffed\BillyyCstand2\BillyyCstand2_4_0.hkx
 b -Tn BillyyCstand2_5_0 ..\BillyysDomCuffed\BillyyCstand2\BillyyCstand2_5_0.hkx
-b -o BillyyCstanda_1_1 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_1_1.hkx AORL AORR
-b -o BillyyCstanda_2_1 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_2_1.hkx AORL AORR
-b -o BillyyCstanda_3_1 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_3_1.hkx AORL AORR
-b -o BillyyCstanda_4_1 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_4_1.hkx AORL AORR
-b -o BillyyCstanda_5_1 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_5_1.hkx AORL AORR
-b -Tn BillyyCstanda_1_0 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_1_0.hkx
-b -Tn BillyyCstanda_2_0 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_2_0.hkx
-b -Tn BillyyCstanda_3_0 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_3_0.hkx
-b -Tn BillyyCstanda_4_0 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_4_0.hkx
-b -Tn BillyyCstanda_5_0 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_5_0.hkx
-b -o BillyyCstand_1_1 ..\BillyysDomCuffed\BillyyCstand\BillyyCstand_1_1.hkx AORL AORR
-b -o BillyyCstand_2_1 ..\BillyysDomCuffed\BillyyCstand\BillyyCstand_2_1.hkx AORL AORR
-b -o BillyyCstand_3_1 ..\BillyysDomCuffed\BillyyCstand\BillyyCstand_3_1.hkx AORL AORR
-b -o BillyyCstand_4_1 ..\BillyysDomCuffed\BillyyCstand\BillyyCstand_4_1.hkx AORL AORR
-b -o BillyyCstand_5_1 ..\BillyysDomCuffed\BillyyCstand\BillyyCstand_5_1.hkx AORL AORR
 b -Tn BillyyCstand_1_0 ..\BillyysDomCuffed\BillyyCstand\BillyyCstand_1_0.hkx
 b -Tn BillyyCstand_2_0 ..\BillyysDomCuffed\BillyyCstand\BillyyCstand_2_0.hkx
 b -Tn BillyyCstand_3_0 ..\BillyysDomCuffed\BillyyCstand\BillyyCstand_3_0.hkx
 b -Tn BillyyCstand_4_0 ..\BillyysDomCuffed\BillyyCstand\BillyyCstand_4_0.hkx
 b -Tn BillyyCstand_5_0 ..\BillyysDomCuffed\BillyyCstand\BillyyCstand_5_0.hkx
-b -o BillyyKneelcff_1_1 ..\BillyysDomCuffed\BillyyKneelcff\BillyyKneelcff_1_1.hkx AORL AORR
-b -o BillyyKneelcff_2_1 ..\BillyysDomCuffed\BillyyKneelcff\BillyyKneelcff_2_1.hkx AORL AORR
-b -o BillyyKneelcff_3_1 ..\BillyysDomCuffed\BillyyKneelcff\BillyyKneelcff_3_1.hkx AORL AORR
-b -o BillyyKneelcff_4_1 ..\BillyysDomCuffed\BillyyKneelcff\BillyyKneelcff_4_1.hkx AORL AORR
-b -o BillyyKneelcff_5_1 ..\BillyysDomCuffed\BillyyKneelcff\BillyyKneelcff_5_1.hkx AORL AORR
+b -Tn BillyyCstanda_1_0 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_1_0.hkx
+b -Tn BillyyCstanda_2_0 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_2_0.hkx
+b -Tn BillyyCstanda_3_0 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_3_0.hkx
+b -Tn BillyyCstanda_4_0 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_4_0.hkx
+b -Tn BillyyCstanda_5_0 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_5_0.hkx
 b -Tn BillyyKneelcff_1_0 ..\BillyysDomCuffed\BillyyKneelcff\BillyyKneelcff_1_0.hkx
 b -Tn BillyyKneelcff_2_0 ..\BillyysDomCuffed\BillyyKneelcff\BillyyKneelcff_2_0.hkx
 b -Tn BillyyKneelcff_3_0 ..\BillyysDomCuffed\BillyyKneelcff\BillyyKneelcff_3_0.hkx
 b -Tn BillyyKneelcff_4_0 ..\BillyysDomCuffed\BillyyKneelcff\BillyyKneelcff_4_0.hkx
 b -Tn BillyyKneelcff_5_0 ..\BillyysDomCuffed\BillyyKneelcff\BillyyKneelcff_5_0.hkx
-b -o BillyyLaycff_1_1 ..\BillyysDomCuffed\BillyyLaycff\BillyyLaycff_1_1.hkx AORL AORR
-b -o BillyyLaycff_2_1 ..\BillyysDomCuffed\BillyyLaycff\BillyyLaycff_2_1.hkx AORL AORR
-b -o BillyyLaycff_3_1 ..\BillyysDomCuffed\BillyyLaycff\BillyyLaycff_3_1.hkx AORL AORR
-b -o BillyyLaycff_4_1 ..\BillyysDomCuffed\BillyyLaycff\BillyyLaycff_4_1.hkx AORL AORR
-b -o BillyyLaycff_5_1 ..\BillyysDomCuffed\BillyyLaycff\BillyyLaycff_5_1.hkx AORL AORR
 b -Tn BillyyLaycff_1_0 ..\BillyysDomCuffed\BillyyLaycff\BillyyLaycff_1_0.hkx
 b -Tn BillyyLaycff_2_0 ..\BillyysDomCuffed\BillyyLaycff\BillyyLaycff_2_0.hkx
 b -Tn BillyyLaycff_3_0 ..\BillyysDomCuffed\BillyyLaycff\BillyyLaycff_3_0.hkx
 b -Tn BillyyLaycff_4_0 ..\BillyysDomCuffed\BillyyLaycff\BillyyLaycff_4_0.hkx
 b -Tn BillyyLaycff_5_0 ..\BillyysDomCuffed\BillyyLaycff\BillyyLaycff_5_0.hkx
+b -o Billyy3pccowspit_1_2 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_1_2.hkx AORL AORR
+b -o Billyy3pccowspit_2_2 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_2_2.hkx AORL AORR
+b -o Billyy3pccowspit_3_2 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_3_2.hkx AORL AORR
+b -o Billyy3pccowspit_4_2 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_4_2.hkx AORL AORR
+b -o Billyy3pccowspit_5_2 ..\BillyysDomCuffed\Billyy3pccowspit\Billyy3pccowspit_5_2.hkx AORL AORR
+b -o Billyy3pcdoggydp_1_2 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_1_2.hkx AORL AORR
+b -o Billyy3pcdoggydp_2_2 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_2_2.hkx AORL AORR
+b -o Billyy3pcdoggydp_3_2 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_3_2.hkx AORL AORR
+b -o Billyy3pcdoggydp_4_2 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_4_2.hkx AORL AORR
+b -o Billyy3pcdoggydp_5_2 ..\BillyysDomCuffed\Billyy3pcdoggydp\Billyy3pcdoggydp_5_2.hkx AORL AORR
+b -o Billyy3pcdogspit_1_2 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_1_2.hkx AORL AORR
+b -o Billyy3pcdogspit_2_2 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_2_2.hkx AORL AORR
+b -o Billyy3pcdogspit_3_2 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_3_2.hkx AORL AORR
+b -o Billyy3pcdogspit_4_2 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_4_2.hkx AORL AORR
+b -o Billyy3pcdogspit_5_2 ..\BillyysDomCuffed\Billyy3pcdogspit\Billyy3pcdogspit_5_2.hkx AORL AORR
+b -o Billyy3pcstandspit_1_2 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_1_2.hkx AORL AORR
+b -o Billyy3pcstandspit_2_2 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_2_2.hkx AORL AORR
+b -o Billyy3pcstandspit_3_2 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_3_2.hkx AORL AORR
+b -o Billyy3pcstandspit_4_2 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_4_2.hkx AORL AORR
+b -o Billyy3pcstandspit_5_2 ..\BillyysDomCuffed\Billyy3pcstandspit\Billyy3pcstandspit_5_2.hkx AORL AORR
+b -o BillyyC69_1_1 ..\BillyysDomCuffed\BillyyC69\BillyyC69_1_1.hkx AORL AORR
+b -o BillyyC69_2_1 ..\BillyysDomCuffed\BillyyC69\BillyyC69_2_1.hkx AORL AORR
+b -o BillyyC69_3_1 ..\BillyysDomCuffed\BillyyC69\BillyyC69_3_1.hkx AORL AORR
+b -o BillyyC69_4_1 ..\BillyysDomCuffed\BillyyC69\BillyyC69_4_1.hkx AORL AORR
+b -o BillyyC69_5_1 ..\BillyysDomCuffed\BillyyC69\BillyyC69_5_1.hkx AORL AORR
+b -o BillyyCcg_1_1 ..\BillyysDomCuffed\BillyyCcg\BillyyCcg_1_1.hkx AORL AORR
+b -o BillyyCcg_2_1 ..\BillyysDomCuffed\BillyyCcg\BillyyCcg_2_1.hkx AORL AORR
+b -o BillyyCcg_3_1 ..\BillyysDomCuffed\BillyyCcg\BillyyCcg_3_1.hkx AORL AORR
+b -o BillyyCcg_4_1 ..\BillyysDomCuffed\BillyyCcg\BillyyCcg_4_1.hkx AORL AORR
+b -o BillyyCcg_5_1 ..\BillyysDomCuffed\BillyyCcg\BillyyCcg_5_1.hkx AORL AORR
+b -o BillyyCdog2_1_1 ..\BillyysDomCuffed\BillyyCdog2\BillyyCdog2_1_1.hkx AORL AORR
+b -o BillyyCdog2_2_1 ..\BillyysDomCuffed\BillyyCdog2\BillyyCdog2_2_1.hkx AORL AORR
+b -o BillyyCdog2_3_1 ..\BillyysDomCuffed\BillyyCdog2\BillyyCdog2_3_1.hkx AORL AORR
+b -o BillyyCdog2_4_1 ..\BillyysDomCuffed\BillyyCdog2\BillyyCdog2_4_1.hkx AORL AORR
+b -o BillyyCdog2_5_1 ..\BillyysDomCuffed\BillyyCdog2\BillyyCdog2_5_1.hkx AORL AORR
+b -o BillyyCdog_1_1 ..\BillyysDomCuffed\BillyyCdog\BillyyCdog_1_1.hkx AORL AORR
+b -o BillyyCdog_2_1 ..\BillyysDomCuffed\BillyyCdog\BillyyCdog_2_1.hkx AORL AORR
+b -o BillyyCdog_3_1 ..\BillyysDomCuffed\BillyyCdog\BillyyCdog_3_1.hkx AORL AORR
+b -o BillyyCdog_4_1 ..\BillyysDomCuffed\BillyyCdog\BillyyCdog_4_1.hkx AORL AORR
+b -o BillyyCdog_5_1 ..\BillyysDomCuffed\BillyyCdog\BillyyCdog_5_1.hkx AORL AORR
+b -o BillyyCdoga_1_1 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_1_1.hkx AORL AORR
+b -o BillyyCdoga_2_1 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_2_1.hkx AORL AORR
+b -o BillyyCdoga_3_1 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_3_1.hkx AORL AORR
+b -o BillyyCdoga_4_1 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_4_1.hkx AORL AORR
+b -o BillyyCdoga_5_1 ..\BillyysDomCuffed\BillyyCdoga\BillyyCdoga_5_1.hkx AORL AORR
+b -o BillyyCdogff_1_1 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_1_1.hkx AORL AORR
+b -o BillyyCdogff_2_1 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_2_1.hkx AORL AORR
+b -o BillyyCdogff_3_1 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_3_1.hkx AORL AORR
+b -o BillyyCdogff_4_1 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_4_1.hkx AORL AORR
+b -o BillyyCdogff_5_1 ..\BillyysDomCuffed\BillyyCdogff\BillyyCdogff_5_1.hkx AORL AORR
+b -o BillyyChj_1_1 ..\BillyysDomCuffed\BillyyChj\BillyyChj_1_1.hkx AORL AORR
+b -o BillyyChj_2_1 ..\BillyysDomCuffed\BillyyChj\BillyyChj_2_1.hkx AORL AORR
+b -o BillyyChj_3_1 ..\BillyysDomCuffed\BillyyChj\BillyyChj_3_1.hkx AORL AORR
+b -o BillyyChj_4_1 ..\BillyysDomCuffed\BillyyChj\BillyyChj_4_1.hkx AORL AORR
+b -o BillyyChj_5_1 ..\BillyysDomCuffed\BillyyChj\BillyyChj_5_1.hkx AORL AORR
+b -o BillyyChogff_1_1 ..\BillyysDomCuffed\BillyyChogff\BillyyChogff_1_1.hkx AORL AORR AORAL AORAR
+b -o BillyyChogff_2_1 ..\BillyysDomCuffed\BillyyChogff\BillyyChogff_2_1.hkx AORL AORR AORAL AORAR
+b -o BillyyChogff_3_1 ..\BillyysDomCuffed\BillyyChogff\BillyyChogff_3_1.hkx AORL AORR AORAL AORAR
+b -o BillyyChogff_4_1 ..\BillyysDomCuffed\BillyyChogff\BillyyChogff_4_1.hkx AORL AORR AORAL AORAR
+b -o BillyyChogff_5_1 ..\BillyysDomCuffed\BillyyChogff\BillyyChogff_5_1.hkx AORL AORR AORAL AORAR
+b -o BillyyChold_1_1 ..\BillyysDomCuffed\BillyyChold\BillyyChold_1_1.hkx AORL AORR
+b -o BillyyChold_2_1 ..\BillyysDomCuffed\BillyyChold\BillyyChold_2_1.hkx AORL AORR
+b -o BillyyChold_3_1 ..\BillyysDomCuffed\BillyyChold\BillyyChold_3_1.hkx AORL AORR
+b -o BillyyChold_4_1 ..\BillyysDomCuffed\BillyyChold\BillyyChold_4_1.hkx AORL AORR
+b -o BillyyChold_5_1 ..\BillyysDomCuffed\BillyyChold\BillyyChold_5_1.hkx AORL AORR
+b -o BillyyCkneelbj_1_1 ..\BillyysDomCuffed\BillyyCkneelbj\BillyyCkneelbj_1_1.hkx AORL AORR
+b -o BillyyCkneelbj_2_1 ..\BillyysDomCuffed\BillyyCkneelbj\BillyyCkneelbj_2_1.hkx AORL AORR
+b -o BillyyCkneelbj_3_1 ..\BillyysDomCuffed\BillyyCkneelbj\BillyyCkneelbj_3_1.hkx AORL AORR
+b -o BillyyCkneelbj_4_1 ..\BillyysDomCuffed\BillyyCkneelbj\BillyyCkneelbj_4_1.hkx AORL AORR
+b -o BillyyCkneelbj_5_1 ..\BillyysDomCuffed\BillyyCkneelbj\BillyyCkneelbj_5_1.hkx AORL AORR
+b -o BillyyClayba_1_1 ..\BillyysDomCuffed\BillyyClayba\BillyyClayba_1_1.hkx AORL AORR
+b -o BillyyClayba_2_1 ..\BillyysDomCuffed\BillyyClayba\BillyyClayba_2_1.hkx AORL AORR
+b -o BillyyClayba_3_1 ..\BillyysDomCuffed\BillyyClayba\BillyyClayba_3_1.hkx AORL AORR
+b -o BillyyClayba_4_1 ..\BillyysDomCuffed\BillyyClayba\BillyyClayba_4_1.hkx AORL AORR
+b -o BillyyClayba_5_1 ..\BillyysDomCuffed\BillyyClayba\BillyyClayba_5_1.hkx AORL AORR
+b -o BillyyCmiss_1_1 ..\BillyysDomCuffed\BillyyCmiss\BillyyCmiss_1_1.hkx AORL AORR
+b -o BillyyCmiss_2_1 ..\BillyysDomCuffed\BillyyCmiss\BillyyCmiss_2_1.hkx AORL AORR
+b -o BillyyCmiss_3_1 ..\BillyysDomCuffed\BillyyCmiss\BillyyCmiss_3_1.hkx AORL AORR
+b -o BillyyCmiss_4_1 ..\BillyysDomCuffed\BillyyCmiss\BillyyCmiss_4_1.hkx AORL AORR
+b -o BillyyCmiss_5_1 ..\BillyysDomCuffed\BillyyCmiss\BillyyCmiss_5_1.hkx AORL AORR
+b -o BillyyCrcg_1_1 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_1_1.hkx AORL AORR
+b -o BillyyCrcg_2_1 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_2_1.hkx AORL AORR
+b -o BillyyCrcg_3_1 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_3_1.hkx AORL AORR
+b -o BillyyCrcg_4_1 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_4_1.hkx AORL AORR
+b -o BillyyCrcg_5_1 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_5_1.hkx AORL AORR
+b -o BillyyCrcg_6_1 ..\BillyysDomCuffed\BillyyCrcg\BillyyCrcg_6_1.hkx AORL AORR
+b -o BillyyCside_1_1 ..\BillyysDomCuffed\BillyyCside\BillyyCside_1_1.hkx AORL AORR
+b -o BillyyCside_2_1 ..\BillyysDomCuffed\BillyyCside\BillyyCside_2_1.hkx AORL AORR
+b -o BillyyCside_3_1 ..\BillyysDomCuffed\BillyyCside\BillyyCside_3_1.hkx AORL AORR
+b -o BillyyCside_4_1 ..\BillyysDomCuffed\BillyyCside\BillyyCside_4_1.hkx AORL AORR
+b -o BillyyCside_5_1 ..\BillyysDomCuffed\BillyyCside\BillyyCside_5_1.hkx AORL AORR
+b -o BillyyCstand2_1_1 ..\BillyysDomCuffed\BillyyCstand2\BillyyCstand2_1_1.hkx AORL AORR
+b -o BillyyCstand2_2_1 ..\BillyysDomCuffed\BillyyCstand2\BillyyCstand2_2_1.hkx AORL AORR
+b -o BillyyCstand2_3_1 ..\BillyysDomCuffed\BillyyCstand2\BillyyCstand2_3_1.hkx AORL AORR
+b -o BillyyCstand2_4_1 ..\BillyysDomCuffed\BillyyCstand2\BillyyCstand2_4_1.hkx AORL AORR
+b -o BillyyCstand2_5_1 ..\BillyysDomCuffed\BillyyCstand2\BillyyCstand2_5_1.hkx AORL AORR
+b -o BillyyCstand_1_1 ..\BillyysDomCuffed\BillyyCstand\BillyyCstand_1_1.hkx AORL AORR
+b -o BillyyCstand_2_1 ..\BillyysDomCuffed\BillyyCstand\BillyyCstand_2_1.hkx AORL AORR
+b -o BillyyCstand_3_1 ..\BillyysDomCuffed\BillyyCstand\BillyyCstand_3_1.hkx AORL AORR
+b -o BillyyCstand_4_1 ..\BillyysDomCuffed\BillyyCstand\BillyyCstand_4_1.hkx AORL AORR
+b -o BillyyCstand_5_1 ..\BillyysDomCuffed\BillyyCstand\BillyyCstand_5_1.hkx AORL AORR
+b -o BillyyCstanda_1_1 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_1_1.hkx AORL AORR
+b -o BillyyCstanda_2_1 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_2_1.hkx AORL AORR
+b -o BillyyCstanda_3_1 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_3_1.hkx AORL AORR
+b -o BillyyCstanda_4_1 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_4_1.hkx AORL AORR
+b -o BillyyCstanda_5_1 ..\BillyysDomCuffed\BillyyCstanda\BillyyCstanda_5_1.hkx AORL AORR
+b -o BillyyKneelcff_1_1 ..\BillyysDomCuffed\BillyyKneelcff\BillyyKneelcff_1_1.hkx AORL AORR
+b -o BillyyKneelcff_2_1 ..\BillyysDomCuffed\BillyyKneelcff\BillyyKneelcff_2_1.hkx AORL AORR
+b -o BillyyKneelcff_3_1 ..\BillyysDomCuffed\BillyyKneelcff\BillyyKneelcff_3_1.hkx AORL AORR
+b -o BillyyKneelcff_4_1 ..\BillyysDomCuffed\BillyyKneelcff\BillyyKneelcff_4_1.hkx AORL AORR
+b -o BillyyKneelcff_5_1 ..\BillyysDomCuffed\BillyyKneelcff\BillyyKneelcff_5_1.hkx AORL AORR
+b -o BillyyLaycff_1_1 ..\BillyysDomCuffed\BillyyLaycff\BillyyLaycff_1_1.hkx AORL AORR
+b -o BillyyLaycff_2_1 ..\BillyysDomCuffed\BillyyLaycff\BillyyLaycff_2_1.hkx AORL AORR
+b -o BillyyLaycff_3_1 ..\BillyysDomCuffed\BillyyLaycff\BillyyLaycff_3_1.hkx AORL AORR
+b -o BillyyLaycff_4_1 ..\BillyysDomCuffed\BillyyLaycff\BillyyLaycff_4_1.hkx AORL AORR
+b -o BillyyLaycff_5_1 ..\BillyysDomCuffed\BillyyLaycff\BillyyLaycff_5_1.hkx AORL AORR

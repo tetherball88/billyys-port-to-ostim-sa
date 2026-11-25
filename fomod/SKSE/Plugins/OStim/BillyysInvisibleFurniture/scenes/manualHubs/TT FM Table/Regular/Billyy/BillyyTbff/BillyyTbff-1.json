@@ -54,6 +54,10 @@
             "actor": 1,
             "target": 0,
             "type": "holdinghip"
+        },
+        {
+            "actor": 1,
+            "type": "femalemasturbation"
         }
     ],
     "tags": [],

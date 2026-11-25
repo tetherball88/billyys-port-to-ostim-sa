@@ -1,7 +1,7 @@
 {
     "name": "Billyy Doggy 6 Ass Up",
     "modpack": "Billyy",
-    "length": 2,
+    "length": 8.333333,
     "destination": "BillyyDoggy6assup-4",
     "speeds": [
         {
@@ -42,5 +42,7 @@
             "type": "holdinghip"
         }
     ],
-    "tags": []
+    "tags": [
+        "doggystyle"
+    ]
 }

@@ -1,38 +1,68 @@
-b -o BillyyPilloryfuck1_1_1 ..\BillyysDomSpawnedFurniture\BillyyPilloryfuck1\BillyyPilloryfuck1_1_1.hkx AOPillory
-b -o BillyyPilloryfuck1_2_1 ..\BillyysDomSpawnedFurniture\BillyyPilloryfuck1\BillyyPilloryfuck1_2_1.hkx AOPillory
-b -o BillyyPilloryfuck1_3_1 ..\BillyysDomSpawnedFurniture\BillyyPilloryfuck1\BillyyPilloryfuck1_3_1.hkx AOPillory
-b -o BillyyPilloryfuck1_4_1 ..\BillyysDomSpawnedFurniture\BillyyPilloryfuck1\BillyyPilloryfuck1_4_1.hkx AOPillory
-b -o BillyyPilloryfuck1_5_1 ..\BillyysDomSpawnedFurniture\BillyyPilloryfuck1\BillyyPilloryfuck1_5_1.hkx AOPillory
+b -Tn BillyyCpillBehind1_1_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehind1\BillyyCpillBehind1_1_0.hkx
+b -Tn BillyyCpillBehind1_2_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehind1\BillyyCpillBehind1_2_0.hkx
+b -Tn BillyyCpillBehind1_3_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehind1\BillyyCpillBehind1_3_0.hkx
+b -Tn BillyyCpillBehind1_4_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehind1\BillyyCpillBehind1_4_0.hkx
+b -Tn BillyyCpillBehind1_5_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehind1\BillyyCpillBehind1_5_0.hkx
+b -Tn BillyyCpillBehinda_1_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehinda\BillyyCpillBehinda_1_0.hkx
+b -Tn BillyyCpillBehinda_2_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehinda\BillyyCpillBehinda_2_0.hkx
+b -Tn BillyyCpillBehinda_3_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehinda\BillyyCpillBehinda_3_0.hkx
+b -Tn BillyyCpillBehinda_4_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehinda\BillyyCpillBehinda_4_0.hkx
+b -Tn BillyyCpillBehinda_5_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehinda\BillyyCpillBehinda_5_0.hkx
+b -Tn BillyyCxcrossFace_1_0 ..\BillyysDomSpawnedFurniture\BillyyCxcrossFace\BillyyCxcrossFace_1_0.hkx
+b -Tn BillyyCxcrossFace_2_0 ..\BillyysDomSpawnedFurniture\BillyyCxcrossFace\BillyyCxcrossFace_2_0.hkx
+b -Tn BillyyCxcrossFace_3_0 ..\BillyysDomSpawnedFurniture\BillyyCxcrossFace\BillyyCxcrossFace_3_0.hkx
+b -Tn BillyyCxcrossFace_4_0 ..\BillyysDomSpawnedFurniture\BillyyCxcrossFace\BillyyCxcrossFace_4_0.hkx
+b -Tn BillyyCxcrossFace_5_0 ..\BillyysDomSpawnedFurniture\BillyyCxcrossFace\BillyyCxcrossFace_5_0.hkx
+b -Tn BillyyGallpdownHangbj_1_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangbj\BillyyGallpdownHangbj_1_0.hkx
+b -Tn BillyyGallpdownHangbj_2_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangbj\BillyyGallpdownHangbj_2_0.hkx
+b -Tn BillyyGallpdownHangbj_3_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangbj\BillyyGallpdownHangbj_3_0.hkx
+b -Tn BillyyGallpdownHangbj_4_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangbj\BillyyGallpdownHangbj_4_0.hkx
+b -Tn BillyyGallpdownHangbj_5_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangbj\BillyyGallpdownHangbj_5_0.hkx
+b -Tn BillyyGallpdownHangfacial_1_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangfacial\BillyyGallpdownHangfacial_1_0.hkx
+b -Tn BillyyGallpdownHangfacial_2_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangfacial\BillyyGallpdownHangfacial_2_0.hkx
+b -Tn BillyyGallpdownHangfacial_3_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangfacial\BillyyGallpdownHangfacial_3_0.hkx
+b -Tn BillyyGallpdownHangfacial_4_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangfacial\BillyyGallpdownHangfacial_4_0.hkx
+b -Tn BillyyGallpdownHangfacial_5_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangfacial\BillyyGallpdownHangfacial_5_0.hkx
+b -Tn BillyyGallpdownHangff_1_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangff\BillyyGallpdownHangff_1_0.hkx
+b -Tn BillyyGallpdownHangff_2_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangff\BillyyGallpdownHangff_2_0.hkx
+b -Tn BillyyGallpdownHangff_3_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangff\BillyyGallpdownHangff_3_0.hkx
+b -Tn BillyyGallpdownHangff_4_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangff\BillyyGallpdownHangff_4_0.hkx
+b -Tn BillyyGallpdownHangff_5_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangff\BillyyGallpdownHangff_5_0.hkx
+b -Tn BillyyGallpohBehind_1_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohBehind\BillyyGallpohBehind_1_0.hkx
+b -Tn BillyyGallpohBehind_2_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohBehind\BillyyGallpohBehind_2_0.hkx
+b -Tn BillyyGallpohBehind_3_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohBehind\BillyyGallpohBehind_3_0.hkx
+b -Tn BillyyGallpohBehind_4_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohBehind\BillyyGallpohBehind_4_0.hkx
+b -Tn BillyyGallpohBehind_5_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohBehind\BillyyGallpohBehind_5_0.hkx
+b -Tn BillyyGallpohHolding_1_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohHolding\BillyyGallpohHolding_1_0.hkx
+b -Tn BillyyGallpohHolding_2_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohHolding\BillyyGallpohHolding_2_0.hkx
+b -Tn BillyyGallpohHolding_3_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohHolding\BillyyGallpohHolding_3_0.hkx
+b -Tn BillyyGallpohHolding_4_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohHolding\BillyyGallpohHolding_4_0.hkx
+b -Tn BillyyGallpohHolding_5_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohHolding\BillyyGallpohHolding_5_0.hkx
+b -Tn BillyyGallpstrapBentover_1_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapBentover\BillyyGallpstrapBentover_1_0.hkx
+b -Tn BillyyGallpstrapBentover_2_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapBentover\BillyyGallpstrapBentover_2_0.hkx
+b -Tn BillyyGallpstrapBentover_3_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapBentover\BillyyGallpstrapBentover_3_0.hkx
+b -Tn BillyyGallpstrapBentover_4_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapBentover\BillyyGallpstrapBentover_4_0.hkx
+b -Tn BillyyGallpstrapBentover_5_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapBentover\BillyyGallpstrapBentover_5_0.hkx
+b -Tn BillyyGallpstrapStanding_1_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapStanding\BillyyGallpstrapStanding_1_0.hkx
+b -Tn BillyyGallpstrapStanding_2_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapStanding\BillyyGallpstrapStanding_2_0.hkx
+b -Tn BillyyGallpstrapStanding_3_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapStanding\BillyyGallpstrapStanding_3_0.hkx
+b -Tn BillyyGallpstrapStanding_4_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapStanding\BillyyGallpstrapStanding_4_0.hkx
+b -Tn BillyyGallpstrapStanding_5_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapStanding\BillyyGallpstrapStanding_5_0.hkx
 b -Tn BillyyPilloryfuck1_1_0 ..\BillyysDomSpawnedFurniture\BillyyPilloryfuck1\BillyyPilloryfuck1_1_0.hkx
 b -Tn BillyyPilloryfuck1_2_0 ..\BillyysDomSpawnedFurniture\BillyyPilloryfuck1\BillyyPilloryfuck1_2_0.hkx
 b -Tn BillyyPilloryfuck1_3_0 ..\BillyysDomSpawnedFurniture\BillyyPilloryfuck1\BillyyPilloryfuck1_3_0.hkx
 b -Tn BillyyPilloryfuck1_4_0 ..\BillyysDomSpawnedFurniture\BillyyPilloryfuck1\BillyyPilloryfuck1_4_0.hkx
 b -Tn BillyyPilloryfuck1_5_0 ..\BillyysDomSpawnedFurniture\BillyyPilloryfuck1\BillyyPilloryfuck1_5_0.hkx
-b -o BillyyXcrossfuck2_1_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck2\BillyyXcrossfuck2_1_1.hkx AOBXCross
-b -o BillyyXcrossfuck2_2_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck2\BillyyXcrossfuck2_2_1.hkx AOBXCross
-b -o BillyyXcrossfuck2_3_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck2\BillyyXcrossfuck2_3_1.hkx AOBXCross
-b -o BillyyXcrossfuck2_4_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck2\BillyyXcrossfuck2_4_1.hkx AOBXCross
-b -o BillyyXcrossfuck2_5_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck2\BillyyXcrossfuck2_5_1.hkx AOBXCross
 b -Tn BillyyXcrossfuck2_1_0 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck2\BillyyXcrossfuck2_1_0.hkx
 b -Tn BillyyXcrossfuck2_2_0 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck2\BillyyXcrossfuck2_2_0.hkx
 b -Tn BillyyXcrossfuck2_3_0 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck2\BillyyXcrossfuck2_3_0.hkx
 b -Tn BillyyXcrossfuck2_4_0 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck2\BillyyXcrossfuck2_4_0.hkx
 b -Tn BillyyXcrossfuck2_5_0 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck2\BillyyXcrossfuck2_5_0.hkx
-b -o BillyyXcrossfuck_1_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck\BillyyXcrossfuck_1_1.hkx AOBXCross
-b -o BillyyXcrossfuck_2_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck\BillyyXcrossfuck_2_1.hkx AOBXCross
-b -o BillyyXcrossfuck_3_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck\BillyyXcrossfuck_3_1.hkx AOBXCross
-b -o BillyyXcrossfuck_4_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck\BillyyXcrossfuck_4_1.hkx AOBXCross
-b -o BillyyXcrossfuck_5_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck\BillyyXcrossfuck_5_1.hkx AOBXCross
 b -Tn BillyyXcrossfuck_1_0 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck\BillyyXcrossfuck_1_0.hkx
 b -Tn BillyyXcrossfuck_2_0 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck\BillyyXcrossfuck_2_0.hkx
 b -Tn BillyyXcrossfuck_3_0 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck\BillyyXcrossfuck_3_0.hkx
 b -Tn BillyyXcrossfuck_4_0 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck\BillyyXcrossfuck_4_0.hkx
 b -Tn BillyyXcrossfuck_5_0 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck\BillyyXcrossfuck_5_0.hkx
-b -o BillyyXcrossreverseanal_1_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossreverseanal\BillyyXcrossreverseanal_1_1.hkx AOBXCross
-b -o BillyyXcrossreverseanal_2_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossreverseanal\BillyyXcrossreverseanal_2_1.hkx AOBXCross
-b -o BillyyXcrossreverseanal_3_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossreverseanal\BillyyXcrossreverseanal_3_1.hkx AOBXCross
-b -o BillyyXcrossreverseanal_4_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossreverseanal\BillyyXcrossreverseanal_4_1.hkx AOBXCross
-b -o BillyyXcrossreverseanal_5_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossreverseanal\BillyyXcrossreverseanal_5_1.hkx AOBXCross
 b -Tn BillyyXcrossreverseanal_1_0 ..\BillyysDomSpawnedFurniture\BillyyXcrossreverseanal\BillyyXcrossreverseanal_1_0.hkx
 b -Tn BillyyXcrossreverseanal_2_0 ..\BillyysDomSpawnedFurniture\BillyyXcrossreverseanal\BillyyXcrossreverseanal_2_0.hkx
 b -Tn BillyyXcrossreverseanal_3_0 ..\BillyysDomSpawnedFurniture\BillyyXcrossreverseanal\BillyyXcrossreverseanal_3_0.hkx
@@ -43,98 +73,68 @@ b -o BillyyCpillBehind1_2_1 ..\BillyysDomSpawnedFurniture\BillyyCpillBehind1\Bil
 b -o BillyyCpillBehind1_3_1 ..\BillyysDomSpawnedFurniture\BillyyCpillBehind1\BillyyCpillBehind1_3_1.hkx AO_BCPillory2
 b -o BillyyCpillBehind1_4_1 ..\BillyysDomSpawnedFurniture\BillyyCpillBehind1\BillyyCpillBehind1_4_1.hkx AO_BCPillory2
 b -o BillyyCpillBehind1_5_1 ..\BillyysDomSpawnedFurniture\BillyyCpillBehind1\BillyyCpillBehind1_5_1.hkx AO_BCPillory2
-b -Tn BillyyCpillBehind1_1_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehind1\BillyyCpillBehind1_1_0.hkx
-b -Tn BillyyCpillBehind1_2_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehind1\BillyyCpillBehind1_2_0.hkx
-b -Tn BillyyCpillBehind1_3_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehind1\BillyyCpillBehind1_3_0.hkx
-b -Tn BillyyCpillBehind1_4_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehind1\BillyyCpillBehind1_4_0.hkx
-b -Tn BillyyCpillBehind1_5_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehind1\BillyyCpillBehind1_5_0.hkx
 b -o BillyyCpillBehinda_1_1 ..\BillyysDomSpawnedFurniture\BillyyCpillBehinda\BillyyCpillBehinda_1_1.hkx AO_BCPillory2
 b -o BillyyCpillBehinda_2_1 ..\BillyysDomSpawnedFurniture\BillyyCpillBehinda\BillyyCpillBehinda_2_1.hkx AO_BCPillory2
 b -o BillyyCpillBehinda_3_1 ..\BillyysDomSpawnedFurniture\BillyyCpillBehinda\BillyyCpillBehinda_3_1.hkx AO_BCPillory2
 b -o BillyyCpillBehinda_4_1 ..\BillyysDomSpawnedFurniture\BillyyCpillBehinda\BillyyCpillBehinda_4_1.hkx AO_BCPillory2
 b -o BillyyCpillBehinda_5_1 ..\BillyysDomSpawnedFurniture\BillyyCpillBehinda\BillyyCpillBehinda_5_1.hkx AO_BCPillory2
-b -Tn BillyyCpillBehinda_1_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehinda\BillyyCpillBehinda_1_0.hkx
-b -Tn BillyyCpillBehinda_2_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehinda\BillyyCpillBehinda_2_0.hkx
-b -Tn BillyyCpillBehinda_3_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehinda\BillyyCpillBehinda_3_0.hkx
-b -Tn BillyyCpillBehinda_4_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehinda\BillyyCpillBehinda_4_0.hkx
-b -Tn BillyyCpillBehinda_5_0 ..\BillyysDomSpawnedFurniture\BillyyCpillBehinda\BillyyCpillBehinda_5_0.hkx
 b -o BillyyCxcrossFace_1_1 ..\BillyysDomSpawnedFurniture\BillyyCxcrossFace\BillyyCxcrossFace_1_1.hkx AO_BCXCross
 b -o BillyyCxcrossFace_2_1 ..\BillyysDomSpawnedFurniture\BillyyCxcrossFace\BillyyCxcrossFace_2_1.hkx AO_BCXCross
 b -o BillyyCxcrossFace_3_1 ..\BillyysDomSpawnedFurniture\BillyyCxcrossFace\BillyyCxcrossFace_3_1.hkx AO_BCXCross
 b -o BillyyCxcrossFace_4_1 ..\BillyysDomSpawnedFurniture\BillyyCxcrossFace\BillyyCxcrossFace_4_1.hkx AO_BCXCross
 b -o BillyyCxcrossFace_5_1 ..\BillyysDomSpawnedFurniture\BillyyCxcrossFace\BillyyCxcrossFace_5_1.hkx AO_BCXCross
-b -Tn BillyyCxcrossFace_1_0 ..\BillyysDomSpawnedFurniture\BillyyCxcrossFace\BillyyCxcrossFace_1_0.hkx
-b -Tn BillyyCxcrossFace_2_0 ..\BillyysDomSpawnedFurniture\BillyyCxcrossFace\BillyyCxcrossFace_2_0.hkx
-b -Tn BillyyCxcrossFace_3_0 ..\BillyysDomSpawnedFurniture\BillyyCxcrossFace\BillyyCxcrossFace_3_0.hkx
-b -Tn BillyyCxcrossFace_4_0 ..\BillyysDomSpawnedFurniture\BillyyCxcrossFace\BillyyCxcrossFace_4_0.hkx
-b -Tn BillyyCxcrossFace_5_0 ..\BillyysDomSpawnedFurniture\BillyyCxcrossFace\BillyyCxcrossFace_5_0.hkx
 b -o BillyyGallpdownHangbj_1_1 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangbj\BillyyGallpdownHangbj_1_1.hkx AO_BGPole AO_BGUDChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpdownHangbj_2_1 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangbj\BillyyGallpdownHangbj_2_1.hkx AO_BGPole AO_BGUDChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpdownHangbj_3_1 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangbj\BillyyGallpdownHangbj_3_1.hkx AO_BGPole AO_BGUDChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpdownHangbj_4_1 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangbj\BillyyGallpdownHangbj_4_1.hkx AO_BGPole AO_BGUDChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpdownHangbj_5_1 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangbj\BillyyGallpdownHangbj_5_1.hkx AO_BGPole AO_BGUDChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
-b -Tn BillyyGallpdownHangbj_1_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangbj\BillyyGallpdownHangbj_1_0.hkx
-b -Tn BillyyGallpdownHangbj_2_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangbj\BillyyGallpdownHangbj_2_0.hkx
-b -Tn BillyyGallpdownHangbj_3_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangbj\BillyyGallpdownHangbj_3_0.hkx
-b -Tn BillyyGallpdownHangbj_4_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangbj\BillyyGallpdownHangbj_4_0.hkx
-b -Tn BillyyGallpdownHangbj_5_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangbj\BillyyGallpdownHangbj_5_0.hkx
 b -o BillyyGallpdownHangfacial_1_1 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangfacial\BillyyGallpdownHangfacial_1_1.hkx AO_BGPole AO_BGUDChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpdownHangfacial_2_1 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangfacial\BillyyGallpdownHangfacial_2_1.hkx AO_BGPole AO_BGUDChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpdownHangfacial_3_1 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangfacial\BillyyGallpdownHangfacial_3_1.hkx AO_BGPole AO_BGUDChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpdownHangfacial_4_1 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangfacial\BillyyGallpdownHangfacial_4_1.hkx AO_BGPole AO_BGUDChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpdownHangfacial_5_1 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangfacial\BillyyGallpdownHangfacial_5_1.hkx AO_BGPole AO_BGUDChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
-b -Tn BillyyGallpdownHangfacial_1_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangfacial\BillyyGallpdownHangfacial_1_0.hkx
-b -Tn BillyyGallpdownHangfacial_2_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangfacial\BillyyGallpdownHangfacial_2_0.hkx
-b -Tn BillyyGallpdownHangfacial_3_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangfacial\BillyyGallpdownHangfacial_3_0.hkx
-b -Tn BillyyGallpdownHangfacial_4_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangfacial\BillyyGallpdownHangfacial_4_0.hkx
-b -Tn BillyyGallpdownHangfacial_5_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangfacial\BillyyGallpdownHangfacial_5_0.hkx
 b -o BillyyGallpdownHangff_1_1 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangff\BillyyGallpdownHangff_1_1.hkx AO_BGPole AO_BGUDChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpdownHangff_2_1 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangff\BillyyGallpdownHangff_2_1.hkx AO_BGPole AO_BGUDChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpdownHangff_3_1 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangff\BillyyGallpdownHangff_3_1.hkx AO_BGPole AO_BGUDChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpdownHangff_4_1 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangff\BillyyGallpdownHangff_4_1.hkx AO_BGPole AO_BGUDChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpdownHangff_5_1 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangff\BillyyGallpdownHangff_5_1.hkx AO_BGPole AO_BGUDChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
-b -Tn BillyyGallpdownHangff_1_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangff\BillyyGallpdownHangff_1_0.hkx
-b -Tn BillyyGallpdownHangff_2_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangff\BillyyGallpdownHangff_2_0.hkx
-b -Tn BillyyGallpdownHangff_3_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangff\BillyyGallpdownHangff_3_0.hkx
-b -Tn BillyyGallpdownHangff_4_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangff\BillyyGallpdownHangff_4_0.hkx
-b -Tn BillyyGallpdownHangff_5_0 ..\BillyysDomSpawnedFurniture\BillyyGallpdownHangff\BillyyGallpdownHangff_5_0.hkx
 b -o BillyyGallpohBehind_1_1 ..\BillyysDomSpawnedFurniture\BillyyGallpohBehind\BillyyGallpohBehind_1_1.hkx AO_BGPole AO_BGPOHChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpohBehind_2_1 ..\BillyysDomSpawnedFurniture\BillyyGallpohBehind\BillyyGallpohBehind_2_1.hkx AO_BGPole AO_BGPOHChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpohBehind_3_1 ..\BillyysDomSpawnedFurniture\BillyyGallpohBehind\BillyyGallpohBehind_3_1.hkx AO_BGPole AO_BGPOHChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpohBehind_4_1 ..\BillyysDomSpawnedFurniture\BillyyGallpohBehind\BillyyGallpohBehind_4_1.hkx AO_BGPole AO_BGPOHChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpohBehind_5_1 ..\BillyysDomSpawnedFurniture\BillyyGallpohBehind\BillyyGallpohBehind_5_1.hkx AO_BGPole AO_BGPOHChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
-b -Tn BillyyGallpohBehind_1_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohBehind\BillyyGallpohBehind_1_0.hkx
-b -Tn BillyyGallpohBehind_2_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohBehind\BillyyGallpohBehind_2_0.hkx
-b -Tn BillyyGallpohBehind_3_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohBehind\BillyyGallpohBehind_3_0.hkx
-b -Tn BillyyGallpohBehind_4_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohBehind\BillyyGallpohBehind_4_0.hkx
-b -Tn BillyyGallpohBehind_5_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohBehind\BillyyGallpohBehind_5_0.hkx
 b -o BillyyGallpohHolding_1_1 ..\BillyysDomSpawnedFurniture\BillyyGallpohHolding\BillyyGallpohHolding_1_1.hkx AO_BGPole AO_BGPOHChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpohHolding_2_1 ..\BillyysDomSpawnedFurniture\BillyyGallpohHolding\BillyyGallpohHolding_2_1.hkx AO_BGPole AO_BGPOHChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpohHolding_3_1 ..\BillyysDomSpawnedFurniture\BillyyGallpohHolding\BillyyGallpohHolding_3_1.hkx AO_BGPole AO_BGPOHChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpohHolding_4_1 ..\BillyysDomSpawnedFurniture\BillyyGallpohHolding\BillyyGallpohHolding_4_1.hkx AO_BGPole AO_BGPOHChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpohHolding_5_1 ..\BillyysDomSpawnedFurniture\BillyyGallpohHolding\BillyyGallpohHolding_5_1.hkx AO_BGPole AO_BGPOHChain AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
-b -Tn BillyyGallpohHolding_1_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohHolding\BillyyGallpohHolding_1_0.hkx
-b -Tn BillyyGallpohHolding_2_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohHolding\BillyyGallpohHolding_2_0.hkx
-b -Tn BillyyGallpohHolding_3_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohHolding\BillyyGallpohHolding_3_0.hkx
-b -Tn BillyyGallpohHolding_4_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohHolding\BillyyGallpohHolding_4_0.hkx
-b -Tn BillyyGallpohHolding_5_0 ..\BillyysDomSpawnedFurniture\BillyyGallpohHolding\BillyyGallpohHolding_5_0.hkx
 b -o BillyyGallpstrapBentover_1_1 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapBentover\BillyyGallpstrapBentover_1_1.hkx AO_BGPole AO_BGPSChain2 AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpstrapBentover_2_1 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapBentover\BillyyGallpstrapBentover_2_1.hkx AO_BGPole AO_BGPSChain2 AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpstrapBentover_3_1 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapBentover\BillyyGallpstrapBentover_3_1.hkx AO_BGPole AO_BGPSChain2 AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpstrapBentover_4_1 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapBentover\BillyyGallpstrapBentover_4_1.hkx AO_BGPole AO_BGPSChain2 AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpstrapBentover_5_1 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapBentover\BillyyGallpstrapBentover_5_1.hkx AO_BGPole AO_BGPSChain2 AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
-b -Tn BillyyGallpstrapBentover_1_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapBentover\BillyyGallpstrapBentover_1_0.hkx
-b -Tn BillyyGallpstrapBentover_2_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapBentover\BillyyGallpstrapBentover_2_0.hkx
-b -Tn BillyyGallpstrapBentover_3_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapBentover\BillyyGallpstrapBentover_3_0.hkx
-b -Tn BillyyGallpstrapBentover_4_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapBentover\BillyyGallpstrapBentover_4_0.hkx
-b -Tn BillyyGallpstrapBentover_5_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapBentover\BillyyGallpstrapBentover_5_0.hkx
 b -o BillyyGallpstrapStanding_1_1 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapStanding\BillyyGallpstrapStanding_1_1.hkx AO_BGPole AO_BGPSChain2 AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpstrapStanding_2_1 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapStanding\BillyyGallpstrapStanding_2_1.hkx AO_BGPole AO_BGPSChain2 AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpstrapStanding_3_1 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapStanding\BillyyGallpstrapStanding_3_1.hkx AO_BGPole AO_BGPSChain2 AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpstrapStanding_4_1 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapStanding\BillyyGallpstrapStanding_4_1.hkx AO_BGPole AO_BGPSChain2 AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
 b -o BillyyGallpstrapStanding_5_1 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapStanding\BillyyGallpstrapStanding_5_1.hkx AO_BGPole AO_BGPSChain2 AO_BMetalCuffAL AO_BMetalCuffAR AO_BMetalCuffWL AO_BMetalCuffWR
-b -Tn BillyyGallpstrapStanding_1_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapStanding\BillyyGallpstrapStanding_1_0.hkx
-b -Tn BillyyGallpstrapStanding_2_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapStanding\BillyyGallpstrapStanding_2_0.hkx
-b -Tn BillyyGallpstrapStanding_3_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapStanding\BillyyGallpstrapStanding_3_0.hkx
-b -Tn BillyyGallpstrapStanding_4_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapStanding\BillyyGallpstrapStanding_4_0.hkx
-b -Tn BillyyGallpstrapStanding_5_0 ..\BillyysDomSpawnedFurniture\BillyyGallpstrapStanding\BillyyGallpstrapStanding_5_0.hkx
+b -o BillyyPilloryfuck1_1_1 ..\BillyysDomSpawnedFurniture\BillyyPilloryfuck1\BillyyPilloryfuck1_1_1.hkx AOPillory
+b -o BillyyPilloryfuck1_2_1 ..\BillyysDomSpawnedFurniture\BillyyPilloryfuck1\BillyyPilloryfuck1_2_1.hkx AOPillory
+b -o BillyyPilloryfuck1_3_1 ..\BillyysDomSpawnedFurniture\BillyyPilloryfuck1\BillyyPilloryfuck1_3_1.hkx AOPillory
+b -o BillyyPilloryfuck1_4_1 ..\BillyysDomSpawnedFurniture\BillyyPilloryfuck1\BillyyPilloryfuck1_4_1.hkx AOPillory
+b -o BillyyPilloryfuck1_5_1 ..\BillyysDomSpawnedFurniture\BillyyPilloryfuck1\BillyyPilloryfuck1_5_1.hkx AOPillory
+b -o BillyyXcrossfuck2_1_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck2\BillyyXcrossfuck2_1_1.hkx AOBXCross
+b -o BillyyXcrossfuck2_2_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck2\BillyyXcrossfuck2_2_1.hkx AOBXCross
+b -o BillyyXcrossfuck2_3_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck2\BillyyXcrossfuck2_3_1.hkx AOBXCross
+b -o BillyyXcrossfuck2_4_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck2\BillyyXcrossfuck2_4_1.hkx AOBXCross
+b -o BillyyXcrossfuck2_5_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck2\BillyyXcrossfuck2_5_1.hkx AOBXCross
+b -o BillyyXcrossfuck_1_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck\BillyyXcrossfuck_1_1.hkx AOBXCross
+b -o BillyyXcrossfuck_2_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck\BillyyXcrossfuck_2_1.hkx AOBXCross
+b -o BillyyXcrossfuck_3_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck\BillyyXcrossfuck_3_1.hkx AOBXCross
+b -o BillyyXcrossfuck_4_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck\BillyyXcrossfuck_4_1.hkx AOBXCross
+b -o BillyyXcrossfuck_5_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossfuck\BillyyXcrossfuck_5_1.hkx AOBXCross
+b -o BillyyXcrossreverseanal_1_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossreverseanal\BillyyXcrossreverseanal_1_1.hkx AOBXCross
+b -o BillyyXcrossreverseanal_2_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossreverseanal\BillyyXcrossreverseanal_2_1.hkx AOBXCross
+b -o BillyyXcrossreverseanal_3_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossreverseanal\BillyyXcrossreverseanal_3_1.hkx AOBXCross
+b -o BillyyXcrossreverseanal_4_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossreverseanal\BillyyXcrossreverseanal_4_1.hkx AOBXCross
+b -o BillyyXcrossreverseanal_5_1 ..\BillyysDomSpawnedFurniture\BillyyXcrossreverseanal\BillyyXcrossreverseanal_5_1.hkx AOBXCross

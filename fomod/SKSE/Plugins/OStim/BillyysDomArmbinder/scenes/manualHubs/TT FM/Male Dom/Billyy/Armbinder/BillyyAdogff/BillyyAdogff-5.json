@@ -15,7 +15,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "climaxing"
             ]
         },
         {
@@ -23,8 +24,7 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingside",
-                "climaxing"
+                "lyingside"
             ]
         }
     ],

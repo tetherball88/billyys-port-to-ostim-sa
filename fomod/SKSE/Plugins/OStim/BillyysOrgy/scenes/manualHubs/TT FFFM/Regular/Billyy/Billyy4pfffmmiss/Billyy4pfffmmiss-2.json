@@ -85,5 +85,7 @@
             "type": "holdingleg"
         }
     ],
-    "tags": []
+    "tags": [
+        "butterfly"
+    ]
 }

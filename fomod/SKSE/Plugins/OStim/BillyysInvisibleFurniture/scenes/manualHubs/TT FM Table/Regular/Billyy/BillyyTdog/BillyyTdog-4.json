@@ -41,7 +41,8 @@
             "scale": 1,
             "tags": [
                 "sitting",
-                "spreadlegs"
+                "spreadlegs",
+                "facingaway"
             ],
             "feetOnGround": false,
             "intendedSex": "female",

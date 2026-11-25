@@ -1,17 +1,12 @@
-b -o BillyyAf3pgloryholespitroast_1_2 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_1_2.hkx AOGHShack
-b -o BillyyAf3pgloryholespitroast_2_2 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_2_2.hkx AOGHShack
-b -o BillyyAf3pgloryholespitroast_3_2 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_3_2.hkx AOGHShack
-b -o BillyyAf3pgloryholespitroast_4_2 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_4_2.hkx AOGHShack
-b -o BillyyAf3pgloryholespitroast_5_2 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_5_2.hkx AOGHShack
 b -Tn BillyyAf3pgloryholespitroast_1_0 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_1_0.hkx
-b -Tn BillyyAf3pgloryholespitroast_2_0 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_2_0.hkx
-b -Tn BillyyAf3pgloryholespitroast_3_0 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_3_0.hkx
-b -Tn BillyyAf3pgloryholespitroast_4_0 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_4_0.hkx
-b -Tn BillyyAf3pgloryholespitroast_5_0 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_5_0.hkx
 b -Tn BillyyAf3pgloryholespitroast_1_1 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_1_1.hkx
+b -Tn BillyyAf3pgloryholespitroast_2_0 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_2_0.hkx
 b -Tn BillyyAf3pgloryholespitroast_2_1 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_2_1.hkx
+b -Tn BillyyAf3pgloryholespitroast_3_0 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_3_0.hkx
 b -Tn BillyyAf3pgloryholespitroast_3_1 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_3_1.hkx
+b -Tn BillyyAf3pgloryholespitroast_4_0 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_4_0.hkx
 b -Tn BillyyAf3pgloryholespitroast_4_1 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_4_1.hkx
+b -Tn BillyyAf3pgloryholespitroast_5_0 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_5_0.hkx
 b -Tn BillyyAf3pgloryholespitroast_5_1 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_5_1.hkx
 b -Tn BillyyAfAlchemyworkbenchfuck_1_1 ..\BillyysAdapted\BillyyAfAlchemyworkbenchfuck\BillyyAfAlchemyworkbenchfuck_1_1.hkx
 b -Tn BillyyAfAlchemyworkbenchfuck_2_1 ..\BillyysAdapted\BillyyAfAlchemyworkbenchfuck\BillyyAfAlchemyworkbenchfuck_2_1.hkx
@@ -19,6 +14,31 @@ b -Tn BillyyAfAlchemyworkbenchfuck_3_1 ..\BillyysAdapted\BillyyAfAlchemyworkbenc
 b -Tn BillyyAfAlchemyworkbenchfuck_4_1 ..\BillyysAdapted\BillyyAfAlchemyworkbenchfuck\BillyyAfAlchemyworkbenchfuck_4_1.hkx
 b -Tn BillyyAfAlchemyworkbenchfuck_5_1 ..\BillyysAdapted\BillyyAfAlchemyworkbenchfuck\BillyyAfAlchemyworkbenchfuck_5_1.hkx
 b -Tn BillyyAfAlchemyworkbenchfuck_6_1 ..\BillyysAdapted\BillyyAfAlchemyworkbenchfuck\BillyyAfAlchemyworkbenchfuck_6_1.hkx
+b -Tn BillyyAfEnchantingworkbenchfuck_1_0 ..\BillyysAdapted\BillyyAfEnchantingworkbenchfuck\BillyyAfEnchantingworkbenchfuck_1_0.hkx
+b -Tn BillyyAfEnchantingworkbenchfuck_2_0 ..\BillyysAdapted\BillyyAfEnchantingworkbenchfuck\BillyyAfEnchantingworkbenchfuck_2_0.hkx
+b -Tn BillyyAfEnchantingworkbenchfuck_3_0 ..\BillyysAdapted\BillyyAfEnchantingworkbenchfuck\BillyyAfEnchantingworkbenchfuck_3_0.hkx
+b -Tn BillyyAfEnchantingworkbenchfuck_4_0 ..\BillyysAdapted\BillyyAfEnchantingworkbenchfuck\BillyyAfEnchantingworkbenchfuck_4_0.hkx
+b -Tn BillyyAfEnchantingworkbenchfuck_5_0 ..\BillyysAdapted\BillyyAfEnchantingworkbenchfuck\BillyyAfEnchantingworkbenchfuck_5_0.hkx
+b -Tn BillyyAfGloryholeblowjob_1_0 ..\BillyysAdapted\BillyyAfGloryholeblowjob\BillyyAfGloryholeblowjob_1_0.hkx
+b -Tn BillyyAfGloryholeblowjob_2_0 ..\BillyysAdapted\BillyyAfGloryholeblowjob\BillyyAfGloryholeblowjob_2_0.hkx
+b -Tn BillyyAfGloryholeblowjob_3_0 ..\BillyysAdapted\BillyyAfGloryholeblowjob\BillyyAfGloryholeblowjob_3_0.hkx
+b -Tn BillyyAfGloryholeblowjob_4_0 ..\BillyysAdapted\BillyyAfGloryholeblowjob\BillyyAfGloryholeblowjob_4_0.hkx
+b -Tn BillyyAfGloryholeblowjob_5_0 ..\BillyysAdapted\BillyyAfGloryholeblowjob\BillyyAfGloryholeblowjob_5_0.hkx
+b -Tn BillyyAfGloryholefuck_1_0 ..\BillyysAdapted\BillyyAfGloryholefuck\BillyyAfGloryholefuck_1_0.hkx
+b -Tn BillyyAfGloryholefuck_2_0 ..\BillyysAdapted\BillyyAfGloryholefuck\BillyyAfGloryholefuck_2_0.hkx
+b -Tn BillyyAfGloryholefuck_3_0 ..\BillyysAdapted\BillyyAfGloryholefuck\BillyyAfGloryholefuck_3_0.hkx
+b -Tn BillyyAfGloryholefuck_4_0 ..\BillyysAdapted\BillyyAfGloryholefuck\BillyyAfGloryholefuck_4_0.hkx
+b -Tn BillyyAfGloryholefuck_5_0 ..\BillyysAdapted\BillyyAfGloryholefuck\BillyyAfGloryholefuck_5_0.hkx
+b -Tn BillyyAfGloryholestuckfuck_1_0 ..\BillyysAdapted\BillyyAfGloryholestuckfuck\BillyyAfGloryholestuckfuck_1_0.hkx
+b -Tn BillyyAfGloryholestuckfuck_2_0 ..\BillyysAdapted\BillyyAfGloryholestuckfuck\BillyyAfGloryholestuckfuck_2_0.hkx
+b -Tn BillyyAfGloryholestuckfuck_3_0 ..\BillyysAdapted\BillyyAfGloryholestuckfuck\BillyyAfGloryholestuckfuck_3_0.hkx
+b -Tn BillyyAfGloryholestuckfuck_4_0 ..\BillyysAdapted\BillyyAfGloryholestuckfuck\BillyyAfGloryholestuckfuck_4_0.hkx
+b -Tn BillyyAfGloryholestuckfuck_5_0 ..\BillyysAdapted\BillyyAfGloryholestuckfuck\BillyyAfGloryholestuckfuck_5_0.hkx
+b -o BillyyAf3pgloryholespitroast_1_2 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_1_2.hkx AOGHShack
+b -o BillyyAf3pgloryholespitroast_2_2 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_2_2.hkx AOGHShack
+b -o BillyyAf3pgloryholespitroast_3_2 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_3_2.hkx AOGHShack
+b -o BillyyAf3pgloryholespitroast_4_2 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_4_2.hkx AOGHShack
+b -o BillyyAf3pgloryholespitroast_5_2 ..\BillyysAdapted\BillyyAf3pgloryholespitroast\BillyyAf3pgloryholespitroast_5_2.hkx AOGHShack
 b -o BillyyAfAlchemyworkbenchfuck_1_0 ..\BillyysAdapted\BillyyAfAlchemyworkbenchfuck\BillyyAfAlchemyworkbenchfuck_1_0.hkx AOStamPotionB
 b -o BillyyAfAlchemyworkbenchfuck_2_0 ..\BillyysAdapted\BillyyAfAlchemyworkbenchfuck\BillyyAfAlchemyworkbenchfuck_2_0.hkx AOStamPotionB
 b -o BillyyAfAlchemyworkbenchfuck_3_0 ..\BillyysAdapted\BillyyAfAlchemyworkbenchfuck\BillyyAfAlchemyworkbenchfuck_3_0.hkx AOStamPotionB
@@ -35,11 +55,6 @@ b -o BillyyAfEnchantingworkbenchfuck_2_1 ..\BillyysAdapted\BillyyAfEnchantingwor
 b -o BillyyAfEnchantingworkbenchfuck_3_1 ..\BillyysAdapted\BillyyAfEnchantingworkbenchfuck\BillyyAfEnchantingworkbenchfuck_3_1.hkx AOPetSGB
 b -o BillyyAfEnchantingworkbenchfuck_4_1 ..\BillyysAdapted\BillyyAfEnchantingworkbenchfuck\BillyyAfEnchantingworkbenchfuck_4_1.hkx AOPetSGB
 b -o BillyyAfEnchantingworkbenchfuck_5_1 ..\BillyysAdapted\BillyyAfEnchantingworkbenchfuck\BillyyAfEnchantingworkbenchfuck_5_1.hkx AOPetSGB
-b -Tn BillyyAfEnchantingworkbenchfuck_1_0 ..\BillyysAdapted\BillyyAfEnchantingworkbenchfuck\BillyyAfEnchantingworkbenchfuck_1_0.hkx
-b -Tn BillyyAfEnchantingworkbenchfuck_2_0 ..\BillyysAdapted\BillyyAfEnchantingworkbenchfuck\BillyyAfEnchantingworkbenchfuck_2_0.hkx
-b -Tn BillyyAfEnchantingworkbenchfuck_3_0 ..\BillyysAdapted\BillyyAfEnchantingworkbenchfuck\BillyyAfEnchantingworkbenchfuck_3_0.hkx
-b -Tn BillyyAfEnchantingworkbenchfuck_4_0 ..\BillyysAdapted\BillyyAfEnchantingworkbenchfuck\BillyyAfEnchantingworkbenchfuck_4_0.hkx
-b -Tn BillyyAfEnchantingworkbenchfuck_5_0 ..\BillyysAdapted\BillyyAfEnchantingworkbenchfuck\BillyyAfEnchantingworkbenchfuck_5_0.hkx
 b -o BillyyAfFurotub1_1_0 ..\BillyysAdapted\BillyyAfFurotub1\BillyyAfFurotub1_1_0.hkx AOFuroTubTentacle01 AOFuroTubTentacle01A AOFuroTubTentacles
 b -o BillyyAfFurotub1_2_0 ..\BillyysAdapted\BillyyAfFurotub1\BillyyAfFurotub1_2_0.hkx AOFuroTubTentacle01 AOFuroTubTentacle01A AOFuroTubTentacles
 b -o BillyyAfFurotub1_3_0 ..\BillyysAdapted\BillyyAfFurotub1\BillyyAfFurotub1_3_0.hkx AOFuroTubTentacle01 AOFuroTubTentacle01A AOFuroTubTentacles
@@ -55,28 +70,13 @@ b -o BillyyAfGloryholeblowjob_2_1 ..\BillyysAdapted\BillyyAfGloryholeblowjob\Bil
 b -o BillyyAfGloryholeblowjob_3_1 ..\BillyysAdapted\BillyyAfGloryholeblowjob\BillyyAfGloryholeblowjob_3_1.hkx AOGHShack
 b -o BillyyAfGloryholeblowjob_4_1 ..\BillyysAdapted\BillyyAfGloryholeblowjob\BillyyAfGloryholeblowjob_4_1.hkx AOGHShack
 b -o BillyyAfGloryholeblowjob_5_1 ..\BillyysAdapted\BillyyAfGloryholeblowjob\BillyyAfGloryholeblowjob_5_1.hkx AOGHShack
-b -Tn BillyyAfGloryholeblowjob_1_0 ..\BillyysAdapted\BillyyAfGloryholeblowjob\BillyyAfGloryholeblowjob_1_0.hkx
-b -Tn BillyyAfGloryholeblowjob_2_0 ..\BillyysAdapted\BillyyAfGloryholeblowjob\BillyyAfGloryholeblowjob_2_0.hkx
-b -Tn BillyyAfGloryholeblowjob_3_0 ..\BillyysAdapted\BillyyAfGloryholeblowjob\BillyyAfGloryholeblowjob_3_0.hkx
-b -Tn BillyyAfGloryholeblowjob_4_0 ..\BillyysAdapted\BillyyAfGloryholeblowjob\BillyyAfGloryholeblowjob_4_0.hkx
-b -Tn BillyyAfGloryholeblowjob_5_0 ..\BillyysAdapted\BillyyAfGloryholeblowjob\BillyyAfGloryholeblowjob_5_0.hkx
 b -o BillyyAfGloryholefuck_1_1 ..\BillyysAdapted\BillyyAfGloryholefuck\BillyyAfGloryholefuck_1_1.hkx AOGHShack
 b -o BillyyAfGloryholefuck_2_1 ..\BillyysAdapted\BillyyAfGloryholefuck\BillyyAfGloryholefuck_2_1.hkx AOGHShack
 b -o BillyyAfGloryholefuck_3_1 ..\BillyysAdapted\BillyyAfGloryholefuck\BillyyAfGloryholefuck_3_1.hkx AOGHShack
 b -o BillyyAfGloryholefuck_4_1 ..\BillyysAdapted\BillyyAfGloryholefuck\BillyyAfGloryholefuck_4_1.hkx AOGHShack
 b -o BillyyAfGloryholefuck_5_1 ..\BillyysAdapted\BillyyAfGloryholefuck\BillyyAfGloryholefuck_5_1.hkx AOGHShack
-b -Tn BillyyAfGloryholefuck_1_0 ..\BillyysAdapted\BillyyAfGloryholefuck\BillyyAfGloryholefuck_1_0.hkx
-b -Tn BillyyAfGloryholefuck_2_0 ..\BillyysAdapted\BillyyAfGloryholefuck\BillyyAfGloryholefuck_2_0.hkx
-b -Tn BillyyAfGloryholefuck_3_0 ..\BillyysAdapted\BillyyAfGloryholefuck\BillyyAfGloryholefuck_3_0.hkx
-b -Tn BillyyAfGloryholefuck_4_0 ..\BillyysAdapted\BillyyAfGloryholefuck\BillyyAfGloryholefuck_4_0.hkx
-b -Tn BillyyAfGloryholefuck_5_0 ..\BillyysAdapted\BillyyAfGloryholefuck\BillyyAfGloryholefuck_5_0.hkx
 b -o BillyyAfGloryholestuckfuck_1_1 ..\BillyysAdapted\BillyyAfGloryholestuckfuck\BillyyAfGloryholestuckfuck_1_1.hkx AOGHShack
 b -o BillyyAfGloryholestuckfuck_2_1 ..\BillyysAdapted\BillyyAfGloryholestuckfuck\BillyyAfGloryholestuckfuck_2_1.hkx AOGHShack
 b -o BillyyAfGloryholestuckfuck_3_1 ..\BillyysAdapted\BillyyAfGloryholestuckfuck\BillyyAfGloryholestuckfuck_3_1.hkx AOGHShack
 b -o BillyyAfGloryholestuckfuck_4_1 ..\BillyysAdapted\BillyyAfGloryholestuckfuck\BillyyAfGloryholestuckfuck_4_1.hkx AOGHShack
 b -o BillyyAfGloryholestuckfuck_5_1 ..\BillyysAdapted\BillyyAfGloryholestuckfuck\BillyyAfGloryholestuckfuck_5_1.hkx AOGHShack
-b -Tn BillyyAfGloryholestuckfuck_1_0 ..\BillyysAdapted\BillyyAfGloryholestuckfuck\BillyyAfGloryholestuckfuck_1_0.hkx
-b -Tn BillyyAfGloryholestuckfuck_2_0 ..\BillyysAdapted\BillyyAfGloryholestuckfuck\BillyyAfGloryholestuckfuck_2_0.hkx
-b -Tn BillyyAfGloryholestuckfuck_3_0 ..\BillyysAdapted\BillyyAfGloryholestuckfuck\BillyyAfGloryholestuckfuck_3_0.hkx
-b -Tn BillyyAfGloryholestuckfuck_4_0 ..\BillyysAdapted\BillyyAfGloryholestuckfuck\BillyyAfGloryholestuckfuck_4_0.hkx
-b -Tn BillyyAfGloryholestuckfuck_5_0 ..\BillyysAdapted\BillyyAfGloryholestuckfuck\BillyyAfGloryholestuckfuck_5_0.hkx

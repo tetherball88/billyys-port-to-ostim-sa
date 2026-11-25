@@ -81,7 +81,7 @@
         },
         {
             "type": "pattinghead",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {

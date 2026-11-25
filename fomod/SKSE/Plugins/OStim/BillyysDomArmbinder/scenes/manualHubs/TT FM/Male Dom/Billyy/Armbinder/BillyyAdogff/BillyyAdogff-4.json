@@ -32,7 +32,10 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback"
-            ]
+            ],
+            "autoTransitions": {
+                "climax": "BillyyAdogff-5"
+            }
         },
         {
             "intendedSex": "female",

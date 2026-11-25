@@ -1,7 +1,7 @@
 {
     "name": "Billyy 4p FFMM Doggy 69",
     "modpack": "Billyy",
-    "length": 2,
+    "length": 8.333333,
     "destination": "Billyy4pffmmdoggy69-6",
     "speeds": [
         {
@@ -75,5 +75,8 @@
             "type": "holdingchin"
         }
     ],
-    "tags": []
+    "tags": [
+        "butterfly",
+        "doggystyle"
+    ]
 }

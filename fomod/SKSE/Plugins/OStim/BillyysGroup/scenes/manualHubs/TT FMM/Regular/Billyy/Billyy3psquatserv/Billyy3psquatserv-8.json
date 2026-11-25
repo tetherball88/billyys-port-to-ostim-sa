@@ -1,7 +1,7 @@
 {
     "name": "Billyy 3p MMF Squatting Service",
     "modpack": "Billyy",
-    "length": 2,
+    "length": 8,
     "destination": "Billyy3psquatserv-9",
     "speeds": [
         {
@@ -15,7 +15,10 @@
             "feetOnGround": false,
             "tags": [
                 "standing"
-            ]
+            ],
+            "autoTransitions": {
+                "climax": "Billyy3psquatserv-9"
+            }
         },
         {
             "intendedSex": "male",

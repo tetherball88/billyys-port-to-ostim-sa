@@ -104,6 +104,11 @@
             "actor": 2,
             "target": 3,
             "type": "holdingthigh"
+        },
+        {
+            "actor": 3,
+            "target": 2,
+            "type": "mounting"
         }
     ],
     "tags": [

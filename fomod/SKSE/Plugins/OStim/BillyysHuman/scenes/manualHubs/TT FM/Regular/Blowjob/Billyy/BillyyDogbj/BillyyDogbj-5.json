@@ -36,8 +36,8 @@
         },
         {
             "type": "holdinghead",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

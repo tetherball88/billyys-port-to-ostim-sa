@@ -42,8 +42,7 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "suspended",
-                "spreadlegs"
+                "suspended"
             ],
             "autoTransitions": {
                 "climax": "BillyyGallpohHolding-5"

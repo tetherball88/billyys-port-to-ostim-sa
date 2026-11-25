@@ -1,3 +1,9 @@
+b -Tn BillyyBsolof1_1_0 ..\BillyysSoloF\BillyyBsolof1\BillyyBsolof1_1_0.hkx
+b -Tn BillyyBsolof1_2_0 ..\BillyysSoloF\BillyyBsolof1\BillyyBsolof1_2_0.hkx
+b -Tn BillyyBsolof1_3_0 ..\BillyysSoloF\BillyyBsolof1\BillyyBsolof1_3_0.hkx
+b -Tn BillyyBsolof1_4_0 ..\BillyysSoloF\BillyyBsolof1\BillyyBsolof1_4_0.hkx
+b -Tn BillyyBsolof1_5_0 ..\BillyysSoloF\BillyyBsolof1\BillyyBsolof1_5_0.hkx
+b -Tn BillyyBsolof1_6_0 ..\BillyysSoloF\BillyyBsolof1\BillyyBsolof1_6_0.hkx
 b -Tn BillyyFmast1_1_0 ..\BillyysSoloF\BillyyFmast1\BillyyFmast1_1_0.hkx
 b -Tn BillyyFmast1_2_0 ..\BillyysSoloF\BillyyFmast1\BillyyFmast1_2_0.hkx
 b -Tn BillyyFmast1_3_0 ..\BillyysSoloF\BillyyFmast1\BillyyFmast1_3_0.hkx
@@ -29,9 +35,3 @@ b -o BillyyFmaststaff_3_0 ..\BillyysSoloF\BillyyFmaststaff\BillyyFmaststaff_3_0.
 b -o BillyyFmaststaff_4_0 ..\BillyysSoloF\BillyyFmaststaff\BillyyFmaststaff_4_0.hkx AO_BStaff2 AOMBallMNodeR AO_BMCsA
 b -o BillyyFmaststaff_5_0 ..\BillyysSoloF\BillyyFmaststaff\BillyyFmaststaff_5_0.hkx AO_BStaff2 AO_BMCsA
 b -o BillyyFmaststaff_6_0 ..\BillyysSoloF\BillyyFmaststaff\BillyyFmaststaff_6_0.hkx AO_BStaff2 AO_BMCsA
-b -Tn BillyyBsolof1_1_0 ..\BillyysSoloF\BillyyBsolof1\BillyyBsolof1_1_0.hkx
-b -Tn BillyyBsolof1_2_0 ..\BillyysSoloF\BillyyBsolof1\BillyyBsolof1_2_0.hkx
-b -Tn BillyyBsolof1_3_0 ..\BillyysSoloF\BillyyBsolof1\BillyyBsolof1_3_0.hkx
-b -Tn BillyyBsolof1_4_0 ..\BillyysSoloF\BillyyBsolof1\BillyyBsolof1_4_0.hkx
-b -Tn BillyyBsolof1_5_0 ..\BillyysSoloF\BillyyBsolof1\BillyyBsolof1_5_0.hkx
-b -Tn BillyyBsolof1_6_0 ..\BillyysSoloF\BillyyBsolof1\BillyyBsolof1_6_0.hkx

@@ -1,0 +1,48 @@
+{
+    "name": "Billyy Armbinder Missionary Anal",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyAmissa-4",
+    "speeds": [
+        {
+            "animation": "BillyyAmissa_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": -5,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "spreadlegs",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "analsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghip"
+        }
+    ],
+    "tags": [
+        "butterfly"
+    ]
+}
