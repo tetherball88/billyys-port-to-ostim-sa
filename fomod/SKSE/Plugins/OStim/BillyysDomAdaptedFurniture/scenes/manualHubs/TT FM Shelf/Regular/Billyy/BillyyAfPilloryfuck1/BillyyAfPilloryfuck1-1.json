@@ -54,7 +54,7 @@
         "doggystyle"
     ],
     "furniture": "shelf",
-    "offset": {
+    "hkxOffset": {
         "y": -12
     }
 }

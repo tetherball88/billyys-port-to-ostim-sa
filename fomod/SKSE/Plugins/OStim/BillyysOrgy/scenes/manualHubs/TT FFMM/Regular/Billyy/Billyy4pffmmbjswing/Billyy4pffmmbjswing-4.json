@@ -58,7 +58,7 @@
             "tags": [
                 "kneeling"
             ],
-            "offset": {
+            "hkxOffset": {
                 "z": -3
             }
         }
@@ -92,6 +92,5 @@
     ],
     "tags": [
         "billyy"
-    ],
-    "offset": {}
+    ]
 }

@@ -62,7 +62,7 @@
         "dom"
     ],
     "furniture": "wall",
-    "offset": {
+    "hkxOffset": {
         "y": 20
     }
 }

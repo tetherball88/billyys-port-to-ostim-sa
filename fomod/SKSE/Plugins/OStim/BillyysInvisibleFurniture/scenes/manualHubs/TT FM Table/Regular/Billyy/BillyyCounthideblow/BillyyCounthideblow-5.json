@@ -50,7 +50,7 @@
         "standing"
     ],
     "furniture": "table",
-    "offset": {
+    "hkxOffset": {
         "z": -7
     }
 }

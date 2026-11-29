@@ -60,7 +60,7 @@
         "bodyguard"
     ],
     "furniture": "table",
-    "offset": {
+    "hkxOffset": {
         "z": -12
     }
 }

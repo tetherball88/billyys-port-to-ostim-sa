@@ -59,7 +59,7 @@
         "carry"
     ],
     "furniture": "table",
-    "offset": {
+    "hkxOffset": {
         "z": -12
     }
 }

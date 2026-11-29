@@ -53,8 +53,8 @@
         "butterfly"
     ],
     "furniture": "chair",
-    "offset": {
-        "r": 180,
-        "y": 33
+    "hkxOffset": {
+        "y": 33,
+        "r": 180
     }
 }

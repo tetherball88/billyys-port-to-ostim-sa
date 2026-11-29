@@ -50,9 +50,9 @@
         "missionary"
     ],
     "furniture": "bed",
-    "offset": {
-        "r": -90,
+    "hkxOffset": {
         "x": 90,
-        "z": -45
+        "z": -45,
+        "r": -90
     }
 }

@@ -45,8 +45,8 @@
         "carry"
     ],
     "furniture": "wall",
-    "offset": {
-        "r": 180,
-        "y": 7
+    "hkxOffset": {
+        "y": 7,
+        "r": 180
     }
 }
