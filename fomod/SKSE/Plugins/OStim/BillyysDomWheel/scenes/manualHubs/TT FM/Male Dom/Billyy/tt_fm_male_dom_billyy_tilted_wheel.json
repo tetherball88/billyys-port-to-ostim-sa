@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_male_dom_billyy",
             "description": "Tilted Wheel",
-            "icon": "OStim/symbols/placeholder"
+            "icon": "OIconForge/hubs/tilted_wheel"
         },
         {
             "destination": "tt_fm_male_dom_billyy",

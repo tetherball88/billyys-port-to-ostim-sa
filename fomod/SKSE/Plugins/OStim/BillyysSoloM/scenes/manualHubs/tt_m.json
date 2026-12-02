@@ -11,13 +11,13 @@
         {
             "origin": "OStim1PStandingM",
             "description": "TT M",
-            "icon": "OStim/tt_pack",
+            "icon": "OIconForge/hubs/tt_pack",
             "priority": 0
         },
         {
             "origin": "OStim1PSittingM",
             "description": "TT M",
-            "icon": "OStim/tt_pack",
+            "icon": "OIconForge/hubs/tt_pack",
             "priority": 0
         },
         {

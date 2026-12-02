@@ -11,7 +11,7 @@
         {
             "origin": "tt_ff",
             "description": "Dom",
-            "icon": "OStim/detail/holdinghead_ff"
+            "icon": "OIconForge/hubs/dom"
         },
         {
             "destination": "tt_ff",

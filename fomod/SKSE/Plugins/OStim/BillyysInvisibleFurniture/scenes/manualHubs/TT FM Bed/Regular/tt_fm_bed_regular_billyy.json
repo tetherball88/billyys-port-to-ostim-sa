@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_bed_regular",
             "description": "Billyy",
-            "icon": "OStim/billyy_pack"
+            "icon": "OIconForge/hubs/billyy"
         },
         {
             "destination": "tt_fm_bed_regular",
