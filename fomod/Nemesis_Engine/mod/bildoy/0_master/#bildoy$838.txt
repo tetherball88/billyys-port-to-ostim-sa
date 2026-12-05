@@ -1,0 +1,13 @@
+		<hkobject name="#bildoy$838" class="hkbStateMachineStateInfo" signature="0xed7f9d0">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="listeners" numelements="0"></hkparam>
+			<hkparam name="enterNotifyEvents">#bildoy$842</hkparam>
+			<hkparam name="exitNotifyEvents">#bildoy$843</hkparam>
+			<hkparam name="transitions">null</hkparam>
+			<hkparam name="generator">#bildoy$839</hkparam>
+			<hkparam name="name">BillyysDomYoke_Anim204</hkparam>
+			<hkparam name="stateId">204</hkparam>
+			<hkparam name="probability">1.000000</hkparam>
+			<hkparam name="enable">true</hkparam>
+		</hkobject>
+

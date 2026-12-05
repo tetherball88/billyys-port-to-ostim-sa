@@ -1,0 +1,4 @@
+		<hkobject name="#bilgro$2086" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AO_BGoblet_Fill1</hkparam>
+		</hkobject>
+

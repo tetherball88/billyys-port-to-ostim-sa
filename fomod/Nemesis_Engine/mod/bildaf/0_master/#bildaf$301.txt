@@ -1,0 +1,65 @@
+		<hkobject name="#bildaf$301" class="hkbStateMachineEventPropertyArray" signature="0xb07b4388">
+			<hkparam name="events" numelements="12">
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#bildaf$295</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#bildaf$295</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#bildaf$296</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#bildaf$296</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#bildaf$297</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#bildaf$297</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#bildaf$298</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#bildaf$298</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#bildaf$299</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#bildaf$299</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#bildaf$300</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#bildaf$300</hkparam>
+				</hkobject>
+
+			</hkparam>
+		</hkobject>
+

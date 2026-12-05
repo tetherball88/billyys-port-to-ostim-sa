@@ -1,0 +1,27 @@
+		<hkobject name="#bilsfu$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">BillyysSpawnedFurniture_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="82">
+				#bilsfu$4 #bilsfu$10 #bilsfu$13 #bilsfu$16 #bilsfu$19 #bilsfu$22 #bilsfu$25 #bilsfu$28 #bilsfu$31 #bilsfu$34 #bilsfu$37 #bilsfu$40 #bilsfu$43 #bilsfu$46 #bilsfu$49 #bilsfu$52 #bilsfu$55 #bilsfu$58 #bilsfu$61 #bilsfu$64 #bilsfu$67 #bilsfu$70 #bilsfu$73 #bilsfu$76 #bilsfu$79 #bilsfu$82 #bilsfu$85 #bilsfu$88 #bilsfu$91 #bilsfu$94 #bilsfu$97 #bilsfu$103 #bilsfu$109 #bilsfu$115 #bilsfu$121 #bilsfu$127 #bilsfu$133 #bilsfu$139 #bilsfu$145 #bilsfu$151 #bilsfu$157 #bilsfu$163 #bilsfu$169 #bilsfu$175 #bilsfu$181 #bilsfu$187 #bilsfu$193 #bilsfu$199 #bilsfu$206 #bilsfu$213 #bilsfu$220 #bilsfu$227 #bilsfu$234 #bilsfu$241 #bilsfu$248 #bilsfu$255 #bilsfu$262 #bilsfu$269 #bilsfu$277 #bilsfu$285 #bilsfu$293 #bilsfu$301 #bilsfu$309 #bilsfu$317 #bilsfu$325 #bilsfu$333 #bilsfu$341 #bilsfu$349 #bilsfu$355 #bilsfu$361 #bilsfu$367 #bilsfu$373 #bilsfu$379 #bilsfu$385 #bilsfu$391 #bilsfu$397 #bilsfu$403 #bilsfu$409 #bilsfu$415 #bilsfu$421 #bilsfu$427 #bilsfu$433
+			</hkparam>
+			<hkparam name="wildcardTransitions">#bilsfu$439</hkparam>
+		</hkobject>
+

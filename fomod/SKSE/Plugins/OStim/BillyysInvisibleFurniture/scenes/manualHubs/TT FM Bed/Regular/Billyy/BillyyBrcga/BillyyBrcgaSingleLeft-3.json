@@ -1,0 +1,82 @@
+{
+    "name": "Billyy Bed Reverse Cowgirl Anal",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyBrcgaSingleLeft-4",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "BillyyBrcgaSingleLeft-2",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "BillyyBrcgaSingleRight-3",
+            "description": "Switch Bed Side",
+            "icon": "OStim/symbols/switch"
+        },
+        {
+            "destination": "tt_fm_bed_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyBrcga_3"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "lyingback"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 2
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "squatting",
+                "facingaway"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "analsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingbody"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdingarm"
+        }
+    ],
+    "tags": [
+        "reversecowgirl"
+    ],
+    "furniture": "singlebed",
+    "offset": {
+        "x": 22
+    },
+    "scaleOffsetWithFurniture": true,
+    "hkxOffset": {
+        "x": 47,
+        "z": -45,
+        "r": -90
+    }
+}

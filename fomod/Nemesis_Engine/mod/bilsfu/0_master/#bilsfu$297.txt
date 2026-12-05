@@ -1,0 +1,4 @@
+		<hkobject name="#bilsfu$297" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOFuroTubTentacle01A</hkparam>
+		</hkobject>
+

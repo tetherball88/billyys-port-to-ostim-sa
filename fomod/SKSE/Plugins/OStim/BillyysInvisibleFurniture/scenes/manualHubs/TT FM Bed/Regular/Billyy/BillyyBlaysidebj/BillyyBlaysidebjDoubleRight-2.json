@@ -1,0 +1,71 @@
+{
+    "name": "Billyy Bed Laying Side Blowjob",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyBlaysidebjDoubleRight-3",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "BillyyBlaysidebjDoubleRight-1",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "BillyyBlaysidebjDoubleLeft-2",
+            "description": "Switch Bed Side",
+            "icon": "OStim/symbols/switch"
+        },
+        {
+            "destination": "tt_fm_bed_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyBlaysidebj_2"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "sitting"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 6
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "kneeling",
+                "bendover"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "blowjob"
+        }
+    ],
+    "tags": [],
+    "furniture": "doublebed",
+    "offset": {
+        "x": -48,
+        "r": 180
+    },
+    "scaleOffsetWithFurniture": true,
+    "hkxOffset": {
+        "x": 47,
+        "z": -45,
+        "r": -90
+    }
+}

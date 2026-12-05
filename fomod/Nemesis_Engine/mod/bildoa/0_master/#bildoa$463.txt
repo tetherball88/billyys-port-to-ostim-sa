@@ -1,0 +1,13 @@
+		<hkobject name="#bildoa$463" class="hkbStateMachineStateInfo" signature="0xed7f9d0">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="listeners" numelements="0"></hkparam>
+			<hkparam name="enterNotifyEvents">#bildoa$467</hkparam>
+			<hkparam name="exitNotifyEvents">#bildoa$468</hkparam>
+			<hkparam name="transitions">null</hkparam>
+			<hkparam name="generator">#bildoa$464</hkparam>
+			<hkparam name="name">BillyysDomArmbinder_Anim124</hkparam>
+			<hkparam name="stateId">124</hkparam>
+			<hkparam name="probability">1.000000</hkparam>
+			<hkparam name="enable">true</hkparam>
+		</hkobject>
+

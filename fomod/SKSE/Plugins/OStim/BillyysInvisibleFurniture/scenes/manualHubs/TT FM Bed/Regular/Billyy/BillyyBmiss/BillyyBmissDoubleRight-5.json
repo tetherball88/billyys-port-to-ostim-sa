@@ -1,0 +1,64 @@
+{
+    "name": "Billyy Bed Missionary",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyBmissDoubleRight-4",
+    "speeds": [
+        {
+            "animation": "BillyyBmiss_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "climaxing"
+            ],
+            "feetOnGround": true,
+            "intendedSex": "male",
+            "sosBend": 0
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghand"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "leglocking"
+        }
+    ],
+    "tags": [
+        "romantic",
+        "missionary"
+    ],
+    "furniture": "doublebed",
+    "offset": {
+        "x": -48,
+        "r": 180
+    },
+    "scaleOffsetWithFurniture": true,
+    "hkxOffset": {
+        "x": 47,
+        "z": -45,
+        "r": -90
+    }
+}

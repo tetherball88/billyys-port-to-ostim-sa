@@ -1,0 +1,13 @@
+		<hkobject name="#billes$1601" class="hkbStateMachineStateInfo" signature="0xed7f9d0">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="listeners" numelements="0"></hkparam>
+			<hkparam name="enterNotifyEvents">#billes$1605</hkparam>
+			<hkparam name="exitNotifyEvents">#billes$1606</hkparam>
+			<hkparam name="transitions">null</hkparam>
+			<hkparam name="generator">#billes$1602</hkparam>
+			<hkparam name="name">BillyysLesbian_Anim465</hkparam>
+			<hkparam name="stateId">465</hkparam>
+			<hkparam name="probability">1.000000</hkparam>
+			<hkparam name="enable">true</hkparam>
+		</hkobject>
+

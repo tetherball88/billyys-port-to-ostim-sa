@@ -1,0 +1,78 @@
+{
+    "name": "Billyy Bed Sideways",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyBsideDoubleRight-4",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "BillyyBsideDoubleRight-2",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "BillyyBsideDoubleLeft-3",
+            "description": "Switch Bed Side",
+            "icon": "OStim/symbols/switch"
+        },
+        {
+            "destination": "tt_fm_bed_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyBside_3"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 0
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "lyingside",
+                "spreadlegs"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingthigh"
+        }
+    ],
+    "tags": [
+        "pretzel"
+    ],
+    "furniture": "doublebed",
+    "offset": {
+        "x": -48,
+        "r": 180
+    },
+    "scaleOffsetWithFurniture": true,
+    "hkxOffset": {
+        "x": 47,
+        "z": -45,
+        "r": -90
+    }
+}

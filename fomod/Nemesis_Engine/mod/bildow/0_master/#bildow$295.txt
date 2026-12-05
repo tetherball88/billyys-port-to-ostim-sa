@@ -1,0 +1,4 @@
+		<hkobject name="#bildow$295" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOTheWheel03</hkparam>
+		</hkobject>
+

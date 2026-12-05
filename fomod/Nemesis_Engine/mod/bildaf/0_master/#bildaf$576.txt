@@ -1,0 +1,4 @@
+		<hkobject name="#bildaf$576" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AO_BGPole</hkparam>
+		</hkobject>
+

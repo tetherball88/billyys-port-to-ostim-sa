@@ -1,0 +1,8 @@
+		<hkobject name="#bilsof$5" class="hkbModifierGenerator" signature="0x1f81fae6">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">1</hkparam>
+			<hkparam name="name">BillyysSoloF_Modifier8</hkparam>
+			<hkparam name="modifier">#bilsof$8</hkparam>
+			<hkparam name="generator">#bilsof$1</hkparam>
+		</hkobject>
+

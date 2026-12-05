@@ -1,0 +1,4 @@
+		<hkobject name="#bildaf$588" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AO_BGPSChain2</hkparam>
+		</hkobject>
+

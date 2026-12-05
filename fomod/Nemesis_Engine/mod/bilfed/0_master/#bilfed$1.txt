@@ -1,0 +1,27 @@
+		<hkobject name="#bilfed$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">BillyysFemDom_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="42">
+				#bilfed$4 #bilfed$10 #bilfed$13 #bilfed$16 #bilfed$19 #bilfed$22 #bilfed$25 #bilfed$28 #bilfed$31 #bilfed$34 #bilfed$37 #bilfed$40 #bilfed$43 #bilfed$46 #bilfed$49 #bilfed$52 #bilfed$55 #bilfed$58 #bilfed$61 #bilfed$64 #bilfed$67 #bilfed$70 #bilfed$73 #bilfed$76 #bilfed$79 #bilfed$82 #bilfed$85 #bilfed$88 #bilfed$91 #bilfed$94 #bilfed$97 #bilfed$100 #bilfed$103 #bilfed$106 #bilfed$109 #bilfed$112 #bilfed$115 #bilfed$118 #bilfed$121 #bilfed$124 #bilfed$127 #bilfed$130
+			</hkparam>
+			<hkparam name="wildcardTransitions">#bilfed$133</hkparam>
+		</hkobject>
+

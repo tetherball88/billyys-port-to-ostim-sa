@@ -1,0 +1,4 @@
+		<hkobject name="#bilsom$91" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOMugB</hkparam>
+		</hkobject>
+

@@ -1,0 +1,27 @@
+		<hkobject name="#bilsof$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">BillyysSoloF_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="37">
+				#bilsof$4 #bilsof$10 #bilsof$13 #bilsof$16 #bilsof$19 #bilsof$22 #bilsof$25 #bilsof$28 #bilsof$31 #bilsof$34 #bilsof$37 #bilsof$40 #bilsof$43 #bilsof$46 #bilsof$49 #bilsof$52 #bilsof$55 #bilsof$58 #bilsof$61 #bilsof$64 #bilsof$67 #bilsof$70 #bilsof$73 #bilsof$76 #bilsof$79 #bilsof$82 #bilsof$85 #bilsof$88 #bilsof$91 #bilsof$94 #bilsof$97 #bilsof$100 #bilsof$106 #bilsof$112 #bilsof$120 #bilsof$128 #bilsof$135
+			</hkparam>
+			<hkparam name="wildcardTransitions">#bilsof$142</hkparam>
+		</hkobject>
+

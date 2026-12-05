@@ -1,0 +1,4 @@
+		<hkobject name="#bilsfu$136" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOAWB</hkparam>
+		</hkobject>
+

@@ -1,0 +1,4 @@
+		<hkobject name="#bilafu$124" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOGHShack</hkparam>
+		</hkobject>
+

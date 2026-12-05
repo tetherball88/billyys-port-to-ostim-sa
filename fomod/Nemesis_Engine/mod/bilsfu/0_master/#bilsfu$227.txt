@@ -1,0 +1,13 @@
+		<hkobject name="#bilsfu$227" class="hkbStateMachineStateInfo" signature="0xed7f9d0">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="listeners" numelements="0"></hkparam>
+			<hkparam name="enterNotifyEvents">#bilsfu$232</hkparam>
+			<hkparam name="exitNotifyEvents">#bilsfu$233</hkparam>
+			<hkparam name="transitions">null</hkparam>
+			<hkparam name="generator">#bilsfu$228</hkparam>
+			<hkparam name="name">BillyysSpawnedFurniture_Anim51</hkparam>
+			<hkparam name="stateId">51</hkparam>
+			<hkparam name="probability">1.000000</hkparam>
+			<hkparam name="enable">true</hkparam>
+		</hkobject>
+

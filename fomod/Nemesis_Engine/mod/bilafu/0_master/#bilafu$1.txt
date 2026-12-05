@@ -1,0 +1,27 @@
+		<hkobject name="#bilafu$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">BillyysAdapted_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="82">
+				#bilafu$4 #bilafu$10 #bilafu$13 #bilafu$16 #bilafu$19 #bilafu$22 #bilafu$25 #bilafu$28 #bilafu$31 #bilafu$34 #bilafu$37 #bilafu$40 #bilafu$43 #bilafu$46 #bilafu$49 #bilafu$52 #bilafu$55 #bilafu$58 #bilafu$61 #bilafu$64 #bilafu$67 #bilafu$70 #bilafu$73 #bilafu$76 #bilafu$79 #bilafu$82 #bilafu$85 #bilafu$88 #bilafu$91 #bilafu$94 #bilafu$97 #bilafu$100 #bilafu$103 #bilafu$106 #bilafu$109 #bilafu$112 #bilafu$115 #bilafu$121 #bilafu$127 #bilafu$133 #bilafu$139 #bilafu$145 #bilafu$151 #bilafu$157 #bilafu$163 #bilafu$169 #bilafu$175 #bilafu$181 #bilafu$187 #bilafu$193 #bilafu$199 #bilafu$205 #bilafu$211 #bilafu$217 #bilafu$223 #bilafu$229 #bilafu$235 #bilafu$241 #bilafu$249 #bilafu$257 #bilafu$265 #bilafu$273 #bilafu$281 #bilafu$289 #bilafu$297 #bilafu$305 #bilafu$313 #bilafu$321 #bilafu$327 #bilafu$333 #bilafu$339 #bilafu$345 #bilafu$351 #bilafu$357 #bilafu$363 #bilafu$369 #bilafu$375 #bilafu$381 #bilafu$387 #bilafu$393 #bilafu$399 #bilafu$405
+			</hkparam>
+			<hkparam name="wildcardTransitions">#bilafu$411</hkparam>
+		</hkobject>
+

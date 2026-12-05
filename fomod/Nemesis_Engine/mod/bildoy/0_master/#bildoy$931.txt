@@ -1,0 +1,4 @@
+		<hkobject name="#bildoy$931" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOYokeIron</hkparam>
+		</hkobject>
+

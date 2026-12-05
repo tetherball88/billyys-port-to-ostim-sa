@@ -1,0 +1,4 @@
+		<hkobject name="#bildoa$502" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AO_BArmbinder</hkparam>
+		</hkobject>
+

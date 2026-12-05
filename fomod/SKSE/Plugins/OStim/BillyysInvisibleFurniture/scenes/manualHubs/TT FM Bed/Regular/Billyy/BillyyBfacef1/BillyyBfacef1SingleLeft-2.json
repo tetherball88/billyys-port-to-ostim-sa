@@ -1,0 +1,70 @@
+{
+    "name": "Billyy Bed FaceFuck",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyBfacef1SingleLeft-3",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "BillyyBfacef1SingleLeft-1",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "BillyyBfacef1SingleRight-2",
+            "description": "Switch Bed Side",
+            "icon": "OStim/symbols/switch"
+        },
+        {
+            "destination": "tt_fm_bed_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyBfacef1_2"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true,
+            "intendedSex": "male",
+            "sosBend": 2
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "lyingback"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "performer": 0,
+            "type": "blowjob"
+        }
+    ],
+    "tags": [],
+    "furniture": "singlebed",
+    "offset": {
+        "x": 22
+    },
+    "scaleOffsetWithFurniture": true,
+    "hkxOffset": {
+        "x": 47,
+        "z": -45,
+        "r": -90
+    }
+}

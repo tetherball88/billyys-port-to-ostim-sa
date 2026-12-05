@@ -1,0 +1,4 @@
+		<hkobject name="#bildoc$1233" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AORL</hkparam>
+		</hkobject>
+

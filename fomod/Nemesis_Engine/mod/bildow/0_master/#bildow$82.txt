@@ -1,0 +1,13 @@
+		<hkobject name="#bildow$82" class="hkbStateMachineStateInfo" signature="0xed7f9d0">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="listeners" numelements="0"></hkparam>
+			<hkparam name="enterNotifyEvents">#bildow$90</hkparam>
+			<hkparam name="exitNotifyEvents">#bildow$91</hkparam>
+			<hkparam name="transitions">null</hkparam>
+			<hkparam name="generator">#bildow$83</hkparam>
+			<hkparam name="name">BillyysDomWheel_Anim25</hkparam>
+			<hkparam name="stateId">25</hkparam>
+			<hkparam name="probability">1.000000</hkparam>
+			<hkparam name="enable">true</hkparam>
+		</hkobject>
+

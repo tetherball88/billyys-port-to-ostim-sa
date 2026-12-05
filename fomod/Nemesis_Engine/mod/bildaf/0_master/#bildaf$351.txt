@@ -1,0 +1,4 @@
+		<hkobject name="#bildaf$351" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AO_BGUDChain</hkparam>
+		</hkobject>
+

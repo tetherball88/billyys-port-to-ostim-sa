@@ -1,0 +1,73 @@
+{
+    "name": "Billyy Bed Boobjob",
+    "modpack": "Billyy",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "BillyyBboobjDoubleLeft-5",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "BillyyBboobjDoubleLeft-3",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "BillyyBboobjDoubleRight-4",
+            "description": "Switch Bed Side",
+            "icon": "OStim/symbols/switch"
+        },
+        {
+            "destination": "tt_fm_bed_regular_billyy",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "BillyyBboobj_4"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "sitting"
+            ],
+            "feetOnGround": true,
+            "intendedSex": "male",
+            "sosBend": 9,
+            "autoTransitions": {
+                "climax": "BillyyBboobjDoubleLeft-5"
+            }
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "bendover"
+            ],
+            "feetOnGround": true,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "boobjob"
+        }
+    ],
+    "tags": [],
+    "furniture": "doublebed",
+    "offset": {
+        "x": 48
+    },
+    "scaleOffsetWithFurniture": true,
+    "hkxOffset": {
+        "x": 47,
+        "z": -45,
+        "r": -90
+    }
+}

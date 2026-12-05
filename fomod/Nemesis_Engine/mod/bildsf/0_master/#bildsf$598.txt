@@ -1,0 +1,4 @@
+		<hkobject name="#bildsf$598" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AO_BMetalCuffAL</hkparam>
+		</hkobject>
+

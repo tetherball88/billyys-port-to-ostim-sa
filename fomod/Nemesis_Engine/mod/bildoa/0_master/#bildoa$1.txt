@@ -1,0 +1,27 @@
+		<hkobject name="#bildoa$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">BillyysDomArmbinder_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="172">
+				#bildoa$4 #bildoa$10 #bildoa$13 #bildoa$16 #bildoa$19 #bildoa$22 #bildoa$25 #bildoa$28 #bildoa$31 #bildoa$34 #bildoa$37 #bildoa$40 #bildoa$43 #bildoa$46 #bildoa$49 #bildoa$52 #bildoa$55 #bildoa$58 #bildoa$61 #bildoa$64 #bildoa$67 #bildoa$70 #bildoa$73 #bildoa$76 #bildoa$79 #bildoa$82 #bildoa$85 #bildoa$88 #bildoa$91 #bildoa$94 #bildoa$97 #bildoa$100 #bildoa$103 #bildoa$106 #bildoa$109 #bildoa$112 #bildoa$115 #bildoa$118 #bildoa$121 #bildoa$124 #bildoa$127 #bildoa$130 #bildoa$133 #bildoa$136 #bildoa$139 #bildoa$142 #bildoa$145 #bildoa$148 #bildoa$151 #bildoa$154 #bildoa$157 #bildoa$160 #bildoa$163 #bildoa$166 #bildoa$169 #bildoa$172 #bildoa$175 #bildoa$178 #bildoa$181 #bildoa$184 #bildoa$187 #bildoa$190 #bildoa$193 #bildoa$196 #bildoa$199 #bildoa$202 #bildoa$205 #bildoa$208 #bildoa$211 #bildoa$214 #bildoa$217 #bildoa$220 #bildoa$223 #bildoa$226 #bildoa$229 #bildoa$232 #bildoa$235 #bildoa$238 #bildoa$241 #bildoa$244 #bildoa$247 #bildoa$250 #bildoa$253 #bildoa$256 #bildoa$259 #bildoa$262 #bildoa$265 #bildoa$268 #bildoa$271 #bildoa$274 #bildoa$277 #bildoa$280 #bildoa$283 #bildoa$286 #bildoa$289 #bildoa$292 #bildoa$295 #bildoa$301 #bildoa$307 #bildoa$313 #bildoa$319 #bildoa$325 #bildoa$331 #bildoa$337 #bildoa$343 #bildoa$349 #bildoa$355 #bildoa$361 #bildoa$367 #bildoa$373 #bildoa$379 #bildoa$385 #bildoa$391 #bildoa$397 #bildoa$403 #bildoa$409 #bildoa$415 #bildoa$421 #bildoa$427 #bildoa$433 #bildoa$439 #bildoa$445 #bildoa$451 #bildoa$457 #bildoa$463 #bildoa$469 #bildoa$475 #bildoa$483 #bildoa$491 #bildoa$499 #bildoa$507 #bildoa$515 #bildoa$521 #bildoa$527 #bildoa$533 #bildoa$539 #bildoa$545 #bildoa$551 #bildoa$557 #bildoa$563 #bildoa$569 #bildoa$575 #bildoa$581 #bildoa$587 #bildoa$593 #bildoa$599 #bildoa$605 #bildoa$611 #bildoa$617 #bildoa$623 #bildoa$629 #bildoa$635 #bildoa$641 #bildoa$647 #bildoa$653 #bildoa$659 #bildoa$665 #bildoa$671 #bildoa$677 #bildoa$683 #bildoa$689 #bildoa$695 #bildoa$701 #bildoa$707 #bildoa$713 #bildoa$719 #bildoa$725 #bildoa$731 #bildoa$737 #bildoa$743 #bildoa$749 #bildoa$755
+			</hkparam>
+			<hkparam name="wildcardTransitions">#bildoa$761</hkparam>
+		</hkobject>
+

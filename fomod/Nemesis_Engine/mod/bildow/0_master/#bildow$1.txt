@@ -1,0 +1,27 @@
+		<hkobject name="#bildow$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">BillyysDomWheel_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="50">
+				#bildow$4 #bildow$10 #bildow$13 #bildow$16 #bildow$19 #bildow$22 #bildow$25 #bildow$28 #bildow$31 #bildow$34 #bildow$37 #bildow$40 #bildow$43 #bildow$46 #bildow$49 #bildow$52 #bildow$55 #bildow$58 #bildow$61 #bildow$64 #bildow$67 #bildow$70 #bildow$73 #bildow$76 #bildow$79 #bildow$82 #bildow$92 #bildow$102 #bildow$112 #bildow$122 #bildow$132 #bildow$142 #bildow$152 #bildow$162 #bildow$172 #bildow$182 #bildow$192 #bildow$202 #bildow$212 #bildow$222 #bildow$232 #bildow$242 #bildow$252 #bildow$262 #bildow$272 #bildow$282 #bildow$292 #bildow$302 #bildow$312 #bildow$322
+			</hkparam>
+			<hkparam name="wildcardTransitions">#bildow$332</hkparam>
+		</hkobject>
+

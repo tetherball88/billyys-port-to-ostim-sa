@@ -1,0 +1,27 @@
+		<hkobject name="#bildoc$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">BillyysDomCuffed_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="252">
+				#bildoc$4 #bildoc$10 #bildoc$13 #bildoc$16 #bildoc$19 #bildoc$22 #bildoc$25 #bildoc$28 #bildoc$31 #bildoc$34 #bildoc$37 #bildoc$40 #bildoc$43 #bildoc$46 #bildoc$49 #bildoc$52 #bildoc$55 #bildoc$58 #bildoc$61 #bildoc$64 #bildoc$67 #bildoc$70 #bildoc$73 #bildoc$76 #bildoc$79 #bildoc$82 #bildoc$85 #bildoc$88 #bildoc$91 #bildoc$94 #bildoc$97 #bildoc$100 #bildoc$103 #bildoc$106 #bildoc$109 #bildoc$112 #bildoc$115 #bildoc$118 #bildoc$121 #bildoc$124 #bildoc$127 #bildoc$130 #bildoc$133 #bildoc$136 #bildoc$139 #bildoc$142 #bildoc$145 #bildoc$148 #bildoc$151 #bildoc$154 #bildoc$157 #bildoc$160 #bildoc$163 #bildoc$166 #bildoc$169 #bildoc$172 #bildoc$175 #bildoc$178 #bildoc$181 #bildoc$184 #bildoc$187 #bildoc$190 #bildoc$193 #bildoc$196 #bildoc$199 #bildoc$202 #bildoc$205 #bildoc$208 #bildoc$211 #bildoc$214 #bildoc$217 #bildoc$220 #bildoc$223 #bildoc$226 #bildoc$229 #bildoc$232 #bildoc$235 #bildoc$238 #bildoc$241 #bildoc$244 #bildoc$247 #bildoc$250 #bildoc$253 #bildoc$256 #bildoc$259 #bildoc$262 #bildoc$265 #bildoc$268 #bildoc$271 #bildoc$274 #bildoc$277 #bildoc$280 #bildoc$283 #bildoc$286 #bildoc$289 #bildoc$292 #bildoc$295 #bildoc$298 #bildoc$301 #bildoc$304 #bildoc$307 #bildoc$310 #bildoc$313 #bildoc$316 #bildoc$319 #bildoc$322 #bildoc$325 #bildoc$328 #bildoc$331 #bildoc$334 #bildoc$337 #bildoc$340 #bildoc$343 #bildoc$346 #bildoc$349 #bildoc$352 #bildoc$355 #bildoc$358 #bildoc$361 #bildoc$364 #bildoc$367 #bildoc$370 #bildoc$373 #bildoc$376 #bildoc$379 #bildoc$382 #bildoc$385 #bildoc$388 #bildoc$391 #bildoc$394 #bildoc$397 #bildoc$400 #bildoc$403 #bildoc$406 #bildoc$409 #bildoc$412 #bildoc$415 #bildoc$422 #bildoc$429 #bildoc$436 #bildoc$443 #bildoc$450 #bildoc$457 #bildoc$464 #bildoc$471 #bildoc$478 #bildoc$485 #bildoc$492 #bildoc$499 #bildoc$506 #bildoc$513 #bildoc$520 #bildoc$527 #bildoc$534 #bildoc$541 #bildoc$548 #bildoc$555 #bildoc$562 #bildoc$569 #bildoc$576 #bildoc$583 #bildoc$590 #bildoc$597 #bildoc$604 #bildoc$611 #bildoc$618 #bildoc$625 #bildoc$632 #bildoc$639 #bildoc$646 #bildoc$653 #bildoc$660 #bildoc$667 #bildoc$674 #bildoc$681 #bildoc$688 #bildoc$695 #bildoc$702 #bildoc$709 #bildoc$716 #bildoc$723 #bildoc$730 #bildoc$737 #bildoc$744 #bildoc$751 #bildoc$758 #bildoc$765 #bildoc$772 #bildoc$779 #bildoc$786 #bildoc$793 #bildoc$800 #bildoc$809 #bildoc$818 #bildoc$827 #bildoc$836 #bildoc$845 #bildoc$852 #bildoc$859 #bildoc$866 #bildoc$873 #bildoc$880 #bildoc$887 #bildoc$894 #bildoc$901 #bildoc$908 #bildoc$915 #bildoc$922 #bildoc$929 #bildoc$936 #bildoc$943 #bildoc$950 #bildoc$957 #bildoc$964 #bildoc$971 #bildoc$978 #bildoc$985 #bildoc$992 #bildoc$999 #bildoc$1006 #bildoc$1013 #bildoc$1020 #bildoc$1027 #bildoc$1034 #bildoc$1041 #bildoc$1048 #bildoc$1055 #bildoc$1062 #bildoc$1069 #bildoc$1076 #bildoc$1083 #bildoc$1090 #bildoc$1097 #bildoc$1104 #bildoc$1111 #bildoc$1118 #bildoc$1125 #bildoc$1132 #bildoc$1139 #bildoc$1146 #bildoc$1153 #bildoc$1160 #bildoc$1167 #bildoc$1174 #bildoc$1181 #bildoc$1188 #bildoc$1195 #bildoc$1202 #bildoc$1209 #bildoc$1216 #bildoc$1223 #bildoc$1230
+			</hkparam>
+			<hkparam name="wildcardTransitions">#bildoc$1237</hkparam>
+		</hkobject>
+

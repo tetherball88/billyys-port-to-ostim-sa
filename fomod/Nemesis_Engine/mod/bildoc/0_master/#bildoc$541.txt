@@ -1,0 +1,13 @@
+		<hkobject name="#bildoc$541" class="hkbStateMachineStateInfo" signature="0xed7f9d0">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="listeners" numelements="0"></hkparam>
+			<hkparam name="enterNotifyEvents">#bildoc$546</hkparam>
+			<hkparam name="exitNotifyEvents">#bildoc$547</hkparam>
+			<hkparam name="transitions">null</hkparam>
+			<hkparam name="generator">#bildoc$542</hkparam>
+			<hkparam name="name">BillyysDomCuffed_Anim154</hkparam>
+			<hkparam name="stateId">154</hkparam>
+			<hkparam name="probability">1.000000</hkparam>
+			<hkparam name="enable">true</hkparam>
+		</hkobject>
+

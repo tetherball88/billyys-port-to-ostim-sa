@@ -1,0 +1,55 @@
+{
+    "name": "Billyy Bed FaceFuck",
+    "modpack": "Billyy",
+    "length": 8,
+    "destination": "BillyyBfacef1DoubleLeft-4",
+    "speeds": [
+        {
+            "animation": "BillyyBfacef1_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "climaxing"
+            ],
+            "feetOnGround": true,
+            "intendedSex": "male",
+            "sosBend": 1
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "lyingback"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "performer": 0,
+            "type": "deepthroating"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghand"
+        }
+    ],
+    "tags": [],
+    "furniture": "doublebed",
+    "offset": {
+        "x": 48
+    },
+    "scaleOffsetWithFurniture": true,
+    "hkxOffset": {
+        "x": 47,
+        "z": -45,
+        "r": -90
+    }
+}

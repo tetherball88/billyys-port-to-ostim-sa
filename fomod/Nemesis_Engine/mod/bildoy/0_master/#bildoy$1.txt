@@ -1,0 +1,27 @@
+		<hkobject name="#bildoy$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">BillyysDomYoke_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="247">
+				#bildoy$4 #bildoy$10 #bildoy$13 #bildoy$16 #bildoy$19 #bildoy$22 #bildoy$25 #bildoy$28 #bildoy$31 #bildoy$34 #bildoy$37 #bildoy$40 #bildoy$43 #bildoy$46 #bildoy$49 #bildoy$52 #bildoy$55 #bildoy$58 #bildoy$61 #bildoy$64 #bildoy$67 #bildoy$70 #bildoy$73 #bildoy$76 #bildoy$79 #bildoy$82 #bildoy$85 #bildoy$88 #bildoy$91 #bildoy$94 #bildoy$97 #bildoy$100 #bildoy$103 #bildoy$106 #bildoy$109 #bildoy$112 #bildoy$115 #bildoy$118 #bildoy$121 #bildoy$124 #bildoy$127 #bildoy$130 #bildoy$133 #bildoy$136 #bildoy$139 #bildoy$142 #bildoy$145 #bildoy$148 #bildoy$151 #bildoy$154 #bildoy$157 #bildoy$160 #bildoy$163 #bildoy$166 #bildoy$169 #bildoy$172 #bildoy$175 #bildoy$178 #bildoy$181 #bildoy$184 #bildoy$187 #bildoy$190 #bildoy$193 #bildoy$196 #bildoy$199 #bildoy$202 #bildoy$205 #bildoy$208 #bildoy$211 #bildoy$214 #bildoy$217 #bildoy$220 #bildoy$223 #bildoy$226 #bildoy$229 #bildoy$232 #bildoy$235 #bildoy$238 #bildoy$241 #bildoy$244 #bildoy$247 #bildoy$250 #bildoy$253 #bildoy$256 #bildoy$259 #bildoy$262 #bildoy$265 #bildoy$268 #bildoy$271 #bildoy$274 #bildoy$277 #bildoy$280 #bildoy$283 #bildoy$286 #bildoy$289 #bildoy$292 #bildoy$295 #bildoy$298 #bildoy$301 #bildoy$304 #bildoy$307 #bildoy$310 #bildoy$313 #bildoy$316 #bildoy$319 #bildoy$322 #bildoy$325 #bildoy$328 #bildoy$331 #bildoy$334 #bildoy$337 #bildoy$340 #bildoy$343 #bildoy$346 #bildoy$349 #bildoy$352 #bildoy$355 #bildoy$358 #bildoy$361 #bildoy$364 #bildoy$367 #bildoy$370 #bildoy$373 #bildoy$376 #bildoy$379 #bildoy$382 #bildoy$385 #bildoy$388 #bildoy$391 #bildoy$394 #bildoy$397 #bildoy$400 #bildoy$406 #bildoy$412 #bildoy$418 #bildoy$424 #bildoy$430 #bildoy$436 #bildoy$442 #bildoy$448 #bildoy$454 #bildoy$460 #bildoy$466 #bildoy$472 #bildoy$478 #bildoy$484 #bildoy$490 #bildoy$496 #bildoy$502 #bildoy$508 #bildoy$514 #bildoy$520 #bildoy$526 #bildoy$532 #bildoy$538 #bildoy$544 #bildoy$550 #bildoy$556 #bildoy$562 #bildoy$568 #bildoy$574 #bildoy$580 #bildoy$586 #bildoy$592 #bildoy$598 #bildoy$604 #bildoy$610 #bildoy$616 #bildoy$622 #bildoy$628 #bildoy$634 #bildoy$640 #bildoy$646 #bildoy$652 #bildoy$658 #bildoy$664 #bildoy$670 #bildoy$676 #bildoy$682 #bildoy$688 #bildoy$694 #bildoy$700 #bildoy$706 #bildoy$712 #bildoy$718 #bildoy$724 #bildoy$730 #bildoy$736 #bildoy$742 #bildoy$748 #bildoy$754 #bildoy$760 #bildoy$766 #bildoy$772 #bildoy$778 #bildoy$784 #bildoy$790 #bildoy$796 #bildoy$802 #bildoy$808 #bildoy$814 #bildoy$820 #bildoy$826 #bildoy$832 #bildoy$838 #bildoy$844 #bildoy$850 #bildoy$856 #bildoy$862 #bildoy$868 #bildoy$874 #bildoy$880 #bildoy$886 #bildoy$892 #bildoy$898 #bildoy$904 #bildoy$910 #bildoy$916 #bildoy$922 #bildoy$928 #bildoy$934 #bildoy$940 #bildoy$946 #bildoy$952 #bildoy$958 #bildoy$964 #bildoy$970 #bildoy$976 #bildoy$982 #bildoy$988 #bildoy$994 #bildoy$1000 #bildoy$1006 #bildoy$1012 #bildoy$1018 #bildoy$1024 #bildoy$1030 #bildoy$1036 #bildoy$1042 #bildoy$1048 #bildoy$1054 #bildoy$1060 #bildoy$1066 #bildoy$1072 #bildoy$1078 #bildoy$1084 #bildoy$1090
+			</hkparam>
+			<hkparam name="wildcardTransitions">#bildoy$1096</hkparam>
+		</hkobject>
+

@@ -1,0 +1,55 @@
+{
+    "name": "Billyy Bed Boobjob",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyBboobjDoubleLeft-4",
+    "speeds": [
+        {
+            "animation": "BillyyBboobj_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ],
+            "feetOnGround": true,
+            "intendedSex": "male",
+            "sosBend": 7
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "standing",
+                "bendover"
+            ],
+            "feetOnGround": true,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "boobjob"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "cumonchest"
+        }
+    ],
+    "tags": [],
+    "furniture": "doublebed",
+    "offset": {
+        "x": 48
+    },
+    "scaleOffsetWithFurniture": true,
+    "hkxOffset": {
+        "x": 47,
+        "z": -45,
+        "r": -90
+    }
+}

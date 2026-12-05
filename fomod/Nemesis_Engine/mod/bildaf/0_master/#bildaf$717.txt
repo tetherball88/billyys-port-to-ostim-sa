@@ -1,0 +1,4 @@
+		<hkobject name="#bildaf$717" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOBXCross</hkparam>
+		</hkobject>
+

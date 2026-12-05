@@ -1,0 +1,59 @@
+{
+    "name": "Billyy Bed Laying Side Blowjob",
+    "modpack": "Billyy",
+    "length": 8.333333,
+    "destination": "BillyyBlaysidebjDoubleLeft-4",
+    "speeds": [
+        {
+            "animation": "BillyyBlaysidebj_5"
+        }
+    ],
+    "actors": [
+        {
+            "scale": 1,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "male",
+            "sosBend": 6
+        },
+        {
+            "scale": 1,
+            "tags": [
+                "lyingfront"
+            ],
+            "feetOnGround": false,
+            "intendedSex": "female"
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "blowjob"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghead"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "gropingtesticles"
+        }
+    ],
+    "tags": [],
+    "furniture": "doublebed",
+    "offset": {
+        "x": 48
+    },
+    "scaleOffsetWithFurniture": true,
+    "hkxOffset": {
+        "x": 47,
+        "z": -45,
+        "r": -90
+    }
+}

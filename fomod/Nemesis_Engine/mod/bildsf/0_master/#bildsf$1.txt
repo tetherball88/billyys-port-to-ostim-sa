@@ -1,0 +1,27 @@
+		<hkobject name="#bildsf$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">BillyysDomSpawnedFurniture_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="140">
+				#bildsf$4 #bildsf$10 #bildsf$13 #bildsf$16 #bildsf$19 #bildsf$22 #bildsf$25 #bildsf$28 #bildsf$31 #bildsf$34 #bildsf$37 #bildsf$40 #bildsf$43 #bildsf$46 #bildsf$49 #bildsf$52 #bildsf$55 #bildsf$58 #bildsf$61 #bildsf$64 #bildsf$67 #bildsf$70 #bildsf$73 #bildsf$76 #bildsf$79 #bildsf$82 #bildsf$85 #bildsf$88 #bildsf$91 #bildsf$94 #bildsf$97 #bildsf$100 #bildsf$103 #bildsf$106 #bildsf$109 #bildsf$112 #bildsf$115 #bildsf$118 #bildsf$121 #bildsf$124 #bildsf$127 #bildsf$130 #bildsf$133 #bildsf$136 #bildsf$139 #bildsf$142 #bildsf$145 #bildsf$148 #bildsf$151 #bildsf$154 #bildsf$157 #bildsf$160 #bildsf$163 #bildsf$166 #bildsf$169 #bildsf$172 #bildsf$175 #bildsf$178 #bildsf$181 #bildsf$184 #bildsf$187 #bildsf$190 #bildsf$193 #bildsf$196 #bildsf$199 #bildsf$202 #bildsf$205 #bildsf$208 #bildsf$211 #bildsf$214 #bildsf$217 #bildsf$223 #bildsf$229 #bildsf$235 #bildsf$241 #bildsf$247 #bildsf$253 #bildsf$259 #bildsf$265 #bildsf$271 #bildsf$277 #bildsf$283 #bildsf$289 #bildsf$295 #bildsf$301 #bildsf$307 #bildsf$318 #bildsf$329 #bildsf$340 #bildsf$351 #bildsf$362 #bildsf$373 #bildsf$384 #bildsf$395 #bildsf$406 #bildsf$417 #bildsf$428 #bildsf$439 #bildsf$450 #bildsf$461 #bildsf$472 #bildsf$483 #bildsf$494 #bildsf$505 #bildsf$516 #bildsf$527 #bildsf$538 #bildsf$549 #bildsf$560 #bildsf$571 #bildsf$582 #bildsf$593 #bildsf$604 #bildsf$615 #bildsf$626 #bildsf$637 #bildsf$648 #bildsf$659 #bildsf$670 #bildsf$681 #bildsf$692 #bildsf$698 #bildsf$704 #bildsf$710 #bildsf$716 #bildsf$722 #bildsf$728 #bildsf$734 #bildsf$740 #bildsf$746 #bildsf$752 #bildsf$758 #bildsf$764 #bildsf$770 #bildsf$776 #bildsf$782 #bildsf$788 #bildsf$794 #bildsf$800 #bildsf$806
+			</hkparam>
+			<hkparam name="wildcardTransitions">#bildsf$812</hkparam>
+		</hkobject>
+
